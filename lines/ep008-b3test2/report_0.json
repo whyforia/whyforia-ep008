@@ -1,0 +1,33 @@
+[
+  {
+    "id": "b3x1",
+    "text": "Hundred percent. Wouldn't miss it.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 91,
+        "ok": false,
+        "dur_s": 2.53,
+        "words_heard": 0.6,
+        "heard": "100% wouldn't miss it.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 191,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.6,
+        "heard": "100% wouldn't miss it.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 291,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.6,
+        "heard": "100% wouldn't miss it.",
+        "gen_s": 5.3
+      }
+    ]
+  }
+]
