@@ -16,8 +16,8 @@ OUT = os.path.join(os.path.dirname(__file__), "sketch")
 os.makedirs(OUT, exist_ok=True)
 RED = hexc("FF2E4D")
 SCREEN = hexc("9FE8FF")
-DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("6B3E26"), hair_style="quiff")
-OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="quiff", wrinkles=True, glasses=True,
+DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("6B3E26"), hair_style="swoop")
+OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="swoop", wrinkles=True, glasses=True,
                body=hexc("6C7A89"), hood=False)
 
 
@@ -124,7 +124,7 @@ SETS = [("A_one_more_mission", scene_one_more), ("B_2026_2074", scene_split), ("
 
 
 
-MID_DAN = Char("dan", seed=1, skin=hexc("EBC29E"), hair=hexc("8A8F98"), hair_style="quiff", wrinkles=True, body=hexc("3E6E8E"))
+MID_DAN = Char("dan", seed=1, skin=hexc("EBC29E"), hair=hexc("8A8F98"), hair_style="swoop", wrinkles=True, body=hexc("3E6E8E"))
 
 
 def arrow(c, x0, x1, y, col=YEL):

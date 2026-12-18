@@ -291,9 +291,13 @@ class Char:
                 ctx.fill()
         if L.get("wrinkles"):
             # an older face (owner, 13 Dec 2026: parents must look their age): forehead lines + smile lines
-            for k_ in range(2):
+            for k_ in range(2 if L["hair_style"] != "swoop" else 0):   # the swoop fringe covers the forehead
                 line(ctx, [(hx - 4 + 4 * k_, hy - 28 - 5 * k_), (hx + 18 - 4 * k_, hy - 29 - 5 * k_)], 3, INK,
                      alpha * 0.45)
+            if L["hair_style"] == "swoop":                           # crow's feet + eye bags instead
+                for ex in (-14, 24):
+                    ctx.new_path(); ctx.arc(hx + ex, hy + 8, 10, 0.3, math.pi - 0.3)
+                    rgba(ctx, INK, 0.4 * alpha); ctx.set_line_width(3); ctx.stroke()
             for ex in (-24, 38):
                 line(ctx, [(hx + ex, hy + 12), (hx + ex + (4 if ex > 0 else -4), hy + 24)], 3, INK, alpha * 0.4)
         self._mouth(ctx, hx + 8, hy + 22, mouth, t, alpha, talk if mouth != "talk" else 1.0, fear)
@@ -509,6 +513,46 @@ class Char:
         elif st == "mullet":
             ctx.arc(hx, hy, 48, math.pi * 1.0, math.pi * 1.98)
             ctx.curve_to(hx + 24, hy - 34, hx - 20, hy - 30, hx - 46, hy - 4)
+        elif st == "spiky":
+            # ep008: cartoon spikes - a crown of soft points over the skull, short sides, uneven fringe
+            pts = [(-50, 0), (-60, -30), (-48, -52), (-44, -80), (-22, -64), (-8, -96), (8, -68), (30, -92),
+                   (34, -62), (58, -70), (52, -40), (62, -22), (48, -10), (40, -24), (24, -14), (18, -30),
+                   (2, -18), (-8, -32), (-22, -20), (-32, -30), (-44, -10)]
+            ctx.move_to(hx + pts[0][0], hy + pts[0][1])
+            for i in range(1, len(pts)):
+                ctx.line_to(hx + pts[i][0], hy + pts[i][1])
+            ctx.close_path()
+            ctx.set_line_join(1)
+            fillstroke(ctx, col, 6, alpha)
+            return
+        elif st == "swoop":
+            # ep008: side-parted hair with a long fringe swept across the forehead, pointed tips
+            ctx.move_to(hx - 50, hy - 2)
+            ctx.curve_to(hx - 58, hy - 50, hx - 20, hy - 72, hx + 14, hy - 66)
+            ctx.curve_to(hx + 50, hy - 62, hx + 62, hy - 30, hx + 50, hy - 4)
+            ctx.line_to(hx + 44, hy - 18)
+            ctx.curve_to(hx + 30, hy - 14, hx + 20, hy - 10, hx + 12, hy - 6)   # fringe tip 1
+            ctx.curve_to(hx + 10, hy - 18, hx + 2, hy - 26, hx - 8, hy - 28)
+            ctx.curve_to(hx - 12, hy - 20, hx - 20, hy - 16, hx - 30, hy - 14)  # fringe tip 2
+            ctx.curve_to(hx - 32, hy - 22, hx - 38, hy - 26, hx - 42, hy - 24)
+            ctx.curve_to(hx - 44, hy - 14, hx - 46, hy - 6, hx - 50, hy - 2)
+            ctx.close_path()
+            fillstroke(ctx, col, 6, alpha)
+            ctx.new_path()
+            ctx.move_to(hx - 6, hy - 64); ctx.curve_to(hx + 14, hy - 50, hx + 24, hy - 36, hx + 30, hy - 22)
+            rgba(ctx, INK, 0.35 * alpha); ctx.set_line_width(4); ctx.stroke()
+            return
+        elif st == "curly":
+            ctx.arc(hx, hy, 48, math.pi * 1.05, math.pi * 1.95)
+            ctx.close_path()
+            fillstroke(ctx, col, 6, alpha)
+            for k in range(9):
+                a = math.pi * (1.0 + k / 8.0)
+                circle(ctx, hx + 48 * math.cos(a), hy - 6 + 48 * math.sin(a), 17)
+                fillstroke(ctx, col, 5, alpha)
+            ctx.new_path(); ctx.arc(hx, hy - 6, 44, math.pi * 1.0, math.pi * 2.0); ctx.close_path()
+            rgba(ctx, col, alpha); ctx.fill()
+            return
         elif st == "quiff":
             # ep008: a proper head of hair with volume - swept-up quiff, side fringe, sideburns
             ctx.move_to(hx - 50, hy + 6)                         # left sideburn
