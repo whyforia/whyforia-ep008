@@ -1,0 +1,33 @@
+[
+  {
+    "id": "b3x1",
+    "text": "A hundred percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 71,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "a hundred percent",
+        "gen_s": 5.2
+      },
+      {
+        "seed": 171,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "A hundred percent.  We'd end with...",
+        "gen_s": 3.0
+      },
+      {
+        "seed": 271,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.0,
+        "heard": "100%.  They were",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
