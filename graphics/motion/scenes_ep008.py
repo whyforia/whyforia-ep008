@@ -966,7 +966,7 @@ def b3_0(ctx, t, d):
 @shot("b4", 0)
 def b4_0(ctx, t, d):
     pov(ctx, t, "chase", msg="NEW HEIST", press=int(t * 4) % 2)
-    date_card(ctx, t, "SATURDAY")
+    date_card(ctx, t, "SATURDAY", x=170, y=110)
 
 
 @shot("b4", 1)
@@ -2145,6 +2145,7 @@ def e0_1(ctx, t, d):
 def e1_0(ctx, t, d):
     # his dad at the kitchen table, notes everywhere: names, the car, the year
     kitchen(ctx, t, era="2050")
+    chair_front(ctx, 960, 760, WOOD2)
     seated(ctx, "dad", 960, 760, 0.6, mood="worried", look=(0.3, 0.1), t=t)
     kitchen_table(ctx, 960, 790, 700)
     for i, (x, y, s_) in enumerate(((300, 300, "CAR: GARAGE"), (1460, 520, "DAN = SON"), (300, 470, "IT IS 2042"))):
@@ -2244,7 +2245,7 @@ def e4b_1(ctx, t, d):
 @shot("e5", 0)
 def e5_0(ctx, t, d):
     pov(ctx, t, "chase", msg="HEIST IN PROGRESS", key="dan40", press=int(t * 4) % 2)
-    date_card(ctx, t, "TUESDAY, MARCH")
+    date_card(ctx, t, "TUESDAY, MARCH", x=170, y=110)
 
 
 @shot("e5", 1)
