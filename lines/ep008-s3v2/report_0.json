@@ -1,0 +1,321 @@
+[
+  {
+    "id": "a0",
+    "text": "November twenty twenty-six. Dan is twenty-four. G T A six, the game he waited half his life for, comes out tonight.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 8.13,
+        "words_heard": 0.609,
+        "heard": "November 2026. Dan is 24. GTA 6, the game he waited half his life for, comes out tonight.",
+        "gen_s": 7.0
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 8.4,
+        "words_heard": 0.609,
+        "heard": "November 2026. Dan is 24. GTA 6, the game he waited half his life for, comes out tonight.",
+        "gen_s": 6.8
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 8.4,
+        "words_heard": 0.609,
+        "heard": "November 2026. Dan is 24. GTA 6, the game he waited half his life for, comes out tonight.",
+        "gen_s": 6.7
+      }
+    ]
+  },
+  {
+    "id": "a6b",
+    "text": "In there he can be anyone. A getaway driver. A millionaire. A legend. Out here he's just Dan, and Dan can wait.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.87,
+        "words_heard": 1.0,
+        "heard": "In there he can be anyone. A getaway driver, a millionaire, a legend. Out here  he's just Dan and Dan can wait.",
+        "gen_s": 7.3
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "Spring twenty twenty-seven. The windows of his room stay closed. Outside, the trees turn green without him.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 7.2,
+        "words_heard": 0.833,
+        "heard": "Spring 2027. The windows of his room stay closed. Outside, the trees turn green without him.",
+        "gen_s": 6.0
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 6.93,
+        "words_heard": 0.833,
+        "heard": "Spring 2027. The windows of his room stay closed. Outside the trees turn green without him.",
+        "gen_s": 5.8
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 6.93,
+        "words_heard": 0.833,
+        "heard": "Spring 2027. The windows of his room stay closed. Outside, the trees turn green without him.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "text": "That night, when she falls asleep, he picks the controller back up. Just to finish the mission he paused.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 1.0,
+        "heard": "That night, when she falls asleep, he picks the controller back up.  Just to finish the mission, he paused.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "She stops on every corner to rest her arms. Leo sleeps through all of it, warm against her.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "She stops on every corner to rest her arms.  Leo sleeps through all of it, warm against her.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "text": "Maya doesn't say anything. She just picks Leo up and carries him out of the room.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Maya doesn't say anything. She just picks Leo up and carries him out of the room.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "Dan promised he would drive him. He played until four in the morning. He sleeps through the alarm.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Dan promised he would drive him. He played until four in the morning. He sleeps through the alarm.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "text": "One evening, he doesn't come to the door anymore. He learned to ride his bike that summer. Maya taught him.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.73,
+        "words_heard": 1.0,
+        "heard": "One evening, he doesn't come to the door anymore.  He learned to ride his bike that summer.  Maya taught him.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "Yeah, Dad. We'll go. When it's warmer.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Yeah, dad, we'll go when it's warmer",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "e10",
+    "text": "Can we play together? Just once?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Can we play together? Just once?",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "When the car is gone, Maya sits at the kitchen table for a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "When the car is gone, Maya sits at the kitchen table for a long time.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "f12",
+    "text": "Twenty fifty-two. Dan is fifty. An envelope arrives: Leo is getting married.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.8,
+        "words_heard": 0.692,
+        "heard": "2052. Dan is 50. An envelope arrives. Leo is getting married.",
+        "gen_s": 5.2
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.6,
+        "words_heard": 0.692,
+        "heard": "2052. Dan is 50. An envelope arrives. Leo is getting married.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.692,
+        "heard": "2052. Dan is 50. An envelope arrives. Leo is getting married.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "f20",
+    "text": "Sam stops sending pictures. Not angry. Just tired of sending them to nobody.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 0.923,
+        "heard": "Sam stopped sending pictures. Not angry, just tired of sending them to nobody.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "Outside, the world has changed completely. Cars drive themselves. The trees on his street are taller than the house.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "Outside, the world has changed completely.  Cars drive themselves, the trees on his street are taller than the house.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "Twenty eighty-two. Dan is eighty. His hands shake now. The buttons are harder to press.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.75,
+        "heard": "2082. Dan is 80. His hands shake now. The buttons are harder to press.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.8,
+        "words_heard": 0.75,
+        "heard": "2082. Dan is 80. His hands shake now. The buttons are harder to press.",
+        "gen_s": 5.2
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 6.27,
+        "words_heard": 0.75,
+        "heard": "2082. Dan is 80. His hands shake now. The buttons are harder to press.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "h8",
+    "text": "He thinks about a little boy holding on to the sofa. Shopping bags in the rain. A ball on the stairs. A tree with one line. A car pulling away. A tray outside the door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 10.13,
+        "words_heard": 0.971,
+        "heard": "He thinks about a little boy holding onto the sofa, shopping bags in the rain, a ball on the stairs, a tree with one line, a car pulling away, a tray outside the door.",
+        "gen_s": 7.8
+      }
+    ]
+  },
+  {
+    "id": "i4",
+    "text": "He looks at the screen. Then he looks at her.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "He looks at the screen, then he looks at her.",
+        "gen_s": 3.6
+      }
+    ]
+  }
+]
