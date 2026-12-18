@@ -357,14 +357,16 @@ def legs_stand(c, P, hip_y, wid, step=0.0):
 def legs_sit(c, P, hip_y, wid, seat_y):
     """Seated, seen from the front: short foreshortened thighs, shins down to the floor."""
     pants, shoes = hx(P["pants"]), hx(P["shoes"])
-    knee_y = seat_y + 10
+    knee_y = seat_y
     for side in (-1, 1):
-        c.new_path()                                                  # thigh (coming towards us)
-        c.move_to(side * 4, hip_y); c.line_to(side * (wid + 18), hip_y)
-        c.line_to(side * (wid + 22), knee_y); c.line_to(side * 8, knee_y); c.close_path(); fs(c, pants, 7)
-        c.new_path()                                                  # shin
-        c.move_to(side * 12, knee_y - 6); c.line_to(side * (wid + 16), knee_y - 6)
-        c.line_to(side * (wid + 4), -40); c.line_to(side * 20, -40); c.close_path(); fs(c, pants, 7)
+        c.new_path()                                                  # shin (behind the knee)
+        c.move_to(side * 18, knee_y - 10); c.line_to(side * (wid + 10), knee_y - 10)
+        c.line_to(side * (wid + 2), -40); c.line_to(side * 22, -40); c.close_path(); fs(c, pants, 7)
+        c.new_path()                                                  # thigh + knee, coming towards us
+        c.move_to(side * 4, hip_y); c.line_to(side * (wid + 16), hip_y)
+        c.curve_to(side * (wid + 30), hip_y + 20, side * (wid + 30), knee_y + 10, side * (wid + 8), knee_y + 16)
+        c.curve_to(side * (wid * 0.6), knee_y + 26, side * 20, knee_y + 22, side * 6, knee_y + 10)
+        c.close_path(); fs(c, pants, 7)
         c.new_path(); c.move_to(side * 16, -44)
         c.curve_to(side * (wid + 40), -50, side * (wid + 50), 0, side * (wid * 0.5), 0); c.line_to(side * 16, 0)
         c.close_path(); fs(c, shoes, 6)
@@ -530,7 +532,7 @@ def baby_head_and_body(c, P, x, y, s, mood="smile", look=(0, 0.2), t=0.0, asleep
 
 # ----------------------------------------------------------------------------------------------- person
 def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=None, t=0.0, talk=False,
-           carry=None, seat_y=None, P=None, face_only=False):
+           carry=None, seat_y=None, P=None, face_only=False, arms=(True, True)):
     """Draw a person, feet at (x, y). pose: stand | sit | pad | sit_pad | tray | bags | carrier_bags | ball |
     phone | sit_phone | wave | hold_baby | hand_up_small | point. Hands rest at the sides unless the pose
     needs them (owner's rule)."""
@@ -552,10 +554,13 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     sink = 0
     c.save(); c.translate(x, y); c.scale(s, s)
     if seated:
-        sy = seat_y if seat_y is not None else -H * 0.40
-        sink = (-H * 0.44) - sy                      # torso drops onto the seat
-        c.translate(0, -sink * -1)
-        legs_sit(c, P, hip, hipw * 0.85, 0 - (0) )
+        # seat_y = cushion top in local units (negative, above the floor). The legs fold at the seat: the
+        # thighs come towards us (short, foreshortened), the shins go down to the floor; the whole upper
+        # body drops so the hips rest on the cushion.
+        sy = seat_y if seat_y is not None else -H * 0.28
+        legs_sit(c, P, sy - 10, hipw * 0.85, sy + 64)
+        sink = sy - hip
+        c.translate(0, sink)
     else:
         step = math.sin(t * 6) if pose.endswith("_walk") else 0.0
         legs_stand(c, P, hip, hipw * 0.88, step)
@@ -566,7 +571,7 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     L = (-sh + 14, top + 34); R = (sh - 14, top + 34)
     rest_y = hip + 40
     hands = {"stand": ((-sh - 10, rest_y), (sh + 10, rest_y))}
-    base = pose.replace("sit_", "")
+    base = pose.replace("sit_", "").replace("_walk", "")
     if base in ("pad",):
         # seen from the TV we look at the BACK of the pad; the hands sit on its outer edges
         hands[pose] = ((-150, top + 250), (150, top + 250))
@@ -580,6 +585,11 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
         hands[pose] = ((-sh - 40, rest_y + 30), (sh + 40, rest_y + 30))
     elif base == "carrier_bags":
         hands[pose] = ((-sh - 40, rest_y + 30), (sh + 40, rest_y + 30))
+    elif base == "carrier":
+        hands[pose] = ((-90, top + 290), (90, top + 290))          # both hands under the carrier
+    elif base == "clap":
+        hands[pose] = ((-22 * (0.8 if kid else 1), top + 150 * (0.75 if kid else 1)),
+                       (22 * (0.8 if kid else 1), top + 150 * (0.75 if kid else 1)))
     elif base == "ball":
         hands[pose] = ((-80 * (0.8 if kid else 1), top + 210 * (0.75 if kid else 1)),
                        (80 * (0.8 if kid else 1), top + 210 * (0.75 if kid else 1)))
@@ -597,7 +607,7 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     if seated and base == "stand":
         (lx, ly), (rx, ry) = (-sh + 10, hip - 20), (sh - 10, hip - 20)   # hands resting on the thighs
     # things carried in front of the chest go first (behind the hands)
-    if base == "carrier_bags":
+    if base in ("carrier_bags", "carrier"):
         # carrier straps + baby on the chest
         bp = CAST["leo1"]
         c.new_path(); c.move_to(-sh * 0.7, top + 6); c.line_to(-60, top + 190); stroke(c, 16, hx("5A4E6E"))
@@ -620,8 +630,10 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
         eo_l = 0.12
     if seated and base == "stand":
         eo_l = eo_r = 0.5
-    arm(c, L[0], L[1], lx, ly, sleeve, lw, -1, skin, hand=base not in ("pad",), elbow_out=eo_l)
-    arm(c, R[0], R[1], rx, ry, sleeve, lw, 1, skin, hand=base not in ("pad",), elbow_out=eo_r)
+    if arms[0]:
+        arm(c, L[0], L[1], lx, ly, sleeve, lw, -1, skin, hand=base not in ("pad",), elbow_out=eo_l)
+    if arms[1]:
+        arm(c, R[0], R[1], rx, ry, sleeve, lw, 1, skin, hand=base not in ("pad",), elbow_out=eo_r)
     if base in ("bags", "carrier_bags"):
         for (hxx, hyy) in ((lx, ly), (rx, ry)):
             bag(c, hxx, hyy - 20, 1.0)
