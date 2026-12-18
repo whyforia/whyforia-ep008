@@ -1,0 +1,290 @@
+[
+  {
+    "id": "a5",
+    "text": "She waits. Then the door closes, very quietly.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "She waits. Then the door closes very quietly.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "Hundred percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.4,
+        "words_heard": 0.0,
+        "heard": "100%  100%",
+        "gen_s": 6.1
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 8.87,
+        "words_heard": 0.0,
+        "heard": "100%",
+        "gen_s": 7.0
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 9.0,
+        "words_heard": 1.0,
+        "heard": "hundred percent I might you one I free with thing",
+        "gen_s": 7.0
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "I'm going to be a dad. I'm going to be the best dad ever.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "I'm going to be a dad.  I'm going to be the best dad ever.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "Go ahead, I'll catch up. I'm in the middle of something.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Go ahead, I'll catch up.  I'm in the middle of something.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "text": "Do it again, buddy. Show Daddy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "Do it again, buddy. Show Daddy.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "His job becomes a job he can do in pyjamas. Then a job he barely does. Then no job. Maya works for both of them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.4,
+        "words_heard": 0.96,
+        "heard": "His job becomes a job he can do in pajamas, then a job he barely does, then no job.  Maya works for both of them.",
+        "gen_s": 7.2
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "text": "The mission ends. Another one starts. Leo waits on the stairs with the ball in his lap.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "The mission ends. Another one starts.  Leo waits on the stairs with the ball in his lap.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "His own dad has started to forget things. Names. Where the car is. Which year it is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 1.0,
+        "heard": "His own dad has started to forget things. Names. Where the car is. Which year it is.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "Leo is fourteen and almost as tall as him. They stand side by side and don't know what to say to each other.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 0.957,
+        "heard": "Leo is 14 and almost as tall as him.  They stand side by side and don't know what to say to each other.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "Dan waves from the window, the controller in his other hand. Leo looks up for a second. Then he gets in the car.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "Dan waves from the window, the controller in his other hand.  Leo looks up for a second, then he gets in the car.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "text": "I'll eat up here, Mom. Just tonight.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.33,
+        "words_heard": 1.0,
+        "heard": "I'll eat up here, Mom. Just tonight.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "f18",
+    "text": "In the game, Dan has a mansion by the sea, ten cars and a crew who follow him anywhere. Out here, he has a room.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.27,
+        "words_heard": 1.0,
+        "heard": "In the game, Dan has a mansion by the sea, ten cars and a crew who follow him anywhere.  Out here, he has a room.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "His mom's room is empty, the bed made, her glasses still on the nightstand.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.929,
+        "heard": "His mom's room is empty, the bed made, her glass is still on the nightstand.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "Dan reads them both three times. He types \"thanks\" and \"soon\". He goes back to the game.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.73,
+        "words_heard": 1.0,
+        "heard": "Dan reads them both three times. He types thanks and soon. He goes back to the game.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "For the first time in fifty-six years, the room is completely silent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 4.33,
+        "words_heard": 0.846,
+        "heard": "For the first time in 56 years, the room is completely silent.",
+        "gen_s": 4.3
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.846,
+        "heard": "For the first time in 56 years, the room is completely silent.",
+        "gen_s": 4.1
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.846,
+        "heard": "For the first time in 56 years, the room is completely silent.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "i2",
+    "text": "November twenty twenty-six. Dan is twenty-four. The pizza is on the floor. The controller is warm in his hands.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 6.93,
+        "words_heard": 0.762,
+        "heard": "November 2026. Dan is 24. The pizza is on the floor. The controller is warm in his hands.",
+        "gen_s": 6.0
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 6.93,
+        "words_heard": 0.762,
+        "heard": "November 2026. Dan is 24. The pizza is on the floor. The controller is warm in his hands.",
+        "gen_s": 5.9
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 6.8,
+        "words_heard": 0.762,
+        "heard": "November 2026. Dan is 24. The pizza is on the floor. The controller is warm in his hands.",
+        "gen_s": 5.9
+      }
+    ]
+  }
+]
