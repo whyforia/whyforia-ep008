@@ -1,0 +1,494 @@
+[
+ {
+  "id": "a0",
+  "text": "November twenty twenty-six. Dan is twenty-four. The game he waited half his life for comes out tonight."
+ },
+ {
+  "id": "a1",
+  "text": "The pizza is on the floor. The curtains are closed. His phone is on silent."
+ },
+ {
+  "id": "a1b",
+  "text": "He has a new controller, a new headset and a whole weekend. He has never been this happy."
+ },
+ {
+  "id": "a2",
+  "text": "Maya leans in the doorway with her coat on."
+ },
+ {
+  "id": "a3",
+  "text": "Are you coming? Everyone's already there.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "a4",
+  "text": "Five minutes. One more mission.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "a5",
+  "text": "She waits. Then the door closes, very quietly."
+ },
+ {
+  "id": "a6",
+  "text": "Dan doesn't hear it. On the screen, the sun is coming up over a city that isn't real."
+ },
+ {
+  "id": "a6b",
+  "text": "In there he can be anyone. A getaway driver. A millionaire. A legend. Out here he's just Dan, and Dan can wait."
+ },
+ {
+  "id": "a7",
+  "text": "This is the story of the next fifty-six years. And of that one more mission."
+ },
+ {
+  "id": "b0",
+  "text": "December twenty twenty-six. Dan has played every night for a month."
+ },
+ {
+  "id": "b1",
+  "text": "He tells work he has the flu. He tells his friends he's busy. He tells himself it's only the beginning."
+ },
+ {
+  "id": "b1b",
+  "text": "Around five in the morning, he sees real light under the curtains and feels a little bit guilty. Then the feeling passes."
+ },
+ {
+  "id": "b2",
+  "text": "Bro, it's my birthday Saturday. You're coming, right?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.0,
+   "delivery.conversational": 1.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "b3",
+  "text": "Hundred percent.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "b4",
+  "text": "Saturday comes. There's a new heist. Sam's birthday goes by in a group chat Dan never opens."
+ },
+ {
+  "id": "b5",
+  "text": "Spring twenty twenty-seven. The windows of his room stay closed. Outside, the trees turn green without him."
+ },
+ {
+  "id": "b5b",
+  "text": "Inside the game it's always summer. He prefers it there."
+ },
+ {
+  "id": "b6",
+  "text": "Maya stops asking if he's coming. She starts asking something else."
+ },
+ {
+  "id": "b7",
+  "text": "Do you even want this? Us?",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "b8",
+  "text": "Of course I do. Just let me finish this.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "b9",
+  "text": "He means it. He always means it."
+ },
+ {
+  "id": "b10",
+  "text": "Summer twenty twenty-eight. Maya's things go into boxes. Dan helps carry them to the car between two missions."
+ },
+ {
+  "id": "b11",
+  "text": "When the car pulls away, he waves. Then he goes back upstairs and presses continue."
+ },
+ {
+  "id": "c0",
+  "text": "twenty thirty-two. Dan is thirty."
+ },
+ {
+  "id": "c1",
+  "text": "His friends get married, one by one. He sends a heart under the photos."
+ },
+ {
+  "id": "c2",
+  "text": "Sam has a little boy now. He sends Dan a picture."
+ },
+ {
+  "id": "c3",
+  "text": "You should come see him. He's getting so big.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.0,
+   "delivery.conversational": 1.5
+  },
+  "who": "SAM"
+ },
+ {
+  "id": "c4",
+  "text": "Next weekend, for sure.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "c5",
+  "text": "The game gets an update. Then another one. Every update is a new reason to stay."
+ },
+ {
+  "id": "c5b",
+  "text": "A new part of the map opens. A new car he has to have. A new crew that needs him tonight, not tomorrow."
+ },
+ {
+  "id": "c6",
+  "text": "His job becomes a job he can do in pyjamas. Then a job he barely does. Then no job."
+ },
+ {
+  "id": "c7",
+  "text": "He moves back into his old room at his parents' house. The posters are still on the wall."
+ },
+ {
+  "id": "c8",
+  "text": "His mom knocks every evening with a plate."
+ },
+ {
+  "id": "c9",
+  "text": "Dinner's ready, love. Come and sit with us.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.0
+  },
+  "who": "MOM"
+ },
+ {
+  "id": "c10",
+  "text": "I'll eat up here, Mom. Just tonight.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "c11",
+  "text": "Just tonight becomes every night. The plate becomes a tray outside the door."
+ },
+ {
+  "id": "c11b",
+  "text": "Downstairs, his parents watch television side by side. There's a third chair at the table that nobody sits in any more."
+ },
+ {
+  "id": "d0",
+  "text": "twenty forty-two. Dan is forty. His hair is getting thin at the front."
+ },
+ {
+  "id": "d1",
+  "text": "His dad has started to forget things. Names. Where the car is. Which year it is."
+ },
+ {
+  "id": "d2",
+  "text": "One evening his dad stands in the doorway of Dan's room for a long time."
+ },
+ {
+  "id": "d3",
+  "text": "You used to love fishing with me. Remember the lake?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.5,
+   "delivery.tempo": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAD"
+ },
+ {
+  "id": "d4",
+  "text": "Yeah, Dad. We'll go. When it's warmer.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.0,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN_MID"
+ },
+ {
+  "id": "d5",
+  "text": "It gets warmer. It gets cold again. They never go."
+ },
+ {
+  "id": "d5b",
+  "text": "Sometimes Dan hears his dad in the garage, cleaning the old fishing rods. Dan always means to go down. He never does."
+ },
+ {
+  "id": "d6",
+  "text": "The phone rings on a Tuesday in March. Dan is in the middle of a chase. He lets it ring."
+ },
+ {
+  "id": "d7",
+  "text": "It rings again. And again."
+ },
+ {
+  "id": "d8",
+  "text": "By the time he picks up, his mom has stopped crying, and his dad is gone."
+ },
+ {
+  "id": "d9",
+  "text": "At the funeral, Dan stands at the back. His hand keeps moving in his pocket, like it's holding something."
+ },
+ {
+  "id": "d9b",
+  "text": "That night he goes home and logs in. It's the only place where nothing has changed."
+ },
+ {
+  "id": "e0",
+  "text": "twenty fifty-two. Dan is fifty."
+ },
+ {
+  "id": "e1",
+  "text": "The house is quiet now. Just Dan, his mom, and the glow under his door."
+ },
+ {
+  "id": "e2",
+  "text": "He finds Maya online one night. She has a daughter with her eyes. She looks happy."
+ },
+ {
+  "id": "e3",
+  "text": "He writes, \"Hey, it's been a while.\" He deletes it. He writes it again. He deletes it again."
+ },
+ {
+  "id": "e4",
+  "text": "He goes back into the city that isn't real. There, everyone still knows his name."
+ },
+ {
+  "id": "e4b",
+  "text": "In there, Dan has a mansion by the sea, ten cars and a crew who follow him anywhere. Out here, he has a room."
+ },
+ {
+  "id": "e5",
+  "text": "Sam stops sending pictures. Not angry. Just tired of sending them to nobody."
+ },
+ {
+  "id": "e5b",
+  "text": "The crew changes every few years. New names, new voices. Nobody ever asks him where he lives, or how he is."
+ },
+ {
+  "id": "e6",
+  "text": "His mom gets slower on the stairs. She still brings the tray. Now it takes her a long time."
+ },
+ {
+  "id": "e7",
+  "text": "Danny, I'm going to bed. Don't stay up too late.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 3.0,
+   "delivery.tempo": -0.6
+  },
+  "who": "MOM_OLD"
+ },
+ {
+  "id": "e8",
+  "text": "Night, Mom.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.0,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN_MID"
+ },
+ {
+  "id": "e9",
+  "text": "He doesn't look up. He doesn't see how small she has become."
+ },
+ {
+  "id": "f0",
+  "text": "twenty sixty-two. Dan is sixty."
+ },
+ {
+  "id": "f1",
+  "text": "The tray doesn't come any more."
+ },
+ {
+  "id": "f2",
+  "text": "His mom's room is empty, the bed made, her glasses still on the nightstand."
+ },
+ {
+  "id": "f3",
+  "text": "The house is too big for one man and a controller."
+ },
+ {
+  "id": "f4",
+  "text": "Outside, the world has changed completely. Cars drive themselves. The trees on his street are taller than the house."
+ },
+ {
+  "id": "f5",
+  "text": "Dan only knows because once a year he opens the curtains to let a man read the meter."
+ },
+ {
+  "id": "f5b",
+  "text": "Food arrives by drone and waits on the doorstep. Nobody knocks any more. There's nobody left to knock."
+ },
+ {
+  "id": "f6",
+  "text": "On his sixtieth birthday, one message arrives. From Sam."
+ },
+ {
+  "id": "f7",
+  "text": "Happy birthday, old friend. I think about the old days a lot. I hope you're well.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 2.0,
+   "delivery.conversational": 1.0
+  },
+  "who": "SAM_OLD"
+ },
+ {
+  "id": "f8",
+  "text": "Dan reads it three times. He types \"thanks man\". He goes back to the game."
+ },
+ {
+  "id": "g0",
+  "text": "twenty eighty-two. Dan is eighty."
+ },
+ {
+  "id": "g1",
+  "text": "His hands shake now. The buttons are harder to press. The glasses keep sliding down his nose."
+ },
+ {
+  "id": "g2",
+  "text": "One night, a message appears on the screen. The servers are shutting down. The city that isn't real is closing forever."
+ },
+ {
+  "id": "g3",
+  "text": "Dan plays all night. One last heist. One last drive along the coast."
+ },
+ {
+  "id": "g3b",
+  "text": "At three in the morning, the last few players gather on a rooftop in the game and say goodbye. Dan realises he never knew any of their real names."
+ },
+ {
+  "id": "g4",
+  "text": "At dawn the screen goes black. In the dark glass, he sees a face he doesn't recognise."
+ },
+ {
+  "id": "g5",
+  "text": "An old man. White hair. Tired eyes. Alone in a room full of empty boxes."
+ },
+ {
+  "id": "g5b",
+  "text": "He tries to remember the last time someone hugged him. He can't."
+ },
+ {
+  "id": "g6",
+  "text": "For the first time in fifty-six years, the room is completely silent."
+ },
+ {
+  "id": "g7",
+  "text": "He thinks about the lake. The tray outside the door. A car pulling away in the summer of twenty twenty-eight."
+ },
+ {
+  "id": "g8",
+  "text": "Just one more mission.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 3.0,
+   "emotions.sad": 1.0,
+   "delivery.tempo": -0.6
+  },
+  "who": "DAN_OLD"
+ },
+ {
+  "id": "g9",
+  "text": "But there's nothing left to play. And nobody left to play it for."
+ },
+ {
+  "id": "h0",
+  "text": "And then a sound. Keys. A coat. A voice from the doorway."
+ },
+ {
+  "id": "h1",
+  "text": "Are you coming? Everyone's already there.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "h2",
+  "text": "November twenty twenty-six. Dan is twenty-four. The pizza is on the floor. The controller is warm in his hands."
+ },
+ {
+  "id": "h3",
+  "text": "On the screen, the sun is coming up over the city that isn't real."
+ },
+ {
+  "id": "h4",
+  "text": "He looks at the screen. Then he looks at her."
+ },
+ {
+  "id": "h5",
+  "text": "And he puts the controller down."
+ },
+ {
+  "id": "h6",
+  "text": "Yeah. I'm coming.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "h7",
+  "text": "The game will still be there tomorrow. The people you love might not be. If this story felt a little too familiar, watch this one next."
+ }
+]

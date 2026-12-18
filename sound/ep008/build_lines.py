@@ -1,4 +1,4 @@
-"""Script (episodes/007-*.md) -> sound/ep008/ep008_lines.json. Character lines get their own ZONOS base voice."""
+"""Script (episodes/008-gta6.md) -> sound/ep008/ep008_lines.json. Character lines get their own ZONOS base voice."""
 import json, re, sys
 SRC = "episodes/008-gta6.md"
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
@@ -12,24 +12,27 @@ def year(m):
     return two(y // 100) + " " + (two(y % 100) if y % 100 >= 10 else "oh " + ONES[y % 100])
 V = {   # character -> (base voice, controls)
     "MAYA": ("Savannah_en-American_F_1", {"room.clean": 4, "delivery.conversational": 1.0}),
-    "MAYA_OLD": ("Savannah_en-American_F_1", {"room.clean": 4, "identity.age": 2.5, "emotions.sad": 1.0, "delivery.tempo": -0.5}),
-    "MOM": ("Imogen_en-British_F_1", {"room.clean": 2, "identity.age": 2.0}),
-    "DAUGHTER_KID": ("Imogen_en-British_F_1", {"room.clean": 4, "identity.age": -2.0, "pitch.pitch": 1.5}),
-    "DAUGHTER": ("Imogen_en-British_F_1", {"room.clean": 4, "identity.age": -0.5}),
+    "MOM": ("Imogen_en-British_F_1", {"room.clean": 3, "identity.age": 2.0}),
+    "MOM_OLD": ("Imogen_en-British_F_1", {"room.clean": 3, "identity.age": 3.0, "delivery.tempo": -0.6}),
+    "DAD": ("Thaddeus_en-announcervoice_M_1", {"room.clean": 3, "identity.age": 2.5, "delivery.tempo": -0.5,
+                                               "delivery.conversational": 1.0}),
+    "SAM": ("Thaddeus_en-announcervoice_M_1", {"room.clean": 4, "identity.age": -1.0, "delivery.conversational": 1.5}),
+    "SAM_OLD": ("Thaddeus_en-announcervoice_M_1", {"room.clean": 4, "identity.age": 2.0, "delivery.conversational": 1.0}),
     "DAN": ("Wyatt_en-American_M_1", {"room.clean": 4, "identity.age": -0.5, "delivery.conversational": 1.0}),
+    "DAN_MID": ("Wyatt_en-American_M_1", {"room.clean": 4, "identity.age": 1.0, "delivery.conversational": 1.0}),
+    "DAN_OLD": ("Wyatt_en-American_M_1", {"room.clean": 4, "identity.age": 3.0, "emotions.sad": 1.0,
+                                          "delivery.tempo": -0.6}),
 }
-OVERRIDE = {"c7": "DAUGHTER_KID", "g3": "MAYA_OLD"}
+OVERRIDE = {"d4": "DAN_MID", "e8": "DAN_MID", "e7": "MOM_OLD", "f7": "SAM_OLD", "g8": "DAN_OLD"}
 out = []
 for raw in open(SRC):
     m = re.match(r"^([a-h]\d+[a-z]?)\.\s+(.*)$", raw.strip())
     if not m: continue
     lid, t = m.groups()
     who = None
-    sm = re.match(r'^(MAYA|MOM|DAUGHTER|DAN)\b[^:]*:\s*"?(.*?)"?\s*$', t)
+    sm = re.match(r'^(MAYA|MOM|DAD|SAM|DAN)\b[^:]*:\s*"?(.*?)"?\s*$', t)
     if sm:
         who, t = sm.group(1), sm.group(2)
-    elif lid == "h3":
-        who, t = "DAN", t.strip('"')
     who = OVERRIDE.get(lid, who)
     t = t.replace("U.S.", "US").replace("Agent", "agent")
     t = re.sub(r"\b(19|20)\d\d\b", year, t)
