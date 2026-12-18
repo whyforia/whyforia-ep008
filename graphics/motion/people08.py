@@ -417,6 +417,67 @@ def pad(c, x, y, s=1.0, skin=None, mirror=True, rot=0.0, hands=True, flip=False)
     c.restore()
 
 
+def pad_back(c, x, y, s=1.0, skin=(0.95, 0.78, 0.63), glow=(0.37, 0.75, 1.0), t=0.0):
+    """The pad as the TV sees it (owner, 18 Dec 2026: "be creative"): we look at its BACK. Shoulder buttons and
+    triggers on the top edge, a light bar in the middle, the two grips going down towards his belly, and his
+    fingers curled round the grips with the index fingers on the triggers. Thumbs are on the other side, hidden.
+    That is exactly what a person holding a pad looks like from the front."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    # triggers (behind the shell)
+    for side in (-1, 1):
+        c.new_path(); c.move_to(side * 70, -40); c.curve_to(side * 76, -86, side * 150, -92, side * 158, -46)
+        c.close_path(); fs(c, hx("3A3F4C"), 6)
+    # shell
+    c.new_path()
+    c.move_to(-150, -44); c.curve_to(-60, -60, 60, -60, 150, -44)
+    c.curve_to(196, -30, 212, 40, 196, 108); c.curve_to(184, 150, 130, 150, 116, 104)
+    c.curve_to(104, 64, 80, 40, 40, 38); c.line_to(-40, 38)
+    c.curve_to(-80, 40, -104, 64, -116, 104); c.curve_to(-130, 150, -184, 150, -196, 108)
+    c.curve_to(-212, 40, -196, -30, -150, -44); c.close_path(); fs(c, hx("2B2F3A"), 8)
+    # shoulder buttons
+    for side in (-1, 1):
+        c.new_path(); c.move_to(side * 82, -48); c.curve_to(side * 100, -62, side * 140, -60, side * 156, -44)
+        stroke(c, 12, hx("4A5060"))
+    # light bar (in the game's colour)
+    c.new_path(); c.rectangle(-46, -34, 92, 14); c.set_source_rgba(*glow, 0.6 + 0.3 * math.sin(t * 3)); c.fill()
+    c.new_path(); c.rectangle(-46, -34, 92, 14); stroke(c, 3)
+    # hands: index fingers on the triggers, three fingers curled round each grip
+    for side in (-1, 1):
+        c.new_path(); c.move_to(side * 96, -60); c.curve_to(side * 106, -86, side * 150, -86, side * 150, -60)
+        c.curve_to(side * 150, -44, side * 106, -44, side * 96, -60); c.close_path(); fs(c, skin, 5)   # index
+        for k in range(3):
+            yy = 18 + k * 30
+            c.new_path(); c.move_to(side * 132, yy); c.curve_to(side * 132, yy - 16, side * 214, yy - 16, side * 214, yy)
+            c.curve_to(side * 214, yy + 16, side * 132, yy + 16, side * 132, yy); c.close_path(); fs(c, skin, 5)
+        c.new_path(); c.move_to(side * 200, -34); c.curve_to(side * 232, -20, side * 236, 90, side * 210, 120)
+        stroke(c, 6)                                                                                  # palm edge
+    c.restore()
+
+
+def pov_pad(c, x, y, s=1.0, skin=(0.95, 0.78, 0.63), sleeve=(0.16, 0.62, 0.56), t=0.0, press=0):
+    """Close-up from his own eyes: the pad's face, his thumbs on the stick and the buttons, sleeves coming in
+    from the bottom corners. For the cut-ins between the wide shots."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for side in (-1, 1):   # forearms
+        c.new_path(); c.move_to(side * 420, 520); c.line_to(side * 190, 120); c.set_line_cap(1)
+        stroke(c, 190); c.new_path(); c.move_to(side * 420, 520); c.line_to(side * 190, 120); stroke(c, 176, sleeve)
+    pad(c, 0, 0, 1.6, skin=None, mirror=False)
+    for side in (-1, 1):   # palms under the grips, fingers round the outside
+        c.new_path(); c.move_to(side * 200, 40); c.curve_to(side * 330, 70, side * 340, 220, side * 250, 250)
+        c.curve_to(side * 180, 270, side * 150, 180, side * 170, 100); c.close_path(); fs(c, skin, 8)
+    # thumbs: left on the stick area, right on the buttons, pressing in turn
+    lp = 6 * math.sin(t * 14) if press else 0
+    c.new_path(); c.move_to(-290, 140); c.curve_to(-250, 40, -170, -10, -120, -8 + lp)
+    c.curve_to(-96, -6, -92, 24, -118, 34); c.curve_to(-170, 60, -230, 140, -250, 180); c.close_path()
+    fs(c, skin, 8)
+    c.new_path(); c.move_to(290, 140); c.curve_to(250, 40, 180, -14, 140, -30 - lp)
+    c.curve_to(114, -34, 108, 0, 132, 10); c.curve_to(180, 40, 230, 140, 250, 180); c.close_path(); fs(c, skin, 8)
+    for side in (-1, 1):   # thumbnails
+        c.new_path(); c.arc(side * 128 if side > 0 else -112, (-22 if side > 0 else 4) + (-lp if side > 0 else lp), 14, 0, TAU)
+        c.set_source_rgba(1, 1, 1, 0.55); c.fill()
+    c.restore()
+
+
 def bag(c, x, y, s=1.0, col="F4E3C1", items=True):
     """A shopping bag hanging from a hand at (x, y): handles up to the hand, body below."""
     c.save(); c.translate(x, y); c.scale(s, s)
@@ -507,9 +568,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     hands = {"stand": ((-sh - 10, rest_y), (sh + 10, rest_y))}
     base = pose.replace("sit_", "")
     if base in ("pad",):
-        # held in front of the belly, seen from the TV: the grips point back towards him (up in the picture),
-        # the buttons face up at him (owner, 18 Dec 2026, 13:19)
-        hands[pose] = ((-128, top + 214), (128, top + 214))
+        # seen from the TV we look at the BACK of the pad; the hands sit on its outer edges
+        hands[pose] = ((-150, top + 250), (150, top + 250))
     elif base == "pad_one":
         hands[pose] = ((-sh - 10, rest_y), (sh + 14, rest_y - 10))
     elif base == "pad_one_up":
@@ -567,7 +627,7 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
             bag(c, hxx, hyy - 20, 1.0)
             c.new_path(); c.arc(hxx, hyy, lw * 0.52, 0, TAU); fs(c, skin, 6)
     if base == "pad":
-        pad(c, 0, top + 290, 0.78, skin=skin, flip=True)
+        pad_back(c, 0, top + 250, 0.82, skin=skin, glow=glow if glow is not None else (0.37, 0.75, 1.0), t=t)
     if base in ("pad_one", "pad_one_up"):
         # one hand closes round ONE grip of the pad; the pad hangs (or is held up) from that grip
         sc = 0.62
