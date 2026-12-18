@@ -1,7 +1,7 @@
 [
  {
   "id": "b3x1",
-  "text": "A hundred percent.",
+  "text": "Hundred percent. Wouldn't miss it.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
    "room.clean": 4,
@@ -12,7 +12,7 @@
  },
  {
   "id": "b3x2",
-  "text": "One hundred percent.",
+  "text": "Hundred percent, bro. Wouldn't miss it.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
    "room.clean": 4,
@@ -23,7 +23,7 @@
  },
  {
   "id": "b3x3",
-  "text": "Hundred percent, man.",
+  "text": "Course I'm coming. Hundred percent.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
    "room.clean": 4,
