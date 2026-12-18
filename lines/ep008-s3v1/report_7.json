@@ -1,0 +1,32 @@
+[
+  {
+    "id": "e2",
+    "text": "You used to love fishing with me. Remember the lake? Bring the boy. Let's go, the three of us.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 8.07,
+        "words_heard": 1.0,
+        "heard": "You used to love fishing with me.  Remember the lake, bring the boy.  Let's go, the three of us.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "text": "On the screen, the sun is coming up over the city that isn't real.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "On the screen, the sun is coming up over the city that isn't real.",
+        "gen_s": 3.4
+      }
+    ]
+  }
+]
