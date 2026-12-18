@@ -1,0 +1,297 @@
+[
+  {
+    "id": "a1",
+    "text": "The pizza is on the floor. The curtains are closed. His phone is on silent.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "The pizza is on the floor. The curtains are closed. His phone is on silent.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "a7",
+    "text": "This is the story of the next fifty-six years. And of that one more mission.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.875,
+        "heard": "This is the story of the next 56 years, and of that one more mission.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "b5b",
+    "text": "Inside the game it's always summer. He prefers it there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Inside the game it's always summer. He prefers it there.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "January twenty twenty-eight. Leo is born at four in the morning, with a lot of hair and a very loud voice.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 6.0,
+        "words_heard": 0.818,
+        "heard": "January, 2028. Leo is born at 4 in the morning, with a lot of hair and a very loud voice.",
+        "gen_s": 5.6
+      },
+      {
+        "seed": 121,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 0.864,
+        "heard": "January 2028. Leo is born at four in the morning, with a lot of hair and a very loud voice.",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "When she gets home, Dan is still in the middle of something. He doesn't hear the bags hit the floor.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "When she gets home, Dan is still in the middle of something.  He doesn't hear the bags hit the floor.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "d0",
+    "text": "Twenty thirty-two. Dan is thirty. His friends get married, one by one. He sends a heart under the photos.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 7.8,
+        "words_heard": 0.8,
+        "heard": "2032. Dan is 30. His friends get married one by one. He sends a heart under the photos.",
+        "gen_s": 6.6
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 7.0,
+        "words_heard": 0.8,
+        "heard": "2032, Dan is 30. His friends get married, one by one. He sends a heart under the photos.",
+        "gen_s": 6.1
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 0.8,
+        "heard": "2032. Dan is 30. His friends get married, one by one. He sends a heart under the photos.",
+        "gen_s": 5.9
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "Maya takes the photo at the school gate. In the photo, there's an empty space where a dad should be.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 0.95,
+        "heard": "Mai takes the photo at the school gate.  In the photo there's an empty space where a dad should be.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "text": "Twenty thirty-eight. Leo's school play. He's a tree, with one line, and he practised it for a month.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 6.27,
+        "words_heard": 0.789,
+        "heard": "2038, Leo's school play. He's a tree with one line, and he practiced it for a month.",
+        "gen_s": 5.7
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 6.4,
+        "words_heard": 0.789,
+        "heard": "2038, Leo's school play. He's a tree with one line, and he practiced it for a month.",
+        "gen_s": 5.8
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 6.4,
+        "words_heard": 0.789,
+        "heard": "2038. Leo's school play. He's a tree with one line and he practiced it for a month.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "It gets warmer. It gets cold again. They never go.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "It gets warmer, it gets cold again, they never go.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "e11",
+    "text": "It's not really a two-player thing, kid. Maybe tomorrow.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "It's not really a two-player thing, kid.  Maybe tomorrow.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "I stayed for him. He's grown up now. And I don't think you even noticed.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.67,
+        "words_heard": 1.0,
+        "heard": "I stayed for him, he's grown up now, and I don't think you even noticed.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "f13",
+    "text": "Dan goes. He sits at the very back. He leaves before the first dance, because the game has a new update tonight.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "Dan goes. He sits at the very back. He leaves before the first dance because the game has a new update tonight.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "f21",
+    "text": "His mom gets slower on the stairs. She still brings the tray. Now it takes her a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 0.947,
+        "heard": "His mum gets slower on the stairs. She still brings the tray. Now it takes her a long time.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "Food arrives by drone and waits on the doorstep. Nobody knocks anymore. There's nobody left to knock.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "Food arrives by drone and waits on the doorstep.  Nobody knocks anymore.  There's nobody left to knock.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "One night, a message appears on the screen. The servers are shutting down. The city that isn't real is closing forever.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 6.27,
+        "words_heard": 1.0,
+        "heard": "One night a message appears on the screen. The servers are shutting down.  The city that isn't real is closing forever.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "h9",
+    "text": "Just one more mission.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "Just one more mission.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "i5",
+    "text": "And he puts the controller down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 1.87,
+        "words_heard": 1.0,
+        "heard": "And he puts the controller down.",
+        "gen_s": 2.8
+      }
+    ]
+  }
+]
