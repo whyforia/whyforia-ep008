@@ -75,7 +75,7 @@ for l in L:
     misses, extras, heard, closed, pauses, lows = [], [], {}, [], [], []
     for name, m in models.items():
         segs, _ = m.transcribe(x16, language="en", beam_size=5, word_timestamps=True,
-                               initial_prompt=os.environ.get("ASR_PROMPT", "Sensor Tower, Aza Raskin, Meta, YouTube, Instagram, technoference, Maya, Dan, Gen Z."))
+                               initial_prompt=os.environ.get("ASR_PROMPT", "GTA 6, Maya, Dan, Leo, Sam, heist, controller, servers."))
         segs = list(segs)
         words = [w for s in segs for w in s.words]
         hyp = norm(" ".join(w.word for w in words))
