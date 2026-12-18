@@ -1,0 +1,33 @@
+[
+  {
+    "id": "b3x3",
+    "text": "Hundred percent, man.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 71,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 0.0,
+        "heard": "100% men.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 171,
+        "ok": false,
+        "dur_s": 2.07,
+        "words_heard": 0.0,
+        "heard": "100% men.",
+        "gen_s": 2.3
+      },
+      {
+        "seed": 271,
+        "ok": false,
+        "dur_s": 4.87,
+        "words_heard": 0.667,
+        "heard": "100% man, I has in percent man.",
+        "gen_s": 3.6
+      }
+    ]
+  }
+]
