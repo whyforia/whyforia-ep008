@@ -1,0 +1,105 @@
+[
+ {
+  "id": "a0g1",
+  "text": "November twenty twenty-six. Dan is twenty-four. G. T. A. Six, the game he waited half his life for, comes out tonight.",
+  "dur": 7.33,
+  "both_missed": [
+   "g",
+   "t",
+   "a"
+  ],
+  "extra_both": [
+   "gta"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.14,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four gta six the game he waited half his life for comes out tonight",
+   "medium.en": "november twenty twenty six dan is twenty four gta six the game he waited half his life for comes out tonight"
+  },
+  "ok": false
+ },
+ {
+  "id": "a0g2",
+  "text": "November twenty twenty-six. Dan is twenty-four. Gee Tee Ay six, the game he waited half his life for, comes out tonight.",
+  "dur": 7.93,
+  "both_missed": [
+   "gee",
+   "tee",
+   "ay"
+  ],
+  "extra_both": [
+   "gti"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.12,
+  "tail_cut": false,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four gti six the game he waited half his life for comes out tonight",
+   "medium.en": "november twenty twenty six dan is twenty four gti six the game he waited half his life for comes out tonight"
+  },
+  "ok": false
+ },
+ {
+  "id": "a0g3",
+  "text": "November twenty twenty-six. Dan is twenty-four. GTA Six, the game he waited half his life for, comes out tonight.",
+  "dur": 7.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.69,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four gta six the game he waited half his life for comes out tonight",
+   "medium.en": "november twenty twenty six dan is twenty four gta six the game he waited half his life for comes out tonight"
+  },
+  "ok": true
+ },
+ {
+  "id": "a0g4",
+  "text": "November twenty twenty-six. Dan is twenty-four. G-T-A six, the game he waited half his life for, comes out tonight.",
+  "dur": 7.8,
+  "both_missed": [
+   "g",
+   "t",
+   "a"
+  ],
+  "extra_both": [
+   "gta"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four gta six the game he waited half his life for comes out tonight",
+   "medium.en": "november twenty twenty six dan is twenty four gta six the game he waited half his life for comes out tonight"
+  },
+  "ok": false
+ },
+ {
+  "id": "a0g5",
+  "text": "November twenty twenty-six. Dan is twenty-four. Grand Theft Auto six, the game he waited half his life for, comes out tonight.",
+  "dur": 8.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 2.74,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four grand theft auto six the game he waited half his life for comes out tonight",
+   "medium.en": "november twenty twenty six dan is twenty four grand theft auto six the game he waited half his life for comes out tonight"
+  },
+  "ok": true
+ }
+]
