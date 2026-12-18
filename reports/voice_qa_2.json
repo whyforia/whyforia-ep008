@@ -1,0 +1,3353 @@
+[
+ {
+  "id": "a0",
+  "text": "November twenty twenty-six. Dan is twenty-four. G T A six, the game he waited half his life for, comes out tonight.",
+  "dur": 6.53,
+  "both_missed": [
+   "g",
+   "t",
+   "a",
+   "six"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.12,
+  "tail_cut": false,
+  "wps": 3.52,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four the game he waited half his life for comes out tonight",
+   "medium.en": "november twenty twenty six dan is twenty four the game he waited half his life for comes out tonight"
+  },
+  "ok": false
+ },
+ {
+  "id": "a1",
+  "text": "The pizza is on the floor. The curtains are closed. His phone is on silent.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "the pizza is on the floor the curtains are closed his phone is on silent",
+   "medium.en": "the pizza is on the floor the curtains are closed his phone is on silent"
+  },
+  "ok": true
+ },
+ {
+  "id": "a1b",
+  "text": "He has a new controller, a new headset and a whole weekend. He has never been this happy.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.98,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "he has a new controller a new headset and a whole weekend he has never been this happy",
+   "medium.en": "he has a new controller a new headset and a whole weekend he has never been this happy"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "Maya leans in the doorway with her coat on.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "maya leans in the doorway with her coat on",
+   "medium.en": "maya leans in the doorway with her coat on"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "Are you coming? Everyone's already there.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.73,
+  "heard": {
+   "large-v3": "are you coming everyone's already there",
+   "medium.en": "are you coming everyone's already there"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "Five minutes. One more mission.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 1.67,
+  "heard": {
+   "large-v3": "five minutes one more mission",
+   "medium.en": "five minutes one more mission"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "She waits. Then the door closes, very quietly.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.31,
+  "heard": {
+   "large-v3": "she waits then the door closes very quietly",
+   "medium.en": "she waits then the door closes very quietly"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "Dan doesn't hear it. On the screen, the sun is coming up over a city that isn't real.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.55,
+  "heard": {
+   "large-v3": "dan doesn't hear it on the screen the sun is coming up over a city that isn't real",
+   "medium.en": "dan doesn't hear it on the screen the sun is coming up over a city that isn't real"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6b",
+  "text": "In there he can be anyone. A getaway driver. A millionaire. A legend. Out here he's just Dan, and Dan can wait.",
+  "dur": 7.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.08,
+  "tail_cut": false,
+  "wps": 2.8,
+  "heard": {
+   "large-v3": "in there he can be anyone a getaway driver a millionaire a legend out here he's just dan and dan can wait",
+   "medium.en": "in there he can be anyone a getaway driver a millionaire a legend out here he's just dan and dan can wait"
+  },
+  "ok": false
+ },
+ {
+  "id": "a7",
+  "text": "This is the story of the next fifty-six years. And of that one more mission.",
+  "dur": 4.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.28,
+  "tail_cut": false,
+  "wps": 3.43,
+  "heard": {
+   "large-v3": "this is the story of the next fifty six years and of that one more mission",
+   "medium.en": "this is the story of the next fifty six years and of that one more mission"
+  },
+  "ok": true
+ },
+ {
+  "id": "b0",
+  "text": "December twenty twenty-six. Dan has played every night for a month.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "december twenty twenty six dan has played every night for a month",
+   "medium.en": "december twenty twenty six dan has played every night for a month"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "He tells work he has the flu. He tells his friends he's busy. He tells himself it's only the beginning.",
+  "dur": 5.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "he tells work he has the flu he tells his friends he's busy he tells himself it's only the beginning",
+   "medium.en": "he tells work he has the flu he tells his friends he's busy he tells himself it's only the beginning"
+  },
+  "ok": true
+ },
+ {
+  "id": "b10",
+  "text": "I'm going to be a dad. I'm going to be the best dad ever.",
+  "dur": 7.13,
+  "both_missed": [
+   "i'm",
+   "going",
+   "be",
+   "a",
+   "dad",
+   "i'm",
+   "going",
+   "to",
+   "be",
+   "best",
+   "dad",
+   "ever"
+  ],
+  "extra_both": [
+   "between",
+   "boxes",
+   "car",
+   "carry",
+   "dan",
+   "eight",
+   "go",
+   "helps",
+   "into",
+   "maya's",
+   "missions",
+   "summer",
+   "them",
+   "things",
+   "twenty",
+   "two"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 1.14,
+  "tail_cut": false,
+  "wps": 1.96,
+  "heard": {
+   "large-v3": "summer twenty twenty eight maya's things go into boxes dan helps carry them to the car between two missions",
+   "medium.en": "summer twenty twenty eight maya's things go into boxes dan helps carry them to the car between two missions"
+  },
+  "ok": false
+ },
+ {
+  "id": "b11",
+  "text": "He means it. He always means it.",
+  "dur": 4.87,
+  "both_missed": [
+   "means",
+   "it",
+   "always",
+   "means",
+   "it"
+  ],
+  "extra_both": [
+   "and",
+   "away",
+   "back",
+   "car",
+   "continue",
+   "goes",
+   "presses",
+   "pulls",
+   "the",
+   "then",
+   "upstairs",
+   "waves",
+   "when"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 1.44,
+  "heard": {
+   "large-v3": "when the car pulls away he waves then he goes back upstairs and presses continue",
+   "medium.en": "when the car pulls away he waves then he goes back upstairs and presses continue"
+  },
+  "ok": false
+ },
+ {
+  "id": "b12",
+  "missing": true
+ },
+ {
+  "id": "b1b",
+  "text": "Around five in the morning, he sees real light under the curtains and feels a little bit guilty. Then the feeling passes.",
+  "dur": 6.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.06,
+  "tail_cut": false,
+  "wps": 3.27,
+  "heard": {
+   "large-v3": "around five in the morning he sees real light under the curtains and feels a little bit guilty then the feeling passes",
+   "medium.en": "around five in the morning he sees real light under the curtains and feels a little bit guilty then the feeling passes"
+  },
+  "ok": false
+ },
+ {
+  "id": "b2",
+  "text": "Bro, it's my birthday Saturday. You're coming, right?",
+  "dur": 4.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 1.74,
+  "heard": {
+   "large-v3": "bro it's my birthday saturday you're coming right",
+   "medium.en": "bro it's my birthday saturday you're coming right"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "Hundred percent.",
+  "dur": 9.0,
+  "both_missed": [],
+  "extra_both": [
+   "free",
+   "i",
+   "might",
+   "one",
+   "you"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 0.22,
+  "heard": {
+   "large-v3": "one hundred percent i might you one i free with thing",
+   "medium.en": "hundred percent i might you one i free within"
+  },
+  "ok": false
+ },
+ {
+  "id": "b4",
+  "text": "Saturday comes. There's a new heist. Sam's birthday goes by in a group chat Dan never opens.",
+  "dur": 6.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.94,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "saturday comes there's a new heist sam's birthday goes by in a group chat dan never opens",
+   "medium.en": "saturday comes there's a new heist sam's birthday goes by in a group chat dan never opens"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "Spring twenty twenty-seven. The windows of his room stay closed. Outside, the trees turn green without him.",
+  "dur": 7.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "spring twenty twenty seven the windows of his room stay closed outside the trees turn green without him",
+   "medium.en": "spring twenty twenty seven the windows of his room stay closed outside the trees turn green without him"
+  },
+  "ok": false
+ },
+ {
+  "id": "b5b",
+  "text": "Inside the game it's always summer. He prefers it there.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "inside the game it's always summer he prefers it there",
+   "medium.en": "inside the game it's always summer he prefers it there"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "One evening, Maya sits on the edge of the bed, holding something small and white.",
+  "dur": 3.93,
+  "both_missed": [
+   "one",
+   "evening",
+   "sits",
+   "on",
+   "the",
+   "edge",
+   "of",
+   "the",
+   "bed",
+   "holding",
+   "small",
+   "and",
+   "white"
+  ],
+  "extra_both": [
+   "asking",
+   "coming",
+   "else",
+   "he's",
+   "if",
+   "she",
+   "starts",
+   "stops"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.82,
+  "heard": {
+   "large-v3": "maya stops asking if he's coming she starts asking something else",
+   "medium.en": "maya stops asking if he's coming she starts asking something else"
+  },
+  "ok": false
+ },
+ {
+  "id": "b7",
+  "text": "Dan. Pause it. Please. Just for a second.",
+  "dur": 2.4,
+  "both_missed": [
+   "dan",
+   "pause",
+   "it",
+   "please",
+   "just",
+   "for",
+   "a",
+   "second"
+  ],
+  "extra_both": [
+   "do",
+   "even",
+   "this",
+   "us",
+   "want",
+   "you"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "do you even want this us",
+   "medium.en": "do you even want this us"
+  },
+  "ok": false
+ },
+ {
+  "id": "b8",
+  "text": "He pauses it. She turns the little test around. Two lines.",
+  "dur": 3.4,
+  "both_missed": [
+   "he",
+   "pauses",
+   "it",
+   "she",
+   "turns",
+   "the",
+   "little",
+   "test",
+   "around",
+   "two",
+   "lines"
+  ],
+  "extra_both": [
+   "course",
+   "do",
+   "finish",
+   "i",
+   "just",
+   "let",
+   "me",
+   "of",
+   "this"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 3.24,
+  "heard": {
+   "large-v3": "of course i do just let me finish this",
+   "medium.en": "of course i do just let me finish this"
+  },
+  "ok": false
+ },
+ {
+  "id": "b9",
+  "text": "He drops the controller. He laughs. He hugs her so hard she laughs too.",
+  "dur": 2.4,
+  "both_missed": [
+   "drops",
+   "the",
+   "controller",
+   "laughs",
+   "he",
+   "hugs",
+   "her",
+   "so",
+   "hard",
+   "she",
+   "laughs",
+   "too"
+  ],
+  "extra_both": [
+   "always",
+   "it",
+   "means"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 5.83,
+  "heard": {
+   "large-v3": "he means it he always means it",
+   "medium.en": "he means it he always means it"
+  },
+  "ok": false
+ },
+ {
+  "id": "c0",
+  "text": "January twenty twenty-eight. Leo is born at four in the morning, with a lot of hair and a very loud voice.",
+  "dur": 2.8,
+  "both_missed": [
+   "january",
+   "twenty",
+   "eight",
+   "leo",
+   "born",
+   "at",
+   "four",
+   "in",
+   "the",
+   "morning",
+   "with",
+   "a",
+   "lot",
+   "of",
+   "hair",
+   "and",
+   "a",
+   "very",
+   "loud",
+   "voice"
+  ],
+  "extra_both": [
+   "dan",
+   "thirty",
+   "two"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 7.86,
+  "heard": {
+   "large-v3": "twenty thirty two dan is thirty",
+   "medium.en": "twenty thirty two dan is thirty"
+  },
+  "ok": false
+ },
+ {
+  "id": "c1",
+  "text": "For one whole week, the controller stays in a drawer.",
+  "dur": 4.27,
+  "both_missed": [
+   "for",
+   "whole",
+   "week",
+   "controller",
+   "stays",
+   "in",
+   "a",
+   "drawer"
+  ],
+  "extra_both": [
+   "a",
+   "by",
+   "friends",
+   "get",
+   "he",
+   "heart",
+   "his",
+   "married",
+   "one",
+   "photos",
+   "sends",
+   "under"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 2.34,
+  "heard": {
+   "large-v3": "his friends get married one by one he sends a heart under the photos",
+   "medium.en": "his friends get married one by one he sends a heart under the photos"
+  },
+  "ok": false
+ },
+ {
+  "id": "c10",
+  "text": "Two seconds, I'm in the middle of a chase!",
+  "dur": 3.0,
+  "both_missed": [
+   "two",
+   "seconds",
+   "i'm",
+   "in",
+   "the",
+   "middle",
+   "of",
+   "a",
+   "chase"
+  ],
+  "extra_both": [
+   "eat",
+   "here",
+   "i'll",
+   "just",
+   "mom",
+   "tonight",
+   "up"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "i'll eat up here mom just tonight",
+   "medium.en": "i'll eat up here mom just tonight"
+  },
+  "ok": false
+ },
+ {
+  "id": "c11",
+  "text": "When he looks up, Leo is sitting on the carpet, clapping. The first steps are already over.",
+  "dur": 4.2,
+  "both_missed": [
+   "when",
+   "he",
+   "looks",
+   "up",
+   "leo",
+   "is",
+   "sitting",
+   "on",
+   "carpet",
+   "clapping",
+   "first",
+   "steps",
+   "are",
+   "already",
+   "over"
+  ],
+  "extra_both": [
+   "a",
+   "becomes",
+   "door",
+   "every",
+   "just",
+   "night",
+   "outside",
+   "plate",
+   "tonight",
+   "tray"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 4.05,
+  "heard": {
+   "large-v3": "just tonight becomes every night the plate becomes a tray outside the door",
+   "medium.en": "just tonight becomes every night the plate becomes a tray outside the door"
+  },
+  "ok": false
+ },
+ {
+  "id": "c12",
+  "missing": true
+ },
+ {
+  "id": "c13",
+  "missing": true
+ },
+ {
+  "id": "c14",
+  "missing": true
+ },
+ {
+  "id": "c1b",
+  "missing": true
+ },
+ {
+  "id": "c2",
+  "text": "Then Leo starts sleeping through the night. And Dan doesn't.",
+  "dur": 3.4,
+  "both_missed": [
+   "then",
+   "leo",
+   "starts",
+   "sleeping",
+   "through",
+   "the",
+   "night",
+   "and",
+   "doesn't"
+  ],
+  "extra_both": [
+   "a",
+   "boy",
+   "has",
+   "he",
+   "little",
+   "now",
+   "picture",
+   "sam",
+   "sends"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "sam has a little boy now he sends dan a picture",
+   "medium.en": "sam has a little boy now he sends dan a picture"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3",
+  "text": "A Saturday in March. The fridge is empty. Maya asks Dan to come to the shop with them.",
+  "dur": 5.87,
+  "both_missed": [
+   "a",
+   "saturday",
+   "in",
+   "march",
+   "the",
+   "fridge",
+   "is",
+   "empty",
+   "maya",
+   "asks",
+   "dan",
+   "to",
+   "to",
+   "the",
+   "shop",
+   "with",
+   "them"
+  ],
+  "extra_both": [
+   "big",
+   "getting",
+   "he's",
+   "him",
+   "see",
+   "should",
+   "so",
+   "you"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "you should come see him he's getting so big",
+   "medium.en": "you should come see him he's getting so big"
+  },
+  "ok": false
+ },
+ {
+  "id": "c4",
+  "text": "Go ahead, I'll catch up. I'm in the middle of something.",
+  "dur": 5.13,
+  "both_missed": [
+   "go",
+   "ahead",
+   "i'll",
+   "catch",
+   "up",
+   "i'm",
+   "in",
+   "the",
+   "middle",
+   "of",
+   "something"
+  ],
+  "extra_both": [
+   "for",
+   "next",
+   "sure",
+   "weekend",
+   "with"
+  ],
+  "low_both": [
+   "next"
+  ],
+  "closed": false,
+  "pause_max": 1.94,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "next weekend for sure with three",
+   "medium.en": "next weekend for sure with free"
+  },
+  "ok": false
+ },
+ {
+  "id": "c5",
+  "text": "He doesn't catch up. Maya walks home in the rain with Leo in the baby carrier on her chest and four heavy bags in her hands.",
+  "dur": 7.0,
+  "both_missed": [
+   "he",
+   "doesn't",
+   "catch",
+   "up",
+   "maya",
+   "walks",
+   "home",
+   "in",
+   "rain",
+   "with",
+   "leo",
+   "in",
+   "the",
+   "baby",
+   "carrier",
+   "on",
+   "her",
+   "chest",
+   "and",
+   "four",
+   "heavy",
+   "bags",
+   "in",
+   "her",
+   "hands"
+  ],
+  "extra_both": [
+   "a",
+   "an",
+   "another",
+   "every",
+   "game",
+   "gets",
+   "is",
+   "new",
+   "one",
+   "reason",
+   "stay",
+   "then",
+   "to",
+   "update"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 2.68,
+  "tail_cut": false,
+  "wps": 3.71,
+  "heard": {
+   "large-v3": "the game gets an update then another one every update is a new reason to stay",
+   "medium.en": "the game gets an update then another one every update is a new reason to stay"
+  },
+  "ok": false
+ },
+ {
+  "id": "c6",
+  "text": "She stops on every corner to rest her arms. Leo sleeps through all of it, warm against her.",
+  "dur": 5.93,
+  "both_missed": [
+   "she",
+   "stops",
+   "on",
+   "every",
+   "corner",
+   "to",
+   "rest",
+   "her",
+   "arms",
+   "leo",
+   "sleeps",
+   "through",
+   "all",
+   "of",
+   "it",
+   "warm",
+   "against",
+   "her"
+  ],
+  "extra_both": [
+   "a",
+   "barely",
+   "becomes",
+   "can",
+   "do",
+   "does",
+   "he",
+   "his",
+   "in",
+   "job",
+   "no",
+   "pyjamas",
+   "then"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "his job becomes a job he can do in pyjamas then a job he barely does then no job",
+   "medium.en": "his job becomes a job he can do in pyjamas then a job he barely does then no job"
+  },
+  "ok": false
+ },
+ {
+  "id": "c7",
+  "text": "When she gets home, Dan is still in the middle of something. He doesn't hear the bags hit the floor.",
+  "dur": 4.47,
+  "both_missed": [
+   "when",
+   "she",
+   "gets",
+   "home",
+   "dan",
+   "is",
+   "in",
+   "middle",
+   "of",
+   "something",
+   "he",
+   "doesn't",
+   "hear",
+   "the",
+   "bags",
+   "hit",
+   "the",
+   "floor"
+  ],
+  "extra_both": [
+   "are",
+   "at",
+   "back",
+   "he",
+   "his",
+   "house",
+   "into",
+   "moves",
+   "old",
+   "on",
+   "posters",
+   "room",
+   "the",
+   "wall"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 4.47,
+  "heard": {
+   "large-v3": "he moves back into his old room at his parents' house the posters are still on the wall",
+   "medium.en": "he moves back into his old room at his parents house the posters are still on the wall"
+  },
+  "ok": false
+ },
+ {
+  "id": "c8",
+  "text": "Summer twenty twenty-nine. Leo is learning to walk, holding on to the sofa, one step, then two.",
+  "dur": 2.13,
+  "both_missed": [
+   "summer",
+   "twenty",
+   "twenty",
+   "nine",
+   "leo",
+   "is",
+   "learning",
+   "to",
+   "walk",
+   "holding",
+   "on",
+   "to",
+   "the",
+   "sofa",
+   "one",
+   "step",
+   "then",
+   "two"
+  ],
+  "extra_both": [
+   "a",
+   "evening",
+   "every",
+   "his",
+   "knocks",
+   "mum",
+   "plate",
+   "with"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 8.45,
+  "heard": {
+   "large-v3": "his mum knocks every evening with a plate",
+   "medium.en": "his mum knocks every evening with a plate"
+  },
+  "ok": false
+ },
+ {
+  "id": "c9",
+  "text": "Dan! Look! He's walking!",
+  "dur": 2.6,
+  "both_missed": [
+   "dan",
+   "look",
+   "he's",
+   "walking"
+  ],
+  "extra_both": [
+   "and",
+   "come",
+   "dinner's",
+   "love",
+   "ready",
+   "sit",
+   "us",
+   "with"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 1.54,
+  "heard": {
+   "large-v3": "dinner's ready love come and sit with us",
+   "medium.en": "dinner's ready love come and sit with us"
+  },
+  "ok": false
+ },
+ {
+  "id": "d0",
+  "text": "Twenty thirty-two. Dan is thirty. His friends get married, one by one. He sends a heart under the photos.",
+  "dur": 4.33,
+  "both_missed": [
+   "thirty",
+   "thirty",
+   "friends",
+   "get",
+   "married",
+   "one",
+   "by",
+   "one",
+   "he",
+   "sends",
+   "a",
+   "heart",
+   "under",
+   "photos"
+  ],
+  "extra_both": [
+   "at",
+   "forty",
+   "front",
+   "getting",
+   "hair",
+   "is",
+   "thin"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 4.62,
+  "heard": {
+   "large-v3": "twenty forty two dan is forty his hair is getting thin at the front",
+   "medium.en": "twenty forty two dan is forty his hair is getting thin at the front"
+  },
+  "ok": false
+ },
+ {
+  "id": "d1",
+  "text": "Sam has a little boy now too. He sends Dan a picture.",
+  "dur": 5.13,
+  "both_missed": [
+   "sam",
+   "a",
+   "little",
+   "boy",
+   "now",
+   "too",
+   "he",
+   "sends",
+   "dan",
+   "a",
+   "picture"
+  ],
+  "extra_both": [
+   "car",
+   "dad",
+   "forget",
+   "his",
+   "is",
+   "it",
+   "names",
+   "started",
+   "the",
+   "things",
+   "to",
+   "where",
+   "which",
+   "year"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 2.34,
+  "heard": {
+   "large-v3": "his dad has started to forget things names where the car is which year it is",
+   "medium.en": "his dad has started to forget things names where the car is which year it is"
+  },
+  "ok": false
+ },
+ {
+  "id": "d10",
+  "missing": true
+ },
+ {
+  "id": "d11",
+  "missing": true
+ },
+ {
+  "id": "d12",
+  "missing": true
+ },
+ {
+  "id": "d12b",
+  "missing": true
+ },
+ {
+  "id": "d13",
+  "missing": true
+ },
+ {
+  "id": "d14",
+  "missing": true
+ },
+ {
+  "id": "d15",
+  "missing": true
+ },
+ {
+  "id": "d16",
+  "missing": true
+ },
+ {
+  "id": "d17",
+  "missing": true
+ },
+ {
+  "id": "d2",
+  "text": "You should come see him. Bring Leo, they can play.",
+  "dur": 4.2,
+  "both_missed": [
+   "you",
+   "should",
+   "come",
+   "see",
+   "him",
+   "bring",
+   "leo",
+   "they",
+   "can",
+   "play"
+  ],
+  "extra_both": [
+   "a",
+   "dad",
+   "dan's",
+   "doorway",
+   "evening",
+   "for",
+   "his",
+   "in",
+   "long",
+   "of",
+   "one",
+   "room",
+   "stands",
+   "the",
+   "time"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.38,
+  "heard": {
+   "large-v3": "one evening his dad stands in the doorway of dan's room for a long time",
+   "medium.en": "one evening his dad stands in the doorway of dan's room for a long time"
+  },
+  "ok": false
+ },
+ {
+  "id": "d3",
+  "text": "Next weekend, for sure.",
+  "dur": 4.4,
+  "both_missed": [
+   "next",
+   "weekend",
+   "for",
+   "sure"
+  ],
+  "extra_both": [
+   "fishing",
+   "lake",
+   "love",
+   "me",
+   "remember",
+   "the",
+   "to",
+   "used",
+   "with",
+   "you"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 0.91,
+  "heard": {
+   "large-v3": "you used to love fishing with me remember the lake",
+   "medium.en": "you used to love fishing with me remember the lake"
+  },
+  "ok": false
+ },
+ {
+  "id": "d4",
+  "text": "The game gets an update. Then another one. Every update is a new reason to stay.",
+  "dur": 3.87,
+  "both_missed": [
+   "the",
+   "game",
+   "gets",
+   "an",
+   "update",
+   "then",
+   "another",
+   "one",
+   "every",
+   "update",
+   "is",
+   "a",
+   "new",
+   "reason",
+   "to",
+   "stay"
+  ],
+  "extra_both": [
+   "dad",
+   "go",
+   "it's",
+   "warmer",
+   "we'll",
+   "when",
+   "yeah"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.56,
+  "tail_cut": true,
+  "wps": 4.13,
+  "heard": {
+   "large-v3": "yeah dad we'll go when it's warmer",
+   "medium.en": "yeah dad we'll go when it's warmer"
+  },
+  "ok": false
+ },
+ {
+  "id": "d5",
+  "text": "His job becomes a job he can do in pyjamas. Then a job he barely does. Then no job. Maya works for both of them.",
+  "dur": 3.73,
+  "both_missed": [
+   "his",
+   "job",
+   "becomes",
+   "a",
+   "job",
+   "he",
+   "can",
+   "do",
+   "in",
+   "pyjamas",
+   "then",
+   "a",
+   "job",
+   "he",
+   "barely",
+   "does",
+   "then",
+   "no",
+   "job",
+   "maya",
+   "works",
+   "for",
+   "both",
+   "of",
+   "them"
+  ],
+  "extra_both": [
+   "again",
+   "cold",
+   "gets",
+   "go",
+   "it",
+   "never",
+   "they",
+   "warmer"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 6.7,
+  "heard": {
+   "large-v3": "it gets warmer it gets cold again they never go",
+   "medium.en": "it gets warmer it gets cold again they never go"
+  },
+  "ok": false
+ },
+ {
+  "id": "d6",
+  "text": "September twenty thirty-three. Leo is five. It's his first day of school.",
+  "dur": 5.53,
+  "both_missed": [
+   "september",
+   "twenty",
+   "thirty",
+   "three",
+   "leo",
+   "five",
+   "it's",
+   "his",
+   "first",
+   "day",
+   "school"
+  ],
+  "extra_both": [
+   "a",
+   "chase",
+   "dan",
+   "he",
+   "in",
+   "it",
+   "lets",
+   "march",
+   "middle",
+   "on",
+   "phone",
+   "ring",
+   "rings",
+   "the",
+   "tuesday"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.35,
+  "heard": {
+   "large-v3": "the phone rings on a tuesday in march dan is in the middle of a chase he lets it ring",
+   "medium.en": "the phone rings on a tuesday in march dan is in the middle of a chase he lets it ring"
+  },
+  "ok": false
+ },
+ {
+  "id": "d7",
+  "text": "Dan promised he would drive him. He played until four in the morning. He sleeps through the alarm.",
+  "dur": 2.4,
+  "both_missed": [
+   "dan",
+   "promised",
+   "he",
+   "would",
+   "drive",
+   "him",
+   "he",
+   "played",
+   "until",
+   "four",
+   "in",
+   "the",
+   "morning",
+   "he",
+   "sleeps",
+   "through",
+   "the",
+   "alarm"
+  ],
+  "extra_both": [
+   "again",
+   "and",
+   "it",
+   "rings"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 7.5,
+  "heard": {
+   "large-v3": "it rings again and again",
+   "medium.en": "it rings again and again"
+  },
+  "ok": false
+ },
+ {
+  "id": "d8",
+  "text": "Maya takes the photo at the school gate. In the photo, there's an empty space where a dad should be.",
+  "dur": 4.33,
+  "both_missed": [
+   "maya",
+   "takes",
+   "photo",
+   "at",
+   "the",
+   "school",
+   "gate",
+   "in",
+   "the",
+   "photo",
+   "there's",
+   "an",
+   "empty",
+   "space",
+   "where",
+   "a",
+   "should",
+   "be"
+  ],
+  "extra_both": [
+   "and",
+   "by",
+   "crying",
+   "gone",
+   "has",
+   "he",
+   "his",
+   "is",
+   "mum",
+   "picks",
+   "stopped",
+   "time",
+   "up"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.18,
+  "tail_cut": false,
+  "wps": 4.62,
+  "heard": {
+   "large-v3": "by the time he picks up his mum has stopped crying and his dad is gone",
+   "medium.en": "by the time he picks up his mum has stopped crying and his dad is gone"
+  },
+  "ok": false
+ },
+ {
+  "id": "d8b",
+  "missing": true
+ },
+ {
+  "id": "d9",
+  "text": "Twenty thirty-five. Leo is seven. Every evening he stands in the doorway with a ball.",
+  "dur": 5.87,
+  "both_missed": [
+   "twenty",
+   "thirty",
+   "five",
+   "leo",
+   "is",
+   "seven",
+   "every",
+   "evening",
+   "he",
+   "the",
+   "doorway",
+   "with",
+   "a",
+   "ball"
+  ],
+  "extra_both": [
+   "at",
+   "back",
+   "dan",
+   "funeral",
+   "hand",
+   "his",
+   "holding",
+   "it's",
+   "keeps",
+   "like",
+   "moving",
+   "pocket",
+   "something",
+   "the"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "at the funeral dan stands at the back his hand keeps moving in his pocket like it's holding something",
+   "medium.en": "at the funeral dan stands at the back his hand keeps moving in his pocket like it's holding something"
+  },
+  "ok": false
+ },
+ {
+  "id": "e0",
+  "text": "Twenty forty-two. Dan is forty. His hair is getting thin at the front.",
+  "dur": 3.13,
+  "both_missed": [
+   "forty",
+   "forty",
+   "his",
+   "hair",
+   "is",
+   "getting",
+   "thin",
+   "at",
+   "the",
+   "front"
+  ],
+  "extra_both": [
+   "fifty"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 1.1,
+  "tail_cut": false,
+  "wps": 4.47,
+  "heard": {
+   "large-v3": "twenty fifty two dan is fifty",
+   "medium.en": "twenty fifty two dan is fifty"
+  },
+  "ok": false
+ },
+ {
+  "id": "e1",
+  "text": "His own dad has started to forget things. Names. Where the car is. Which year it is.",
+  "dur": 4.6,
+  "both_missed": [
+   "own",
+   "dad",
+   "has",
+   "started",
+   "to",
+   "forget",
+   "things",
+   "names",
+   "where",
+   "car",
+   "is",
+   "which",
+   "year",
+   "it",
+   "is"
+  ],
+  "extra_both": [
+   "and",
+   "dan",
+   "door",
+   "glow",
+   "his",
+   "house",
+   "is",
+   "just",
+   "mum",
+   "now",
+   "quiet",
+   "the",
+   "under"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "the house is quiet now just dan his mum and the glow under his door",
+   "medium.en": "the house is quiet now just dan his mum and the glow under his door"
+  },
+  "ok": false
+ },
+ {
+  "id": "e10",
+  "missing": true
+ },
+ {
+  "id": "e11",
+  "missing": true
+ },
+ {
+  "id": "e12",
+  "missing": true
+ },
+ {
+  "id": "e13",
+  "missing": true
+ },
+ {
+  "id": "e2",
+  "text": "You used to love fishing with me. Remember the lake? Bring the boy. Let's go, the three of us.",
+  "dur": 5.13,
+  "both_missed": [
+   "you",
+   "used",
+   "to",
+   "love",
+   "fishing",
+   "me",
+   "remember",
+   "the",
+   "lake",
+   "bring",
+   "the",
+   "boy",
+   "let's",
+   "go",
+   "the",
+   "three",
+   "of",
+   "us"
+  ],
+  "extra_both": [
+   "a",
+   "daughter",
+   "eyes",
+   "finds",
+   "happy",
+   "has",
+   "he",
+   "her",
+   "looks",
+   "maya",
+   "night",
+   "one",
+   "online",
+   "she"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "he finds maya online one night she has a daughter with her eyes she looks happy",
+   "medium.en": "he finds maya online one night she has a daughter with her eyes she looks happy"
+  },
+  "ok": false
+ },
+ {
+  "id": "e3",
+  "text": "Yeah, Dad. We'll go. When it's warmer.",
+  "dur": 6.13,
+  "both_missed": [
+   "yeah",
+   "dad",
+   "we'll",
+   "go",
+   "when",
+   "warmer"
+  ],
+  "extra_both": [
+   "a",
+   "again",
+   "been",
+   "deletes",
+   "he",
+   "hey",
+   "it",
+   "while",
+   "writes"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 1.14,
+  "heard": {
+   "large-v3": "he writes hey it's been a while he deletes it he writes it again he deletes it again",
+   "medium.en": "he writes hey it's been a while he deletes it he writes it again he deletes it again"
+  },
+  "ok": false
+ },
+ {
+  "id": "e4",
+  "text": "It gets warmer. It gets cold again. They never go.",
+  "dur": 5.13,
+  "both_missed": [
+   "it",
+   "gets",
+   "warmer",
+   "it",
+   "gets",
+   "cold",
+   "again",
+   "they",
+   "never",
+   "go"
+  ],
+  "extra_both": [
+   "back",
+   "city",
+   "everyone",
+   "goes",
+   "he",
+   "his",
+   "into",
+   "isn't",
+   "knows",
+   "name",
+   "real",
+   "still",
+   "that",
+   "the",
+   "there"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 1.95,
+  "heard": {
+   "large-v3": "he goes back into the city that isn't real there everyone still knows his name",
+   "medium.en": "he goes back into the city that isn't real there everyone still knows his name"
+  },
+  "ok": false
+ },
+ {
+  "id": "e4b",
+  "text": "The fishing rods stay in the garage, wrapped in a plastic bag, waiting for a warmer day that never comes.",
+  "dur": 6.33,
+  "both_missed": [
+   "fishing",
+   "rods",
+   "stay",
+   "in",
+   "the",
+   "garage",
+   "wrapped",
+   "in",
+   "plastic",
+   "bag",
+   "waiting",
+   "for",
+   "warmer",
+   "day",
+   "that",
+   "never",
+   "comes"
+  ],
+  "extra_both": [
+   "a",
+   "and",
+   "anywhere",
+   "by",
+   "cars",
+   "crew",
+   "dan",
+   "follow",
+   "has",
+   "he",
+   "here",
+   "him",
+   "in",
+   "mansion",
+   "out",
+   "room",
+   "sea",
+   "ten",
+   "there",
+   "who"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.94,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "in there dan has a mansion by the sea ten cars and a crew who follow him anywhere out here he has a room",
+   "medium.en": "in there dan has a mansion by the sea ten cars and a crew who follow him anywhere out here he has a room"
+  },
+  "ok": false
+ },
+ {
+  "id": "e5",
+  "text": "The phone rings on a Tuesday in March. Dan is in the middle of a heist. He lets it ring.",
+  "dur": 4.73,
+  "both_missed": [
+   "the",
+   "phone",
+   "rings",
+   "on",
+   "a",
+   "tuesday",
+   "in",
+   "march",
+   "dan",
+   "is",
+   "in",
+   "the",
+   "middle",
+   "a",
+   "heist",
+   "he",
+   "lets",
+   "it",
+   "ring"
+  ],
+  "extra_both": [
+   "angry",
+   "just",
+   "nobody",
+   "not",
+   "pictures",
+   "sam",
+   "sending",
+   "them",
+   "tired",
+   "to"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 4.23,
+  "heard": {
+   "large-v3": "sam stops sending pictures not angry just tired of sending them to nobody",
+   "medium.en": "sam stop sending pictures not angry just tired of sending them to nobody"
+  },
+  "ok": false
+ },
+ {
+  "id": "e6",
+  "text": "It rings again. And again. By the time he picks up, his mom has stopped crying, and his dad is gone.",
+  "dur": 5.53,
+  "both_missed": [
+   "rings",
+   "again",
+   "and",
+   "again",
+   "by",
+   "the",
+   "he",
+   "picks",
+   "up",
+   "has",
+   "stopped",
+   "crying",
+   "and",
+   "his",
+   "dad",
+   "is",
+   "gone"
+  ],
+  "extra_both": [
+   "a",
+   "brings",
+   "gets",
+   "her",
+   "long",
+   "now",
+   "on",
+   "she",
+   "slower",
+   "stairs",
+   "still",
+   "takes",
+   "the",
+   "tray"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.8,
+  "heard": {
+   "large-v3": "his mum gets slower on the stairs she still brings the tray now it takes her a long time",
+   "medium.en": "his mom gets slower on the stairs she still brings the tray now it takes her a long time"
+  },
+  "ok": false
+ },
+ {
+  "id": "e7",
+  "text": "At the funeral, Dan stands at the back. His hand keeps moving in his pocket, like it's holding something.",
+  "dur": 3.53,
+  "both_missed": [
+   "at",
+   "the",
+   "funeral",
+   "dan",
+   "stands",
+   "at",
+   "the",
+   "back",
+   "his",
+   "hand",
+   "keeps",
+   "moving",
+   "in",
+   "his",
+   "pocket",
+   "like",
+   "it's",
+   "holding",
+   "something"
+  ],
+  "extra_both": [
+   "bed",
+   "danny",
+   "don't",
+   "going",
+   "i'm",
+   "late",
+   "stay",
+   "to",
+   "too",
+   "up"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 5.38,
+  "heard": {
+   "large-v3": "danny i'm going to bed don't stay up too late",
+   "medium.en": "danny i'm going to bed don't stay up too late"
+  },
+  "ok": false
+ },
+ {
+  "id": "e8",
+  "text": "Leo is fourteen and almost as tall as him. They stand side by side and don't know what to say to each other.",
+  "dur": 1.87,
+  "both_missed": [
+   "leo",
+   "is",
+   "fourteen",
+   "and",
+   "almost",
+   "as",
+   "tall",
+   "as",
+   "him",
+   "they",
+   "stand",
+   "side",
+   "by",
+   "side",
+   "and",
+   "don't",
+   "know",
+   "what",
+   "to",
+   "say",
+   "to",
+   "each",
+   "other"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 12.3,
+  "heard": {
+   "large-v3": "nightmom",
+   "medium.en": "night mom"
+  },
+  "ok": false
+ },
+ {
+  "id": "e9",
+  "text": "That evening, Leo knocks on Dan's door for the first time in years. He's holding his own controller.",
+  "dur": 3.6,
+  "both_missed": [
+   "that",
+   "evening",
+   "leo",
+   "knocks",
+   "on",
+   "dan's",
+   "door",
+   "for",
+   "the",
+   "first",
+   "time",
+   "in",
+   "years",
+   "he's",
+   "holding",
+   "his",
+   "own",
+   "controller"
+  ],
+  "extra_both": [
+   "become",
+   "doesn't",
+   "has",
+   "he",
+   "how",
+   "look",
+   "see",
+   "she",
+   "small",
+   "up"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 5.0,
+  "heard": {
+   "large-v3": "he doesn't look up he doesn't see how small she has become",
+   "medium.en": "he doesn't look up he doesn't see how small she has become"
+  },
+  "ok": false
+ },
+ {
+  "id": "f0",
+  "text": "August twenty forty-six. Leo is eighteen. The car is packed for college.",
+  "dur": 2.93,
+  "both_missed": [
+   "august",
+   "forty",
+   "six",
+   "leo",
+   "eighteen",
+   "the",
+   "car",
+   "is",
+   "packed",
+   "for",
+   "college"
+  ],
+  "extra_both": [
+   "dan",
+   "sixty",
+   "two"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 4.44,
+  "heard": {
+   "large-v3": "twenty sixty two dan is sixty",
+   "medium.en": "twenty sixty two dan is sixty"
+  },
+  "ok": false
+ },
+ {
+  "id": "f1",
+  "text": "He's leaving, Dan! Come down and say goodbye!",
+  "dur": 2.13,
+  "both_missed": [
+   "he's",
+   "leaving",
+   "dan",
+   "down",
+   "and",
+   "say",
+   "goodbye"
+  ],
+  "extra_both": [
+   "anymore",
+   "doesn't",
+   "the",
+   "tray"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.76,
+  "heard": {
+   "large-v3": "the tray doesn't come anymore",
+   "medium.en": "the tray doesn't come anymore"
+  },
+  "ok": false
+ },
+ {
+  "id": "f10",
+  "missing": true
+ },
+ {
+  "id": "f11",
+  "missing": true
+ },
+ {
+  "id": "f12",
+  "missing": true
+ },
+ {
+  "id": "f13",
+  "missing": true
+ },
+ {
+  "id": "f14",
+  "missing": true
+ },
+ {
+  "id": "f15",
+  "missing": true
+ },
+ {
+  "id": "f16",
+  "missing": true
+ },
+ {
+  "id": "f17",
+  "missing": true
+ },
+ {
+  "id": "f18",
+  "missing": true
+ },
+ {
+  "id": "f19",
+  "missing": true
+ },
+ {
+  "id": "f2",
+  "text": "Dan waves from the window, the controller in his other hand. Leo looks up for a second. Then he gets in the car.",
+  "dur": 4.4,
+  "both_missed": [
+   "dan",
+   "waves",
+   "from",
+   "window",
+   "controller",
+   "in",
+   "his",
+   "other",
+   "hand",
+   "leo",
+   "looks",
+   "up",
+   "for",
+   "a",
+   "second",
+   "then",
+   "he",
+   "gets",
+   "in",
+   "the",
+   "car"
+  ],
+  "extra_both": [
+   "bed",
+   "empty",
+   "her",
+   "his",
+   "is",
+   "made",
+   "nightstand",
+   "on",
+   "room",
+   "still"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 5.23,
+  "heard": {
+   "large-v3": "his mom's room is empty the bed made her glasses still on the nightstand",
+   "medium.en": "his mum's room is empty the bed made her glass is still on the nightstand"
+  },
+  "ok": false
+ },
+ {
+  "id": "f20",
+  "missing": true
+ },
+ {
+  "id": "f21",
+  "missing": true
+ },
+ {
+  "id": "f22",
+  "missing": true
+ },
+ {
+  "id": "f23",
+  "missing": true
+ },
+ {
+  "id": "f24",
+  "missing": true
+ },
+ {
+  "id": "f3",
+  "text": "In the back window of the car, a hand goes up. Then it slowly goes down.",
+  "dur": 2.8,
+  "both_missed": [
+   "in",
+   "back",
+   "window",
+   "of",
+   "the",
+   "car",
+   "hand",
+   "goes",
+   "up",
+   "then",
+   "it",
+   "slowly",
+   "goes",
+   "down"
+  ],
+  "extra_both": [
+   "and",
+   "big",
+   "controller",
+   "for",
+   "house",
+   "is",
+   "man",
+   "one",
+   "too"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 5.71,
+  "heard": {
+   "large-v3": "the house is too big for one man and a controller",
+   "medium.en": "the house is too big for one man and a controller"
+  },
+  "ok": false
+ },
+ {
+  "id": "f4",
+  "text": "When the car is gone, Maya sits at the kitchen table for a long time.",
+  "dur": 6.53,
+  "both_missed": [
+   "when",
+   "car",
+   "is",
+   "gone",
+   "maya",
+   "sits",
+   "at",
+   "kitchen",
+   "table",
+   "for",
+   "a",
+   "long",
+   "time"
+  ],
+  "extra_both": [
+   "are",
+   "cars",
+   "changed",
+   "completely",
+   "drive",
+   "has",
+   "his",
+   "house",
+   "on",
+   "outside",
+   "street",
+   "taller",
+   "than",
+   "the",
+   "themselves",
+   "trees",
+   "world"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.3,
+  "heard": {
+   "large-v3": "outside the world has changed completely cars drive themselves the trees on his street are taller than the house",
+   "medium.en": "outside the world has changed completely cars drive themselves the trees on his street are taller than the house"
+  },
+  "ok": false
+ },
+ {
+  "id": "f5",
+  "text": "I stayed for him. He's grown up now. And I don't think you even noticed.",
+  "dur": 4.47,
+  "both_missed": [
+   "i",
+   "stayed",
+   "for",
+   "him",
+   "he's",
+   "grown",
+   "up",
+   "now",
+   "and",
+   "i",
+   "don't",
+   "think",
+   "you",
+   "even",
+   "noticed"
+  ],
+  "extra_both": [
+   "a",
+   "because",
+   "curtains",
+   "dan",
+   "he",
+   "knows",
+   "let",
+   "man",
+   "meter",
+   "once",
+   "only",
+   "opens",
+   "read",
+   "the",
+   "to",
+   "year"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "dan only knows because once a year he opens the curtains to let a man read the meter",
+   "medium.en": "dan only knows because once a year he opens the curtains to let a man read the meter"
+  },
+  "ok": false
+ },
+ {
+  "id": "f6",
+  "text": "That winter, she leaves too. Very quietly, just like on launch night.",
+  "dur": 4.13,
+  "both_missed": [
+   "that",
+   "winter",
+   "she",
+   "leaves",
+   "too",
+   "very",
+   "quietly",
+   "just",
+   "like",
+   "launch",
+   "night"
+  ],
+  "extra_both": [
+   "arrives",
+   "birthday",
+   "from",
+   "his",
+   "message",
+   "one",
+   "sam",
+   "sixtieth"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "on his sixtieth birthday one message arrives from sam",
+   "medium.en": "on his sixtieth birthday one message arrives from sam"
+  },
+  "ok": false
+ },
+ {
+  "id": "f7",
+  "text": "Dan can't pay the rent alone. He moves back into his old room at his mom's house. The posters are still on the wall.",
+  "dur": 6.2,
+  "both_missed": [
+   "dan",
+   "can't",
+   "pay",
+   "rent",
+   "alone",
+   "he",
+   "moves",
+   "back",
+   "into",
+   "his",
+   "room",
+   "at",
+   "his",
+   "mom's",
+   "house",
+   "the",
+   "posters",
+   "are",
+   "still",
+   "on",
+   "the",
+   "wall"
+  ],
+  "extra_both": [
+   "a",
+   "about",
+   "birthday",
+   "days",
+   "friend",
+   "happy",
+   "hope",
+   "i",
+   "lot",
+   "old",
+   "think",
+   "well",
+   "you're"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.87,
+  "heard": {
+   "large-v3": "happy birthday old friend i think about the old days a lot i hope you're well",
+   "medium.en": "happy birthday old friend i think about the old days a lot i hope you're well"
+  },
+  "ok": false
+ },
+ {
+  "id": "f8",
+  "text": "His mom knocks every evening with a plate.",
+  "dur": 5.4,
+  "both_missed": [
+   "his",
+   "mom",
+   "knocks",
+   "every",
+   "evening",
+   "with",
+   "a",
+   "plate"
+  ],
+  "extra_both": [
+   "back",
+   "dan",
+   "game",
+   "goes",
+   "he",
+   "it",
+   "man",
+   "reads",
+   "thanks",
+   "the",
+   "three",
+   "times",
+   "to",
+   "types"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 1.16,
+  "tail_cut": false,
+  "wps": 1.48,
+  "heard": {
+   "large-v3": "dan reads it three times he types thanks man he goes back to the game",
+   "medium.en": "dan reads it three times he types thanks man he goes back to the game"
+  },
+  "ok": false
+ },
+ {
+  "id": "f9",
+  "missing": true
+ },
+ {
+  "id": "g0",
+  "text": "Twenty sixty-two. Dan is sixty. The tray doesn't come anymore.",
+  "dur": 2.8,
+  "both_missed": [
+   "sixty",
+   "sixty",
+   "the",
+   "tray",
+   "doesn't",
+   "come",
+   "anymore"
+  ],
+  "extra_both": [
+   "eighty"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 3.93,
+  "heard": {
+   "large-v3": "twenty eighty two dan is eighty",
+   "medium.en": "twenty eighty two dan is eighty"
+  },
+  "ok": false
+ },
+ {
+  "id": "g1",
+  "text": "His mom's room is empty, the bed made, her glasses still on the nightstand.",
+  "dur": 5.53,
+  "both_missed": [
+   "mom's",
+   "room",
+   "is",
+   "empty",
+   "bed",
+   "made",
+   "her",
+   "still",
+   "on",
+   "the",
+   "nightstand"
+  ],
+  "extra_both": [
+   "are",
+   "buttons",
+   "down",
+   "hands",
+   "harder",
+   "his",
+   "keep",
+   "nose",
+   "now",
+   "press",
+   "shake",
+   "sliding",
+   "the",
+   "to"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.53,
+  "heard": {
+   "large-v3": "his hands shake now the buttons are harder to press the glasses keep sliding down his nose",
+   "medium.en": "his hands shake now the buttons are harder to press the glasses keep sliding down his nose"
+  },
+  "ok": false
+ },
+ {
+  "id": "g10",
+  "missing": true
+ },
+ {
+  "id": "g2",
+  "text": "The house is too big for one man and a controller.",
+  "dur": 6.33,
+  "both_missed": [
+   "house",
+   "too",
+   "big",
+   "for",
+   "one",
+   "man",
+   "and",
+   "a",
+   "controller"
+  ],
+  "extra_both": [
+   "a",
+   "appears",
+   "are",
+   "city",
+   "closing",
+   "down",
+   "forever",
+   "isn't",
+   "message",
+   "night",
+   "on",
+   "one",
+   "real",
+   "screen",
+   "servers",
+   "shutting",
+   "that",
+   "the"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 1.74,
+  "heard": {
+   "large-v3": "one night a message appears on the screen the servers are shutting down the city that isn't real is closing forever",
+   "medium.en": "one night a message appears on the screen the servers are shutting down the city that isn't real is closing forever"
+  },
+  "ok": false
+ },
+ {
+  "id": "g3",
+  "text": "Outside, the world has changed completely. Cars drive themselves. The trees on his street are taller than the house.",
+  "dur": 4.6,
+  "both_missed": [
+   "outside",
+   "world",
+   "has",
+   "changed",
+   "completely",
+   "cars",
+   "drive",
+   "themselves",
+   "the",
+   "trees",
+   "on",
+   "his",
+   "street",
+   "are",
+   "taller",
+   "than",
+   "the",
+   "house"
+  ],
+  "extra_both": [
+   "all",
+   "along",
+   "coast",
+   "dan",
+   "drive",
+   "heist",
+   "last",
+   "night",
+   "one",
+   "plays"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 4.13,
+  "heard": {
+   "large-v3": "dan plays all night one last heist one last drive along the coast",
+   "medium.en": "dan plays all night one last heist one last drive along the coast"
+  },
+  "ok": false
+ },
+ {
+  "id": "g4",
+  "text": "Food arrives by drone and waits on the doorstep. Nobody knocks anymore. There's nobody left to knock.",
+  "dur": 5.13,
+  "both_missed": [
+   "food",
+   "arrives",
+   "by",
+   "drone",
+   "and",
+   "waits",
+   "on",
+   "doorstep",
+   "nobody",
+   "knocks",
+   "anymore",
+   "there's",
+   "nobody",
+   "left",
+   "to",
+   "knock"
+  ],
+  "extra_both": [
+   "a",
+   "at",
+   "black",
+   "dark",
+   "dawn",
+   "doesn't",
+   "face",
+   "glass",
+   "goes",
+   "he",
+   "in",
+   "recognise",
+   "screen",
+   "sees",
+   "the"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.31,
+  "heard": {
+   "large-v3": "at dawn the screen goes black in the dark glass he sees a face he doesn't recognise",
+   "medium.en": "at dawn the screen goes black in the dark glass he sees a face he doesn't recognise"
+  },
+  "ok": false
+ },
+ {
+  "id": "g5",
+  "text": "On his sixtieth birthday, two messages arrive. The first one is from Sam.",
+  "dur": 5.13,
+  "both_missed": [
+   "on",
+   "his",
+   "sixtieth",
+   "birthday",
+   "two",
+   "messages",
+   "arrive",
+   "the",
+   "first",
+   "one",
+   "is",
+   "from",
+   "sam"
+  ],
+  "extra_both": [
+   "a",
+   "alone",
+   "an",
+   "boxes",
+   "empty",
+   "eyes",
+   "full",
+   "hair",
+   "in",
+   "man",
+   "of",
+   "old",
+   "room",
+   "tired",
+   "white"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.53,
+  "heard": {
+   "large-v3": "an old man white hair tired eyes alone in a room full of empty boxes",
+   "medium.en": "an old man white hair tired eyes alone in a room full of empty boxes"
+  },
+  "ok": false
+ },
+ {
+  "id": "g6",
+  "text": "Happy birthday, old friend. I think about the old days a lot. I hope you're well.",
+  "dur": 4.33,
+  "both_missed": [
+   "happy",
+   "birthday",
+   "old",
+   "friend",
+   "i",
+   "think",
+   "about",
+   "old",
+   "days",
+   "a",
+   "lot",
+   "i",
+   "hope",
+   "you're",
+   "well"
+  ],
+  "extra_both": [
+   "completely",
+   "fifty",
+   "first",
+   "for",
+   "in",
+   "is",
+   "room",
+   "silent",
+   "six",
+   "the",
+   "time",
+   "years"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "for the first time in fifty six years the room is completely silent",
+   "medium.en": "for the first time in fifty six years the room is completely silent"
+  },
+  "ok": false
+ },
+ {
+  "id": "g7",
+  "text": "The second one is from Leo. A photo of a baby girl.",
+  "dur": 5.93,
+  "both_missed": [
+   "second",
+   "one",
+   "is",
+   "from",
+   "leo",
+   "photo",
+   "a",
+   "baby",
+   "girl"
+  ],
+  "extra_both": [
+   "about",
+   "away",
+   "car",
+   "door",
+   "eight",
+   "he",
+   "in",
+   "lake",
+   "outside",
+   "pulling",
+   "summer",
+   "the",
+   "thinks",
+   "tray",
+   "twenty"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.02,
+  "heard": {
+   "large-v3": "he thinks about the lake the tray outside the door a car pulling away in the summer of twenty twenty eight",
+   "medium.en": "he thinks about the lake the tray outside the door a car pulling away in the summer of twenty twenty eight"
+  },
+  "ok": false
+ },
+ {
+  "id": "g8",
+  "text": "She has your eyes, Dad. Come and meet her. Whenever you want.",
+  "dur": 2.93,
+  "both_missed": [
+   "she",
+   "has",
+   "your",
+   "eyes",
+   "dad",
+   "come",
+   "and",
+   "meet",
+   "her",
+   "whenever",
+   "you",
+   "want"
+  ],
+  "extra_both": [
+   "just",
+   "mission",
+   "more",
+   "one"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.1,
+  "heard": {
+   "large-v3": "just one more mission",
+   "medium.en": "just one more mission"
+  },
+  "ok": false
+ },
+ {
+  "id": "g9",
+  "text": "Dan reads them both three times. He types \"thanks\" and \"soon\". He goes back to the game.",
+  "dur": 3.53,
+  "both_missed": [
+   "dan",
+   "reads",
+   "them",
+   "both",
+   "three",
+   "times",
+   "he",
+   "types",
+   "thanks",
+   "soon",
+   "he",
+   "goes",
+   "back",
+   "the",
+   "game"
+  ],
+  "extra_both": [
+   "but",
+   "for",
+   "it",
+   "left",
+   "nobody",
+   "nothing",
+   "play",
+   "there's",
+   "to"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 4.82,
+  "heard": {
+   "large-v3": "but there's nothing left to play and nobody left to play it for",
+   "medium.en": "but there's nothing left to play and nobody left to play it for"
+  },
+  "ok": false
+ },
+ {
+  "id": "h0",
+  "text": "Twenty eighty-two. Dan is eighty. His hands shake now. The buttons are harder to press.",
+  "dur": 4.4,
+  "both_missed": [
+   "twenty",
+   "eighty",
+   "two",
+   "dan",
+   "is",
+   "eighty",
+   "his",
+   "hands",
+   "shake",
+   "now",
+   "buttons",
+   "are",
+   "harder",
+   "to",
+   "press"
+  ],
+  "extra_both": [
+   "a",
+   "and",
+   "coat",
+   "doorway",
+   "from",
+   "keys",
+   "sound",
+   "then",
+   "voice"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.64,
+  "heard": {
+   "large-v3": "and then a sound keys a coat a voice from the doorway",
+   "medium.en": "and then a sound keys a coat a voice from the doorway"
+  },
+  "ok": false
+ },
+ {
+  "id": "h1",
+  "text": "One night, a message appears on the screen. The servers are shutting down. The city that isn't real is closing forever.",
+  "dur": 3.47,
+  "both_missed": [
+   "one",
+   "night",
+   "a",
+   "message",
+   "appears",
+   "on",
+   "the",
+   "screen",
+   "the",
+   "servers",
+   "shutting",
+   "down",
+   "the",
+   "city",
+   "that",
+   "isn't",
+   "real",
+   "is",
+   "closing",
+   "forever"
+  ],
+  "extra_both": [
+   "already",
+   "coming",
+   "everyone's",
+   "there",
+   "you"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 6.05,
+  "heard": {
+   "large-v3": "are you coming everyone's already there",
+   "medium.en": "are you coming everyone's already there"
+  },
+  "ok": false
+ },
+ {
+  "id": "h10",
+  "missing": true
+ },
+ {
+  "id": "h11",
+  "missing": true
+ },
+ {
+  "id": "h2",
+  "text": "Dan plays all night. One last heist. One last drive along the coast.",
+  "dur": 6.93,
+  "both_missed": [
+   "plays",
+   "all",
+   "night",
+   "one",
+   "last",
+   "heist",
+   "one",
+   "last",
+   "drive",
+   "along",
+   "coast"
+  ],
+  "extra_both": [
+   "controller",
+   "floor",
+   "four",
+   "hands",
+   "his",
+   "in",
+   "is",
+   "november",
+   "on",
+   "pizza",
+   "six",
+   "the",
+   "twenty",
+   "warm"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 1.88,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four the pizza is on the floor the controller is warm in his hands",
+   "medium.en": "november twenty twenty six dan is twenty four the pizza is on the floor the controller is warm in his hands"
+  },
+  "ok": false
+ },
+ {
+  "id": "h3",
+  "text": "At three in the morning, the last few players gather on a rooftop in the game and say goodbye. Dan realises he never knew any of their real names.",
+  "dur": 3.73,
+  "both_missed": [
+   "at",
+   "three",
+   "in",
+   "morning",
+   "last",
+   "few",
+   "players",
+   "gather",
+   "on",
+   "a",
+   "rooftop",
+   "in",
+   "game",
+   "and",
+   "say",
+   "goodbye",
+   "dan",
+   "realises",
+   "he",
+   "never",
+   "knew",
+   "any",
+   "of",
+   "their",
+   "names"
+  ],
+  "extra_both": [
+   "city",
+   "coming",
+   "is",
+   "isn't",
+   "on",
+   "over",
+   "screen",
+   "sun",
+   "that",
+   "up"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 7.77,
+  "heard": {
+   "large-v3": "on the screen the sun is coming up over the city that isn't real",
+   "medium.en": "on the screen the sun is coming up over the city that isn't real"
+  },
+  "ok": false
+ },
+ {
+  "id": "h4",
+  "text": "At dawn the screen goes black. In the dark glass, he sees a face he doesn't recognise.",
+  "dur": 3.27,
+  "both_missed": [
+   "dawn",
+   "goes",
+   "black",
+   "in",
+   "the",
+   "dark",
+   "glass",
+   "sees",
+   "a",
+   "face",
+   "he",
+   "doesn't",
+   "recognise"
+  ],
+  "extra_both": [
+   "at",
+   "he",
+   "her",
+   "looks",
+   "then"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 1.18,
+  "tail_cut": false,
+  "wps": 5.2,
+  "heard": {
+   "large-v3": "he looks at the screen then he looks at her",
+   "medium.en": "he looks at the screen then he looks at her"
+  },
+  "ok": false
+ },
+ {
+  "id": "h5",
+  "text": "An old man. White hair. Tired eyes. Alone in a room full of empty boxes.",
+  "dur": 2.13,
+  "both_missed": [
+   "an",
+   "old",
+   "man",
+   "white",
+   "hair",
+   "tired",
+   "eyes",
+   "alone",
+   "in",
+   "a",
+   "room",
+   "full",
+   "of",
+   "empty",
+   "boxes"
+  ],
+  "extra_both": [
+   "and",
+   "controller",
+   "down",
+   "he",
+   "puts",
+   "the"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 7.04,
+  "heard": {
+   "large-v3": "and he puts the controller down",
+   "medium.en": "and he puts the controller down"
+  },
+  "ok": false
+ },
+ {
+  "id": "h6",
+  "text": "For the first time in fifty-six years, the room is completely silent.",
+  "dur": 2.93,
+  "both_missed": [
+   "for",
+   "the",
+   "first",
+   "time",
+   "in",
+   "fifty",
+   "six",
+   "years",
+   "the",
+   "room",
+   "is",
+   "completely",
+   "silent"
+  ],
+  "extra_both": [
+   "coming",
+   "i'm",
+   "yeah"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 4.44,
+  "heard": {
+   "large-v3": "yeah i'm coming",
+   "medium.en": "yeah i'm coming"
+  },
+  "ok": false
+ },
+ {
+  "id": "h7",
+  "text": "He tries to remember the last time someone hugged him. He can't.",
+  "dur": 8.6,
+  "both_missed": [
+   "he",
+   "tries",
+   "to",
+   "remember",
+   "last",
+   "time",
+   "someone",
+   "hugged",
+   "him",
+   "he",
+   "can't"
+  ],
+  "extra_both": [
+   "a",
+   "be",
+   "familiar",
+   "felt",
+   "game",
+   "if",
+   "little",
+   "love",
+   "might",
+   "next",
+   "not",
+   "one",
+   "people",
+   "still",
+   "story",
+   "the",
+   "there",
+   "this",
+   "tomorrow",
+   "too",
+   "watch",
+   "will",
+   "you"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 2.02,
+  "tail_cut": false,
+  "wps": 1.4,
+  "heard": {
+   "large-v3": "the game will still be there tomorrow the people you love might not be if this story felt a little too familiar watch this one next",
+   "medium.en": "the game will still be there tomorrow the people you love might not be if this story felt a little too familiar watch this one next"
+  },
+  "ok": false
+ },
+ {
+  "id": "h8",
+  "missing": true
+ },
+ {
+  "id": "h9",
+  "missing": true
+ },
+ {
+  "id": "i0",
+  "missing": true
+ },
+ {
+  "id": "i1",
+  "missing": true
+ },
+ {
+  "id": "i2",
+  "missing": true
+ },
+ {
+  "id": "i3",
+  "missing": true
+ },
+ {
+  "id": "i4",
+  "missing": true
+ },
+ {
+  "id": "i5",
+  "missing": true
+ },
+ {
+  "id": "i6",
+  "missing": true
+ },
+ {
+  "id": "i7",
+  "missing": true
+ }
+]
