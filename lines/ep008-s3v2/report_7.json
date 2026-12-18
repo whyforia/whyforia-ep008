@@ -1,0 +1,258 @@
+[
+  {
+    "id": "a6",
+    "text": "Dan doesn't hear it. On the screen, the sun is coming up over a city that isn't real.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Dan doesn't hear it. On the screen, the sun is coming up over a city that isn't real.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "Saturday comes. There's a new heist. Sam's birthday goes by in a group chat Dan never opens.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.6,
+        "words_heard": 1.0,
+        "heard": "Saturday comes. There's a new heist.  Sam's birthday goes by in a group chat. Dan never opens.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "text": "He means it. He always means it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "He means it.  He always means it.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "He doesn't catch up. Maya walks home in the rain with Leo in the baby carrier on her chest and four heavy bags in her hands.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.2,
+        "words_heard": 1.0,
+        "heard": "He doesn't catch up.  Maya walks home in the rain with Leo in the baby carrier on her chest, and four heavy  bags in her hands.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "text": "Leo just laughs. Some things only happen once.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "Leo just laughs. Some things only happen once.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "September twenty thirty-three. Leo is five. It's his first day of school.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.769,
+        "heard": "September 2033 Leo is five. It's his first day of school.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.27,
+        "words_heard": 0.692,
+        "heard": "September 2033. Leo is 5. It's his first day of school.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.692,
+        "heard": "September 2033, Leo is 5. It's his first day of school.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "d12b",
+    "text": "Sometimes Leo asks if the mission is very hard. Maya says yes. It's the only answer that doesn't hurt him.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "Sometimes Leo asks if the mission is very hard.  Maya says yes. It's the only answer that doesn't hurt him.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "You used to love fishing with me. Remember the lake? Bring the boy. Let's go, the three of us.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 8.6,
+        "words_heard": 1.0,
+        "heard": "You used to love fishing with me.  Remember the lake?  Bring the boy.  Let's go, the three of us.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "That evening, Leo knocks on Dan's door for the first time in years. He's holding his own controller.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "That evening, Leo knocks on Dan's door for the first time in years.  He's holding his own controller.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "In the back window of the car, a hand goes up. Then it slowly goes down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 1.0,
+        "heard": "In the back window of the car, a hand goes up, then it slowly goes down.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "f11",
+    "text": "Just tonight becomes every night. The plate becomes a tray outside the door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Just tonight becomes every night. The plate becomes a tray outside the door.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "f19",
+    "text": "The crew changes every few years. New names, new voices. Nobody ever asks him where he lives, or how he is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.2,
+        "words_heard": 1.0,
+        "heard": "The crew changes every few years.  New names, new voices.  Nobody ever asks him where he lives, or how he is.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "The house is too big for one man and a controller.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "The house is too big for one man and a controller.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "text": "He keeps meaning to go. Next week. Next month. Next update.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "He keeps meaning to go.  Next week.  Next month.  Next update.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "He tries to remember the last time someone hugged him. He can't.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 1.0,
+        "heard": "He tries to remember the last time someone hugged him.  He can't.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "text": "On the screen, the sun is coming up over the city that isn't real.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "On the screen, the sun is coming up over the city that isn't real.",
+        "gen_s": 3.1
+      }
+    ]
+  }
+]
