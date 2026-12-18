@@ -1,0 +1,183 @@
+[
+  {
+    "id": "a6",
+    "text": "Dan doesn't hear it. On the screen, the sun is coming up over a city that isn't real.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "Dan doesn't hear it. On the screen, the sun is coming up over a city that isn't real.",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "Saturday comes. There's a new heist. Sam's birthday goes by in a group chat Dan never opens.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "Saturday comes. There's a new heist. Sam's birthday goes by in a group chat. Dan never  opens.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "text": "When the car pulls away, he waves. Then he goes back upstairs and presses continue.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "When the car pulls away, he waves. Then he goes back upstairs and presses continue.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "His job becomes a job he can do in pyjamas. Then a job he barely does. Then no job.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 6.0,
+        "words_heard": 1.0,
+        "heard": "His job becomes a job he can do in pyjamas. Then a job he barely does. Then no job.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "His dad has started to forget things. Names. Where the car is. Which year it is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 1.0,
+        "heard": "His dad has started to forget things, names, where the car is, which year it is.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "By the time he picks up, his mom has stopped crying, and his dad is gone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.938,
+        "heard": "By the time he picks up, his mum has stopped crying and his dad is gone.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "e4b",
+    "text": "In there, Dan has a mansion by the sea, ten cars and a crew who follow him anywhere. Out here, he has a room.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 7.07,
+        "words_heard": 1.0,
+        "heard": "In there, Dan has a mansion by the sea, ten cars, and a crew who follow him anywhere.  Out here he has a room.",
+        "gen_s": 5.9
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "The tray doesn't come any more.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 1.87,
+        "words_heard": 0.667,
+        "heard": "The tray doesn't come anymore.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 2.13,
+        "words_heard": 0.667,
+        "heard": "The tray doesn't come anymore.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 2.0,
+        "words_heard": 0.667,
+        "heard": "The tray doesn't come anymore.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "Dan reads it three times. He types \"thanks man\". He goes back to the game.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Dan reads it three times. He types, thanks man. He goes back to the game.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g5b",
+    "text": "He tries to remember the last time someone hugged him. He can't.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "He tries to remember the last time someone hugged him.  He can't.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "On the screen, the sun is coming up over the city that isn't real.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "On the screen, the sun is coming up over the city that isn't real.",
+        "gen_s": 4.0
+      }
+    ]
+  }
+]
