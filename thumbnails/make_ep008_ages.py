@@ -28,13 +28,13 @@ def scene(c):
     for i in range(1, 3):
         c.set_source_rgb(*INK); c.rectangle(i * w - 8, 0, 16, 1080); c.fill()
     # 2) one big pad across all three lives, whole, BEHIND the three men
-    glowc(c, 960, 320, 700, (1, 1, 1), 0.3)
-    big_pad(c, 960, 300, 2.35)
+    glowc(c, 960, 620, 700, (1, 1, 1), 0.3)
+    big_pad(c, 960, 620, 3.6)
     # 3) the men in front of it, then the mess, the ages and the arrows
     for i, (age, mood, (top, bot), mess) in enumerate(panels):
         x0 = i * w
         c.save(); c.rectangle(x0, 0, w, 1080); c.clip()
-        F.bust(c, x0 + 320, 700, 1.3, age, mood, look=(0.1, -0.9), glow=F.hx("9FE8FF"), pad=False)
+        F.bust(c, x0 + 320, 545, 1.5, age, mood, look=(0.3, 0.6), glow=F.hx("9FE8FF"), pad=False)
         r = random.Random(i)
         for k in range(mess):
             side = 1 if k % 2 else -1
@@ -43,9 +43,9 @@ def scene(c):
             side = -1 if k % 2 else 1
             can(c, x0 + 320 + side * r.uniform(250, 290), 960 - 30 * k, 0.9, r.uniform(-0.4, 0.4))
         c.restore()
-        ink_text(c, str(age), x0 + 320, 1040, 150, YEL if i == 2 else WHITE)
+        ink_text(c, str(age), x0 + 320, 150, 150, YEL if i == 2 else WHITE)
     for i in range(1, 3):
-        block_arrow(c, i * w, 985, 1.0)
+        block_arrow(c, i * w, 150, 1.0)
 
 
 def block_arrow(c, x, y, s):
