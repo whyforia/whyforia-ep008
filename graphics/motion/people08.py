@@ -528,6 +528,21 @@ def phone(c, x, y, s=1.0, screen="9FE8FF", text=None):
     c.restore()
 
 
+def swaddled_face(c, x, y, r, asleep=False):
+    """A newborn's round face peeking out of the blanket."""
+    skin = hx("F3C9A5")
+    c.new_path(); c.arc(x, y, r, 0, TAU); fs(c, skin, max(3, r * 0.08))
+    for sx in (-1, 1):
+        c.new_path(); c.arc(x + sx * r * 0.55, y + r * 0.3, r * 0.17, 0, TAU); c.set_source_rgb(*hx("F7A8A0")); c.fill()
+        ex, ey = x + sx * r * 0.36, y - r * 0.05
+        if asleep:
+            c.new_path(); c.arc(ex, ey - r * 0.05, r * 0.14, 0.2, math.pi - 0.2); stroke(c, max(2, r * 0.07))
+        else:
+            c.new_path(); c.arc(ex, ey, r * 0.12, 0, TAU); c.set_source_rgb(*INK); c.fill()
+    c.new_path(); c.arc(x, y + r * 0.4, r * 0.15, 0.3, math.pi - 0.3); stroke(c, max(2, r * 0.07))
+    c.new_path(); c.arc(x, y - r * 0.95, r * 0.16, math.pi * 0.9, math.pi * 2.3); stroke(c, max(2, r * 0.06), hx("7A4A2A"))
+
+
 def baby_head_and_body(c, P, x, y, s, mood="smile", look=(0, 0.2), t=0.0, asleep=False):
     """The baby itself (head + little body), local origin at the head centre."""
     c.save(); c.translate(x, y); c.scale(s, s)
@@ -614,7 +629,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     elif base == "wave":
         hands[pose] = ((-sh - 10, rest_y), (sh + 120, top - 150 + 20 * math.sin(t * 8)))
     elif base == "hold_baby":
-        hands[pose] = ((-90, top + 200), (110, top + 140))
+        # cradle hold: the far hand under the baby's bottom, the near forearm under its head and back
+        hands[pose] = ((-140, top + 248), (10, top + 262))
     elif base == "point":
         hands[pose] = ((-sh - 24, rest_y), (sh + 210, top + 40))
     elif base == "hand_up_small":
@@ -628,14 +644,9 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
         bp = CAST["leo1"]
         c.new_path(); c.move_to(-sh * 0.7, top + 6); c.line_to(-60, top + 190); stroke(c, 16, hx("5A4E6E"))
         c.new_path(); c.move_to(sh * 0.7, top + 6); c.line_to(60, top + 190); stroke(c, 16, hx("5A4E6E"))
-        baby_head_and_body(c, bp, 0, top + 120, 0.55, mood="smile", look=(0, -0.2), t=t, asleep=(carry == "asleep"))
+        swaddled_face(c, 0, top + 128, 56, asleep=(carry == "asleep"))
         c.new_path(); c.move_to(-100, top + 160); c.curve_to(-110, top + 330, 110, top + 330, 100, top + 160)
         c.curve_to(60, top + 190, -60, top + 190, -100, top + 160); c.close_path(); fs(c, hx("6E5E8E"), 7)
-    if base == "hold_baby":
-        bp = CAST["leo1"]
-        c.new_path(); c.save(); c.translate(10, top + 190); c.rotate(-0.25); c.scale(1.0, 0.62)
-        c.arc(0, 0, 130, 0, TAU); c.restore(); fs(c, hx("BFE6FF"), 7)          # blanket bundle
-        baby_head_and_body(c, bp, 110, top + 120, 0.5, mood="smile", look=(-0.5, 0.2), t=t)
     if base == "tray":
         tray(c, 0, top + 196, 1.0)
     if base == "ball":
@@ -675,6 +686,15 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     if base == "phone":
         phone(c, 40, top + 110, 0.7)
         c.new_path(); c.arc(40, top + 150, lw * 0.52, 0, TAU); fs(c, skin, 6)
+    if base == "hold_baby":
+        # the swaddled baby lies ACROSS both forearms (drawn after the arms, so it rests on them),
+        # head in the crook of the arm on the viewer's right; the hands close over the blanket's edge
+        c.new_path(); c.save(); c.translate(-15, top + 212); c.rotate(-0.10); c.scale(1.0, 0.44)
+        c.arc(0, 0, 150, 0, TAU); c.restore(); fs(c, hx("BFE6FF"), 7)          # blanket bundle
+        c.new_path(); c.arc(98, top + 182, 64, 0, TAU); fs(c, hx("BFE6FF"), 7)   # the blanket round its head
+        swaddled_face(c, 98, top + 182, 45, asleep=(carry == "asleep"))
+        for (hxx, hyy) in ((lx, ly), (rx, ry)):                                  # fingers over the edge
+            c.new_path(); c.arc(hxx, hyy - 10, lw * 0.5, math.pi, TAU); fs(c, skin, 6)
     # head
     c.save(); c.translate(0, head_y); c.scale(hs, hs)
     if not face_only or True:
