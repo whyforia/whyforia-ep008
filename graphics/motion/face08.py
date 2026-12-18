@@ -326,7 +326,7 @@ def pad_and_hands(c, skin, age):
     c.restore()
 
 
-def bust(c, x, y, s, age, mood="flat", look=(0.6, 0.1), glow=None):
+def bust(c, x, y, s, age, mood="flat", look=(0.6, 0.1), glow=None, pad=True):
     P = AGES[age]
     skin, hair, brw = hx(P["skin"]), hx(P["hair"]), hx(P["brow"])
     c.save(); c.translate(x, y); c.scale(s, s)
@@ -352,5 +352,6 @@ def bust(c, x, y, s, age, mood="flat", look=(0.6, 0.1), glow=None):
     if age == 80:
         glasses(c)
     c.restore()
-    pad_and_hands(c, skin, age)
+    if pad:
+        pad_and_hands(c, skin, age)
     c.restore()
