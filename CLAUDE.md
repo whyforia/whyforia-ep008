@@ -14,3 +14,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Data | Ce |
 |---|---|
 | 2026-12-18 | Repo pornit din uneltele ep. 007 (motor, kit02/kit27, voce, mix, workflow-uri); research de cerere copiat din `whyforia-core/research/gta6-topic-2026-12-18.md` |
+| 2026-12-18 | Research de thumbnail (ce se apasă acum pe „gta 6 ruin/addiction”): un om cu controller în camera plină de gunoaie (Dez2fly 235k), lipit de canapea cu controller-ul (444k), un cuvânt uriaș („ADDICTED” 252k) sau un citat scurt (2,6M); paletă apus/neon. 3 schițe `thumbnails/make_ep008_sketch.py`: A „“ONE MORE MISSION.”” (Dan bătrân), B „2026 / 2074”, C „ADDICTED SINCE 2026.”; titluri propuse, de ales de proprietar |
