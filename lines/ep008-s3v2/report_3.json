@@ -1,0 +1,273 @@
+[
+  {
+    "id": "a2",
+    "text": "Maya leans in the doorway with her coat on.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "Maya leans in the doorway with her coat on.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "He tells work he has the flu. He tells his friends he's busy. He tells himself it's only the beginning.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 1.0,
+        "heard": "He tells work he has the flu.  He tells his friends he's busy.  He tells himself it's only the beginning.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "Dan. Pause it. Please. Just for a second.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "Dan pause it please just for a second",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "c1b",
+    "text": "Dan holds Leo on his chest at night and promises him everything. The park. The beach. The lake his own dad used to take him to.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 9.0,
+        "words_heard": 1.0,
+        "heard": "Dan holds Leo on his chest at night and promises him everything.  The park, the beach, the lake his own dad used to take him to.",
+        "gen_s": 7.7
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "text": "Dan! Look! He's walking!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.0,
+        "words_heard": 1.0,
+        "heard": "Dan look he's walking",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "You should come see him. Bring Leo, they can play.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "You should come see him. Bring Leo, they can play.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "text": "Twenty thirty-five. Leo is seven. Every evening he stands in the doorway with a ball.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.812,
+        "heard": "2035 Leo is seven every evening. He stands in the doorway with a ball",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.812,
+        "heard": "2035 Leo is seven every evening he stands in the doorway with a ball",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.0,
+        "words_heard": 0.812,
+        "heard": "2035 Leo is seven every evening. He stands in the doorway with a ball",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "d16",
+    "text": "Dan watches it later, on Maya's phone, with one hand still on the controller.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.857,
+        "heard": "Dunn watches it later, on Meyer's phone, with one hand still on the controller.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "The phone rings on a Tuesday in March. Dan is in the middle of a heist. He lets it ring.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "The phone rings on a Tuesday in March. Dan is in the middle of a heist. He lets it ring.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "e13",
+    "text": "That night Dan logs in. It's the only place where nothing has changed.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "That night, Dan logs in.  It's the only place where nothing has changed.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "Dan can't pay the rent alone. He moves back into his old room at his mom's house. The posters are still on the wall.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 0.958,
+        "heard": "Dan can't pay the rent alone, he moves back into his old room at his mum's house.  The posters are still on the wall.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "f15",
+    "text": "He knows every street of a city that doesn't exist. He doesn't know his own son.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "He knows every street of a city that doesn't exist.  He doesn't know his own son.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "f23",
+    "text": "Night, Mom.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 1.87,
+        "words_heard": 1.0,
+        "heard": "Night mom",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Happy birthday, old friend. I think about the old days a lot. I hope you're well.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.33,
+        "words_heard": 1.0,
+        "heard": "Happy birthday, old friend. I think about the old days a lot. I hope you're well.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "At three in the morning, the last few players gather on a rooftop in the game and say goodbye. Dan realises he never knew any of their real names.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.8,
+        "words_heard": 0.966,
+        "heard": "At three in the morning, the last few players gather on a rooftop in the game and say goodbye.  Dan realizes he never knew any of their real names.",
+        "gen_s": 6.5
+      }
+    ]
+  },
+  {
+    "id": "h11",
+    "text": "Somewhere, a girl with his eyes is growing up too. He has never heard her voice.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 0.875,
+        "heard": "Somewhere, a girl with his eyes has grown up too.  He has never heard her voice.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "i7",
+    "text": "The game will still be there tomorrow. The people you love might not be. If this story felt a little too familiar, watch this one next.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 8.6,
+        "words_heard": 1.0,
+        "heard": "The game will still be there tomorrow. The people you love might not be.  If this story felt a little too familiar, watch this one next.",
+        "gen_s": 7.0
+      }
+    ]
+  }
+]
