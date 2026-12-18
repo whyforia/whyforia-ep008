@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a1",
+    "text": "The pizza is on the floor. The curtains are closed. His phone is on silent.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "The pizza is on the floor. The curtains are closed. His phone is on silent.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "a7",
+    "text": "This is the story of the next fifty-six years. And of that one more mission.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.67,
+        "words_heard": 0.875,
+        "heard": "This is the story of the next 56 years, and of that one more mission.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b5b",
+    "text": "Inside the game it's always summer. He prefers it there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.33,
+        "words_heard": 1.0,
+        "heard": "Inside the game, it's always summer. He prefers it there.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "His friends get married, one by one. He sends a heart under the photos.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "His friends get married, one by one. He sends a heart under the photos.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "His mom knocks every evening with a plate.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 0.875,
+        "heard": "His mum knocks every evening with a plate.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "You used to love fishing with me. Remember the lake?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "You used to love fishing with me remember the lake",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "d9b",
+    "text": "That night he goes home and logs in. It's the only place where nothing has changed.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.67,
+        "words_heard": 1.0,
+        "heard": "That night he goes home and logs in.  It's the only place where nothing has changed.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "e5b",
+    "text": "The crew changes every few years. New names, new voices. Nobody ever asks him where he lives, or how he is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.4,
+        "words_heard": 1.0,
+        "heard": "The crew changes every few years.  New names, new voices.  Nobody ever asks him where he lives or how he is.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "The house is too big for one man and a controller.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "The house is too big for one man and a controller.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "His hands shake now. The buttons are harder to press. The glasses keep sliding down his nose.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "His hands shake now. The buttons are harder to press. The glasses keep sliding down his nose.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "He thinks about the lake. The tray outside the door. A car pulling away in the summer of twenty twenty-eight.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.8,
+        "words_heard": 0.857,
+        "heard": "He thinks about the lake, the tray outside the door, a car pulling away in the summer of 2028.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "And he puts the controller down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.0,
+        "words_heard": 1.0,
+        "heard": "and he puts the controller down.",
+        "gen_s": 2.3
+      }
+    ]
+  }
+]
