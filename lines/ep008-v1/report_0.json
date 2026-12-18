@@ -1,0 +1,262 @@
+[
+  {
+    "id": "a0",
+    "text": "November twenty twenty-six. Dan is twenty-four. The game he waited half his life for comes out tonight.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 0.737,
+        "heard": "November 2026. Dan is 24. The game he waited half his life for comes out tonight.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 6.4,
+        "words_heard": 0.737,
+        "heard": "November 2026. Dan is 24. The game he waited half his life for comes out tonight.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 6.87,
+        "words_heard": 0.737,
+        "heard": "November 2026. Dan is 24. The game he waited half his life for comes out tonight.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "a6b",
+    "text": "In there he can be anyone. A getaway driver. A millionaire. A legend. Out here he's just Dan, and Dan can wait.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 7.6,
+        "words_heard": 1.0,
+        "heard": "In there he can be anyone. A getaway driver. A millionaire. A legend.  Out here he's just Dan, and Dan can wait.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "Spring twenty twenty-seven. The windows of his room stay closed. Outside, the trees turn green without him.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 7.27,
+        "words_heard": 0.833,
+        "heard": "Spring 2027. The windows of his room stay closed.  Outside, the trees turn green without him.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 7.2,
+        "words_heard": 0.833,
+        "heard": "Spring 2027. The windows of his room stay closed. Outside the trees turn green without him.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 7.93,
+        "words_heard": 0.833,
+        "heard": "Spring 2027 the windows of his room stay closed outside the trees turn green without him",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "twenty thirty-two. Dan is thirty.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 3.13,
+        "words_heard": 0.333,
+        "heard": "2032. Dan is 30.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.333,
+        "heard": "2032. Dan is 30.",
+        "gen_s": 2.7
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.333,
+        "heard": "2032. Dan is 30.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "He moves back into his old room at his parents' house. The posters are still on the wall.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 0.944,
+        "heard": "He moves back into his old room at his parents house. The posters are still on the wall",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "One evening his dad stands in the doorway of Dan's room for a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "One evening his dad stands in the doorway of Dan's room for a long time.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "text": "At the funeral, Dan stands at the back. His hand keeps moving in his pocket, like it's holding something.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 1.0,
+        "heard": "At the funeral Dan stands at the back his hand keeps moving in his pocket like it's holding something",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "Sam stops sending pictures. Not angry. Just tired of sending them to nobody.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Sam stops sending pictures. Not angry. Just tired of sending them to nobody.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "His mom's room is empty, the bed made, her glasses still on the nightstand.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.67,
+        "words_heard": 0.857,
+        "heard": "His mum's room is empty, the bed made, her glass is still on the nightstand.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "g0",
+    "text": "twenty eighty-two. Dan is eighty.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.333,
+        "heard": "2082. Dan is 80.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 3.07,
+        "words_heard": 0.333,
+        "heard": "2082. Dan is 80.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 2.53,
+        "words_heard": 0.333,
+        "heard": "2082. Dan is 80.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "For the first time in fifty-six years, the room is completely silent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 4.07,
+        "words_heard": 0.846,
+        "heard": "For the first time in 56 years, the room is completely silent.",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 4.27,
+        "words_heard": 0.846,
+        "heard": "For the first time in 56 years, the room is completely silent.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.846,
+        "heard": "For the first time in 56 years, the room is completely silent.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "He looks at the screen. Then he looks at her.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "He looks at the screen. Then he looks at her.",
+        "gen_s": 2.6
+      }
+    ]
+  }
+]
