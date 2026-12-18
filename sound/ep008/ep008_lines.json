@@ -66,10 +66,45 @@
  },
  {
   "id": "b2",
-  "text": "Spring twenty twenty-seven. Maya sits on the edge of the bed, holding something small and white."
+  "text": "Bro, it's my birthday Saturday. You're coming, right?",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
  },
  {
   "id": "b3",
+  "text": "Hundred percent.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "b4",
+  "text": "Saturday comes. There's a new heist. Sam's birthday goes by in a group chat Dan never opens."
+ },
+ {
+  "id": "b5",
+  "text": "Spring twenty twenty-seven. The windows of his room stay closed. Outside, the trees turn green without him."
+ },
+ {
+  "id": "b5b",
+  "text": "Inside the game it's always summer. He prefers it there."
+ },
+ {
+  "id": "b6",
+  "text": "One evening, Maya sits on the edge of the bed, holding something small and white."
+ },
+ {
+  "id": "b7",
   "text": "Dan. Pause it. Please. Just for a second.",
   "base": "Savannah_en-American_F_1",
   "controls": {
@@ -79,15 +114,15 @@
   "who": "MAYA"
  },
  {
-  "id": "b4",
+  "id": "b8",
   "text": "He pauses it. She turns the little test around. Two lines."
  },
  {
-  "id": "b5",
+  "id": "b9",
   "text": "He drops the controller. He laughs. He hugs her so hard she laughs too."
  },
  {
-  "id": "b6",
+  "id": "b10",
   "text": "I'm going to be a dad. I'm going to be the best dad ever.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -98,11 +133,11 @@
   "who": "DAN"
  },
  {
-  "id": "b7",
+  "id": "b11",
   "text": "He means it. He always means it."
  },
  {
-  "id": "b8",
+  "id": "b12",
   "text": "That night, when she falls asleep, he picks the controller back up. Just to finish the mission he paused."
  },
  {
@@ -123,10 +158,37 @@
  },
  {
   "id": "c3",
-  "text": "Summer twenty twenty-nine. Leo is learning to walk, holding on to the sofa, one step, then two."
+  "text": "A Saturday in March. The fridge is empty. Maya asks Dan to come to the shop with them."
  },
  {
   "id": "c4",
+  "text": "Go ahead, I'll catch up. I'm in the middle of something.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "c5",
+  "text": "He doesn't catch up. Maya walks home in the rain with Leo in the baby carrier on her chest and four heavy bags in her hands."
+ },
+ {
+  "id": "c6",
+  "text": "She stops on every corner to rest her arms. Leo sleeps through all of it, warm against her."
+ },
+ {
+  "id": "c7",
+  "text": "When she gets home, Dan is still in the middle of something. He doesn't hear the bags hit the floor."
+ },
+ {
+  "id": "c8",
+  "text": "Summer twenty twenty-nine. Leo is learning to walk, holding on to the sofa, one step, then two."
+ },
+ {
+  "id": "c9",
   "text": "Dan! Look! He's walking!",
   "base": "Savannah_en-American_F_1",
   "controls": {
@@ -136,7 +198,7 @@
   "who": "MAYA"
  },
  {
-  "id": "c5",
+  "id": "c10",
   "text": "Two seconds, I'm in the middle of a chase!",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -147,11 +209,11 @@
   "who": "DAN"
  },
  {
-  "id": "c6",
+  "id": "c11",
   "text": "When he looks up, Leo is sitting on the carpet, clapping. The first steps are already over."
  },
  {
-  "id": "c7",
+  "id": "c12",
   "text": "Do it again, buddy. Show Daddy.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -162,35 +224,74 @@
   "who": "DAN"
  },
  {
-  "id": "c8",
+  "id": "c13",
   "text": "Leo just laughs. Some things only happen once."
  },
  {
-  "id": "c8b",
+  "id": "c14",
   "text": "Maya doesn't say anything. She just picks Leo up and carries him out of the room."
  },
  {
   "id": "d0",
-  "text": "September twenty thirty-three. Leo is five. It's his first day of school."
+  "text": "twenty thirty-two. Dan is thirty. His friends get married, one by one. He sends a heart under the photos."
  },
  {
   "id": "d1",
-  "text": "Dan promised he would drive him. He played until four in the morning. He sleeps through the alarm."
+  "text": "Sam has a little boy now too. He sends Dan a picture."
  },
  {
   "id": "d2",
-  "text": "Maya takes the photo at the school gate. In the photo, there's an empty space where a dad should be."
- },
- {
-  "id": "d2b",
-  "text": "That evening, Leo asks where Daddy was. Maya says Daddy was very tired. It's the kindest lie she knows."
+  "text": "You should come see him. Bring Leo, they can play.",
+  "base": "Thaddeus_en-announcervoice_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -1.5,
+   "delivery.conversational": 2.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM"
  },
  {
   "id": "d3",
-  "text": "twenty thirty-five. Leo is seven. Every evening he stands in the doorway with a ball."
+  "text": "Next weekend, for sure.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
  },
  {
   "id": "d4",
+  "text": "The game gets an update. Then another one. Every update is a new reason to stay."
+ },
+ {
+  "id": "d5",
+  "text": "His job becomes a job he can do in pyjamas. Then a job he barely does. Then no job. Maya works for both of them."
+ },
+ {
+  "id": "d6",
+  "text": "September twenty thirty-three. Leo is five. It's his first day of school."
+ },
+ {
+  "id": "d7",
+  "text": "Dan promised he would drive him. He played until four in the morning. He sleeps through the alarm."
+ },
+ {
+  "id": "d8",
+  "text": "Maya takes the photo at the school gate. In the photo, there's an empty space where a dad should be."
+ },
+ {
+  "id": "d8b",
+  "text": "That evening, Leo asks where Daddy was. Maya says Daddy was very tired. It's the kindest lie she knows."
+ },
+ {
+  "id": "d9",
+  "text": "twenty thirty-five. Leo is seven. Every evening he stands in the doorway with a ball."
+ },
+ {
+  "id": "d10",
   "text": "Dad, can we play? Just a little bit?",
   "base": "Imogen_en-British_F_1",
   "controls": {
@@ -201,7 +302,7 @@
   "who": "LEO"
  },
  {
-  "id": "d5",
+  "id": "d11",
   "text": "After this mission, buddy. Promise.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -212,31 +313,31 @@
   "who": "DAN"
  },
  {
-  "id": "d6",
+  "id": "d12",
   "text": "The mission ends. Another one starts. Leo waits on the stairs with the ball in his lap."
  },
  {
-  "id": "d6b",
+  "id": "d12b",
   "text": "Sometimes Leo asks if the mission is very hard. Maya says yes. It's the only answer that doesn't hurt him."
  },
  {
-  "id": "d7",
+  "id": "d13",
   "text": "One evening, he doesn't come to the door any more. He learned to ride his bike that summer. Maya taught him."
  },
  {
-  "id": "d8",
+  "id": "d14",
   "text": "twenty thirty-eight. Leo's school play. He's a tree, with one line, and he practised it for a month."
  },
  {
-  "id": "d9",
+  "id": "d15",
   "text": "There's a seat in the front row with Dan's name on it. It stays empty the whole night."
  },
  {
-  "id": "d10",
+  "id": "d16",
   "text": "Dan watches it later, on Maya's phone, with one hand still on the controller."
  },
  {
-  "id": "d10b",
+  "id": "d17",
   "text": "Leo's one line was: \"The sun always comes back.\" Dan skips that part of the video."
  },
  {
@@ -284,18 +385,22 @@
  },
  {
   "id": "e6",
-  "text": "It rings again. And again. By the time he picks up, his dad is gone."
+  "text": "It rings again. And again. By the time he picks up, his mom has stopped crying, and his dad is gone."
  },
  {
   "id": "e7",
-  "text": "At the funeral, Leo is fourteen and almost as tall as him. They stand side by side and don't know what to say to each other."
+  "text": "At the funeral, Dan stands at the back. His hand keeps moving in his pocket, like it's holding something."
  },
  {
   "id": "e8",
-  "text": "That evening, Leo knocks on Dan's door for the first time in years. He's holding his own controller."
+  "text": "Leo is fourteen and almost as tall as him. They stand side by side and don't know what to say to each other."
  },
  {
   "id": "e9",
+  "text": "That evening, Leo knocks on Dan's door for the first time in years. He's holding his own controller."
+ },
+ {
+  "id": "e10",
   "text": "Can we play together? Just once?",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -306,7 +411,7 @@
   "who": "LEO_TEEN"
  },
  {
-  "id": "e10",
+  "id": "e11",
   "text": "It's not really a two-player thing, kid. Maybe tomorrow.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -317,8 +422,12 @@
   "who": "DAN_MID"
  },
  {
-  "id": "e11",
+  "id": "e12",
   "text": "Leo nods, like he expected it. He never knocks again."
+ },
+ {
+  "id": "e13",
+  "text": "That night Dan logs in. It's the only place where nothing has changed."
  },
  {
   "id": "f0",
@@ -326,10 +435,6 @@
  },
  {
   "id": "f1",
-  "text": "Maya calls up the stairs."
- },
- {
-  "id": "f2",
   "text": "He's leaving, Dan! Come down and say goodbye!",
   "base": "Savannah_en-American_F_1",
   "controls": {
@@ -339,11 +444,11 @@
   "who": "MAYA"
  },
  {
-  "id": "f3",
+  "id": "f2",
   "text": "Dan waves from the window, the controller in his other hand. Leo looks up for a second. Then he gets in the car."
  },
  {
-  "id": "f3b",
+  "id": "f3",
   "text": "In the back window of the car, a hand goes up. Then it slowly goes down."
  },
  {
@@ -366,73 +471,201 @@
  },
  {
   "id": "f7",
-  "text": "twenty fifty-two. Dan is fifty. An envelope arrives: Leo is getting married."
+  "text": "Dan can't pay the rent alone. He moves back into his old room at his mom's house. The posters are still on the wall."
  },
  {
   "id": "f8",
-  "text": "Dan goes. He sits at the very back. He leaves before the first dance, because the game has a new update tonight."
+  "text": "His mom knocks every evening with a plate."
  },
  {
   "id": "f9",
+  "text": "Dinner's ready, love. Come and sit with me.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 2.0
+  },
+  "who": "MOM"
+ },
+ {
+  "id": "f10",
+  "text": "I'll eat up here, Mom. Just tonight.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.0,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN_MID"
+ },
+ {
+  "id": "f11",
+  "text": "Just tonight becomes every night. The plate becomes a tray outside the door."
+ },
+ {
+  "id": "f12",
+  "text": "twenty fifty-two. Dan is fifty. An envelope arrives: Leo is getting married."
+ },
+ {
+  "id": "f13",
+  "text": "Dan goes. He sits at the very back. He leaves before the first dance, because the game has a new update tonight."
+ },
+ {
+  "id": "f14",
   "text": "On the way home, he realises he doesn't know what Leo does for a living. Or what his favourite food is. Or when he started shaving."
  },
  {
-  "id": "f9b",
+  "id": "f15",
   "text": "He knows every street of a city that doesn't exist. He doesn't know his own son."
  },
  {
+  "id": "f16",
+  "text": "He finds Maya online one night. She lives by the sea now. She looks happy."
+ },
+ {
+  "id": "f17",
+  "text": "He writes, \"Hey, it's been a while.\" He deletes it. He writes it again. He deletes it again."
+ },
+ {
+  "id": "f18",
+  "text": "In the game, Dan has a mansion by the sea, ten cars and a crew who follow him anywhere. Out here, he has a room."
+ },
+ {
+  "id": "f19",
+  "text": "The crew changes every few years. New names, new voices. Nobody ever asks him where he lives, or how he is."
+ },
+ {
+  "id": "f20",
+  "text": "Sam stops sending pictures. Not angry. Just tired of sending them to nobody."
+ },
+ {
+  "id": "f21",
+  "text": "His mom gets slower on the stairs. She still brings the tray. Now it takes her a long time."
+ },
+ {
+  "id": "f22",
+  "text": "Danny, I'm going to bed. Don't stay up too late.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 3,
+   "identity.age": 3.0,
+   "delivery.tempo": -0.6
+  },
+  "who": "MOM_OLD"
+ },
+ {
+  "id": "f23",
+  "text": "Night, Mom.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 1.0,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN_MID"
+ },
+ {
+  "id": "f24",
+  "text": "He doesn't look up. He doesn't see how small she has become."
+ },
+ {
   "id": "g0",
-  "text": "twenty sixty-two. Dan is sixty. His mom is gone now too. The house is too big for one man and a controller."
+  "text": "twenty sixty-two. Dan is sixty. The tray doesn't come any more."
  },
  {
   "id": "g1",
-  "text": "A message arrives from Leo. A photo of a baby girl."
+  "text": "His mom's room is empty, the bed made, her glasses still on the nightstand."
  },
  {
   "id": "g2",
-  "text": "She has your eyes, Dad. Come and meet her. Whenever you want.",
+  "text": "The house is too big for one man and a controller."
+ },
+ {
+  "id": "g3",
+  "text": "Outside, the world has changed completely. Cars drive themselves. The trees on his street are taller than the house."
+ },
+ {
+  "id": "g4",
+  "text": "Food arrives by drone and waits on the doorstep. Nobody knocks any more. There's nobody left to knock."
+ },
+ {
+  "id": "g5",
+  "text": "On his sixtieth birthday, two messages arrive. The first one is from Sam."
+ },
+ {
+  "id": "g6",
+  "text": "Happy birthday, old friend. I think about the old days a lot. I hope you're well.",
   "base": "Thaddeus_en-announcervoice_M_1",
   "controls": {
    "room.clean": 4,
+   "identity.age": 2.0,
+   "delivery.conversational": 1.0,
+   "pitch.pitch": 0.5
+  },
+  "who": "SAM_OLD"
+ },
+ {
+  "id": "g7",
+  "text": "The second one is from Leo. A photo of a baby girl."
+ },
+ {
+  "id": "g8",
+  "text": "She has your eyes, Dad. Come and meet her. Whenever you want.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
    "identity.age": -1.0,
+   "pitch.pitch": 0.8,
    "delivery.conversational": 1.5
   },
   "who": "LEO_ADULT"
  },
  {
-  "id": "g3",
-  "text": "Dan reads it three times. He types \"soon\". He goes back to the game."
- },
- {
-  "id": "g3b",
-  "text": "He keeps meaning to go. Next week. Next month. Next update."
- },
- {
-  "id": "g4",
-  "text": "twenty eighty-two. Dan is eighty. His hands shake now. The buttons are harder to press."
- },
- {
-  "id": "g5",
-  "text": "One night, a message appears on the screen. The servers are shutting down. The city that isn't real is closing forever."
- },
- {
-  "id": "g6",
-  "text": "Dan plays all night. One last heist. One last drive along the coast."
- },
- {
-  "id": "g7",
-  "text": "At dawn the screen goes black. In the dark glass, he sees a face he doesn't recognise."
- },
- {
-  "id": "g8",
-  "text": "An old man. White hair. Tired eyes. Alone in a room full of empty boxes."
- },
- {
   "id": "g9",
-  "text": "He thinks about a little boy holding on to the sofa. A ball on the stairs. A tree with one line. A car pulling away."
+  "text": "Dan reads them both three times. He types \"thanks\" and \"soon\". He goes back to the game."
  },
  {
   "id": "g10",
+  "text": "He keeps meaning to go. Next week. Next month. Next update."
+ },
+ {
+  "id": "h0",
+  "text": "twenty eighty-two. Dan is eighty. His hands shake now. The buttons are harder to press."
+ },
+ {
+  "id": "h1",
+  "text": "One night, a message appears on the screen. The servers are shutting down. The city that isn't real is closing forever."
+ },
+ {
+  "id": "h2",
+  "text": "Dan plays all night. One last heist. One last drive along the coast."
+ },
+ {
+  "id": "h3",
+  "text": "At three in the morning, the last few players gather on a rooftop in the game and say goodbye. Dan realises he never knew any of their real names."
+ },
+ {
+  "id": "h4",
+  "text": "At dawn the screen goes black. In the dark glass, he sees a face he doesn't recognise."
+ },
+ {
+  "id": "h5",
+  "text": "An old man. White hair. Tired eyes. Alone in a room full of empty boxes."
+ },
+ {
+  "id": "h6",
+  "text": "For the first time in fifty-six years, the room is completely silent."
+ },
+ {
+  "id": "h7",
+  "text": "He tries to remember the last time someone hugged him. He can't."
+ },
+ {
+  "id": "h8",
+  "text": "He thinks about a little boy holding on to the sofa. Shopping bags in the rain. A ball on the stairs. A tree with one line. A car pulling away. A tray outside the door."
+ },
+ {
+  "id": "h9",
   "text": "Just one more mission.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -444,19 +677,19 @@
   "who": "DAN_OLD"
  },
  {
-  "id": "g11",
-  "text": "But there's nothing left to play. And the little boy grew up without him."
+  "id": "h10",
+  "text": "But there's nothing left to play. And nobody left to play it for."
  },
  {
-  "id": "g11b",
-  "text": "Somewhere, a little girl with his eyes is growing up too. He has never heard her voice."
+  "id": "h11",
+  "text": "Somewhere, a girl with his eyes is growing up too. He has never heard her voice."
  },
  {
-  "id": "h0",
+  "id": "i0",
   "text": "And then a sound. Keys. A coat. A voice from the doorway."
  },
  {
-  "id": "h1",
+  "id": "i1",
   "text": "Are you coming? Everyone's already there.",
   "base": "Savannah_en-American_F_1",
   "controls": {
@@ -466,23 +699,23 @@
   "who": "MAYA"
  },
  {
-  "id": "h2",
+  "id": "i2",
   "text": "November twenty twenty-six. Dan is twenty-four. The pizza is on the floor. The controller is warm in his hands."
  },
  {
-  "id": "h3",
+  "id": "i3",
   "text": "On the screen, the sun is coming up over the city that isn't real."
  },
  {
-  "id": "h4",
+  "id": "i4",
   "text": "He looks at the screen. Then he looks at her."
  },
  {
-  "id": "h5",
+  "id": "i5",
   "text": "And he puts the controller down."
  },
  {
-  "id": "h6",
+  "id": "i6",
   "text": "Yeah. I'm coming.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
@@ -493,7 +726,7 @@
   "who": "DAN"
  },
  {
-  "id": "h7",
+  "id": "i7",
   "text": "The game will still be there tomorrow. The people you love might not be. If this story felt a little too familiar, watch this one next."
  }
 ]
