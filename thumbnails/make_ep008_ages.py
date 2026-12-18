@@ -28,8 +28,8 @@ def scene(c):
     for i in range(1, 3):
         c.set_source_rgb(*INK); c.rectangle(i * w - 8, 0, 16, 1080); c.fill()
     # 2) one big pad across all three lives, whole, BEHIND the three men
-    glowc(c, 960, 380, 700, (1, 1, 1), 0.3)
-    big_pad(c, 960, 380, 3.6)
+    glowc(c, 960, 250, 700, (1, 1, 1), 0.3)
+    big_pad(c, 960, 250, 3.6)
     # 3) the men in front of it, then the mess, the ages and the arrows
     for i, (age, mood, (top, bot), mess) in enumerate(panels):
         x0 = i * w
@@ -45,7 +45,7 @@ def scene(c):
         c.restore()
         ink_text(c, str(age), x0 + 320, 150, 150, YEL if i == 2 else WHITE)
     for i in range(1, 3):
-        block_arrow(c, i * w, 150, 1.0)
+        block_arrow(c, i * w, 500, 0.85)
 
 
 def block_arrow(c, x, y, s):
