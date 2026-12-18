@@ -395,8 +395,10 @@ def torso(c, P, top, hip, sh, hipw, female=False):
 
 
 # ----------------------------------------------------------------------------------------------- props
-def pad(c, x, y, s=1.0, skin=None):
-    c.save(); c.translate(x, y); c.scale(s, s)
+def pad(c, x, y, s=1.0, skin=None, mirror=True, rot=0.0, hands=True):
+    """Game pad. Seen from the front (the viewer faces the player), so it is mirrored: the D-pad sits on the
+    player's LEFT hand, which is on the viewer's right (owner, 18 Dec 2026: it was the wrong way round)."""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(-s if mirror else s, s)
     c.new_path()
     c.move_to(-130, -40); c.curve_to(-60, -66, 60, -66, 130, -40)
     c.curve_to(190, -16, 214, 84, 170, 98); c.curve_to(130, 110, 104, 46, 64, 34); c.line_to(-64, 34)
@@ -406,8 +408,8 @@ def pad(c, x, y, s=1.0, skin=None):
     c.new_path(); c.rectangle(-93, -37, 18, 56); fs(c, hx("8A92A6"), 2)
     for (bx, by, col) in ((86, -32, "FF2E4D"), (114, -8, "3A86FF"), (86, 16, "3DDC97"), (58, -8, "FFD23F")):
         c.new_path(); c.arc(bx, by, 12, 0, TAU); fs(c, hx(col), 3)
-    if skin is not None:       # thumbs on the sticks, fingers round the grips
-        for side in (-1, 1):
+    if skin is not None and hands is not False:       # thumbs on the sticks, fingers round the grips
+        for side in ((-1, 1) if hands is True else (hands,)):
             c.new_path(); c.move_to(side * 150, 40); c.curve_to(side * 200, 50, side * 210, 110, side * 168, 124)
             c.curve_to(side * 132, 132, side * 116, 96, side * 122, 64); c.close_path(); fs(c, skin, 6)
             c.new_path(); c.move_to(side * 128, 4); c.curve_to(side * 100, -8, side * 66, 0, side * 56, 18)
@@ -506,6 +508,10 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     base = pose.replace("sit_", "")
     if base in ("pad",):
         hands[pose] = ((-150, top + 270), (150, top + 270))
+    elif base == "pad_one":
+        hands[pose] = ((-sh - 10, rest_y), (sh + 14, rest_y - 10))
+    elif base == "pad_one_up":
+        hands[pose] = ((-sh - 10, rest_y), (110, top + 210))
     elif base == "tray":
         hands[pose] = ((-150, top + 200), (150, top + 200))
     elif base in ("bags",):
@@ -547,7 +553,9 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     if base == "ball":
         ball(c, 0, top + 200 * (0.75 if kid else 1), 70 * (0.8 if kid else 1))
     eo_l = 0.12 if (base in ("stand", "bags", "carrier_bags", "phone", "wave", "point", "hand_up_small")) else 0.6
-    eo_r = 0.12 if base in ("stand", "bags", "carrier_bags") else 0.6
+    eo_r = 0.12 if base in ("stand", "bags", "carrier_bags", "pad_one") else 0.6
+    if base in ("pad_one", "pad_one_up"):
+        eo_l = 0.12
     if seated and base == "stand":
         eo_l = eo_r = 0.5
     arm(c, L[0], L[1], lx, ly, sleeve, lw, -1, skin, hand=base not in ("pad",), elbow_out=eo_l)
@@ -558,6 +566,17 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
             c.new_path(); c.arc(hxx, hyy, lw * 0.52, 0, TAU); fs(c, skin, 6)
     if base == "pad":
         pad(c, 0, top + 262, 0.78, skin=skin)
+    if base in ("pad_one", "pad_one_up"):
+        # one hand closes round ONE grip of the pad; the pad hangs (or is held up) from that grip
+        sc = 0.62
+        rot = 1.45 if base == "pad_one" else -0.22
+        # held up: his left hand (viewer's right) holds the D-pad grip, the pad lies across his chest
+        gx, gy = (-165 * sc, 88 * sc) if base == "pad_one" else (165 * sc, 88 * sc)
+        cr, sr = math.cos(rot), math.sin(rot)
+        px = rx - (gx * cr - gy * sr); py = ry - (gx * sr + gy * cr)
+        pad(c, px, py, sc, skin=None, rot=rot)
+        c.new_path(); c.arc(rx, ry, lw * 0.56, 0, TAU); fs(c, skin, 6)          # the fist over the grip
+        c.new_path(); c.move_to(rx - lw * 0.4, ry - 6); c.line_to(rx + lw * 0.4, ry - 6); stroke(c, 3, INK, 0.5)
     if base == "phone":
         phone(c, 40, top + 110, 0.7)
         c.new_path(); c.arc(40, top + 150, lw * 0.52, 0, TAU); fs(c, skin, 6)
