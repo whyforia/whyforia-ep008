@@ -193,8 +193,15 @@ def hair(c, style, col, back=False, t=0.0):
             c.curve_to(side * 104, -20, side * 104, 0, side * 96, 20)
             c.close_path(); fs(c, col, 6)
     elif style == "baby":
-        c.new_path(); c.move_to(-10, -128); c.curve_to(0, -150, 20, -150, 16, -126)
-        c.curve_to(30, -140, 40, -130, 30, -118); stroke(c, 5, col)
+        # a newborn with a lot of soft hair: a full cap of tufts over the top of the head
+        c.new_path(); c.move_to(-98, -40)
+        c.curve_to(-104, -110, -60, -146, 0, -146); c.curve_to(60, -146, 104, -110, 98, -40)
+        c.curve_to(80, -70, 60, -84, 40, -80); c.curve_to(30, -96, 10, -100, 0, -86)
+        c.curve_to(-14, -100, -36, -96, -44, -80); c.curve_to(-64, -84, -84, -70, -98, -40)
+        c.close_path(); fs(c, col, 6)
+        for x, a in ((-20, -1), (6, 0), (30, 1)):
+            c.new_path(); c.move_to(x, -140); c.curve_to(x + 6 * a, -170, x + 20 + 6 * a, -168, x + 14 + 8 * a, -150)
+            stroke(c, 6, col)
     c.restore()
 
 
@@ -255,13 +262,18 @@ def head(c, P, mood="flat", look=(0.0, 0.1), glow=None, t=0.0, talk=False):
     droop = 0 if age < 45 else (2 if age < 70 else 5)
     folds = 0 if age < 38 else (1 if age < 70 else 2)
     for side in (-1, 1):
+        if mood == "sleep":
+            c.new_path(); c.move_to(side * 41 - 22 * big, 2); c.curve_to(side * 41 - 8, 14 * big, side * 41 + 8, 14 * big,
+                                                                     side * 41 + 22 * big, 2)
+            stroke(c, 6)
+            continue
         eye(c, side * 41, look, h=eh, droop=droop, lashes=P.get("female", False), iris=P.get("iris", "6B4A2E"),
             folds=folds, big=big)
         if age >= 1:
             brow(c, side * 41, side, hx(P.get("brow", P["hair"])), mood, thick=7 if P.get("female") else 9,
                  bushy=age >= 70)
     nose(c, big=1.0 + 0.1 * sag, small=age < 12)
-    mouth(c, mood, lips=P.get("lips"), y=72 if age >= 12 else 66, t=t, talk=talk)
+    mouth(c, "flat" if mood == "sleep" else mood, lips=P.get("lips"), y=72 if age >= 12 else 66, t=t, talk=talk)
     hair(c, P["hair_style"], hx(P["hair"]), back=False, t=t)
     if P.get("glasses"):
         for side in (-1, 1):
@@ -298,7 +310,7 @@ CAST = {
                 hood=None, pants="5A5040", shoes="4A3F3A", h=1110, glasses=False),
     "sam24": dict(age=24, skin="8D5A3B", hair="1E1410", brow="1E1410", hair_style="young", shirt="FFB23F",
                   hood="E08E1E", pants="2E3A55", shoes="ECECEC", h=1170, iris="3B2A20"),
-    "leo1": dict(age=1, skin="F4CBA8", hair="6B3E26", hair_style="baby", shirt="9FD8FF", pants="9FD8FF",
+    "leo1": dict(age=0, skin="F4CBA8", hair="6B3E26", hair_style="baby", shirt="9FD8FF", pants="9FD8FF",
                  shoes="9FD8FF", h=420),
     "leo5": dict(age=5, skin="F4CBA8", hair="6B3E26", brow="5A3220", hair_style="kid", shirt="FF5A5F",
                  pants="3A86FF", shoes="ECECEC", h=700),
@@ -587,6 +599,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
         hands[pose] = ((-sh - 40, rest_y + 30), (sh + 40, rest_y + 30))
     elif base == "carrier":
         hands[pose] = ((-90, top + 290), (90, top + 290))          # both hands under the carrier
+    elif base == "test":                                         # holding something small in both hands
+        hands[pose] = ((-60, top + 200), (60, top + 200))
     elif base == "clap":
         hands[pose] = ((-22 * (0.8 if kid else 1), top + 150 * (0.75 if kid else 1)),
                        (22 * (0.8 if kid else 1), top + 150 * (0.75 if kid else 1)))
@@ -595,6 +609,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
                        (80 * (0.8 if kid else 1), top + 210 * (0.75 if kid else 1)))
     elif base == "phone":
         hands[pose] = ((-sh - 10, rest_y), (40, top + 150))
+    elif base == "call":
+        hands[pose] = ((-sh - 10, rest_y), (118 * hs, head_y + 30 * hs))
     elif base == "wave":
         hands[pose] = ((-sh - 10, rest_y), (sh + 120, top - 150 + 20 * math.sin(t * 8)))
     elif base == "hold_baby":
@@ -625,7 +641,7 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     if base == "ball":
         ball(c, 0, top + 200 * (0.75 if kid else 1), 70 * (0.8 if kid else 1))
     eo_l = 0.12 if (base in ("stand", "bags", "carrier_bags", "phone", "wave", "point", "hand_up_small")) else 0.6
-    eo_r = 0.12 if base in ("stand", "bags", "carrier_bags", "pad_one") else 0.6
+    eo_r = 0.12 if base in ("stand", "bags", "carrier_bags", "pad_one") else (0.9 if base == "call" else 0.6)
     if base in ("pad_one", "pad_one_up"):
         eo_l = 0.12
     if seated and base == "stand":
@@ -651,6 +667,11 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
         pad(c, px, py, sc, skin=None, rot=rot)
         c.new_path(); c.arc(rx, ry, lw * 0.56, 0, TAU); fs(c, skin, 6)          # the fist over the grip
         c.new_path(); c.move_to(rx - lw * 0.4, ry - 6); c.line_to(rx + lw * 0.4, ry - 6); stroke(c, 3, INK, 0.5)
+    if base == "test":
+        c.new_path(); c.rectangle(-95, top + 180, 190, 36); fs(c, (1, 1, 1), 5)
+        c.new_path(); c.rectangle(15, top + 187, 50, 22); fs(c, hx("EEF2F8"), 3)
+        for xx in (-60, 60):
+            c.new_path(); c.arc(xx, top + 200, lw * 0.5, 0, TAU); fs(c, skin, 6)
     if base == "phone":
         phone(c, 40, top + 110, 0.7)
         c.new_path(); c.arc(40, top + 150, lw * 0.52, 0, TAU); fs(c, skin, 6)
@@ -659,4 +680,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     if not face_only or True:
         head(c, P, mood=mood, look=look, glow=glow, t=t, talk=talk)
     c.restore()
+    if base == "call":                                # the phone pressed to his ear, the fist round it
+        c.save(); c.translate(rx - 10, ry - 8); c.rotate(0.12)
+        c.new_path(); c.rectangle(-20, -62, 40, 110); fs(c, INK, 4); c.restore()
+        c.new_path(); c.arc(rx, ry + 6, lw * 0.55, 0, TAU); fs(c, skin, 6)
     c.restore()

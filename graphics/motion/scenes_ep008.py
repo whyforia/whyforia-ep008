@@ -16,8 +16,15 @@ from face08 import hx
 from kit02 import (INK, CREAM, WHITE, NIGHT, NIGHT2, DUSK, AMBER, GOLD, CORAL, ROSE, MINT, TEAL, SKYB, BLUE,
                    GREY, PAPER, WOOD, WOOD2, BRICK, label, chapter, grad, glowc, stars, moon, skyline, bubble,
                    heart, big, confetti, card)
-from kit27 import hexc, mix, fillstroke, outline, pop, TAU
+from kit27 import hexc, mix, fillstroke, pop, TAU
 import kit27 as K
+
+
+def outline(ctx, lw=6, a=1.0, col=INK):
+    """Stroke the current path (kit27.outline only sets the pen: alone it drew nothing and left the path
+    behind, which the next fill then painted dark)."""
+    K.outline(ctx, lw, a, col)
+    ctx.stroke()
 
 
 
@@ -91,6 +98,7 @@ def person(ctx, key, x, y, s, **kw):
     top = y - (P.CAST[key]["h"] + 20) * s
     assert top >= 0 or kw.pop("allow_cut", False), f"{key}: head cut at the top ({top:.0f})"
     kw.pop("allow_cut", None)
+    kw.pop("glow", None)                      # the blue face tint read as a sick grey face: never used
     P.person(ctx, key, x, y, s, **kw)
 
 
@@ -278,7 +286,9 @@ def game_room(ctx, t, era="2026", sky="night", curtains=0.9, light=0.0, fy=860, 
     wall(ctx, pal[0], pal[1], fy)
     floor(ctx, pal[2], fy)
     window(ctx, t, 1380, 170, 360, 300, sky=sky, curtains=curtains, light=light)
-    if posters:
+    if posters == "door":                  # the doorway sits at x=420: one poster, clear of the door frame
+        poster(ctx, 760, 300, 200, 270, hexc("2E2A5C"), 0)
+    elif posters:
         poster(ctx, 330, 300, 220, 300, hexc("2E2A5C"), 0)
         poster(ctx, 620, 250, 180, 240, hexc("1B5E5A"), 1)
     if mess >= 1:
@@ -478,6 +488,7 @@ def date_card(ctx, t, s, x=None, y=None, at=0.1):
     wd = 40 + 38 * len(s)
     x0 = W - 80 - wd if x is None else x
     y0 = 60 if y is None else y
+    ctx.new_path()
     rrect(ctx, x0, y0, wd, 92, 16)
     fillstroke(ctx, PAPER, 6)
     text(ctx, s[:n], x0 + 24, y0 + 64, INK, face="Space Mono", size=54, bold=True)
@@ -492,6 +503,7 @@ def caption(ctx, s, y=990, size=58, col=WHITE):
     ctx.identity_matrix()
     ctx.scale(SCREEN_SCALE[0], SCREEN_SCALE[0])
     wd = text_width(ctx, s, face="Bebas Neue", size=size, bold=False) + 70
+    ctx.new_path()
     rrect(ctx, W / 2 - wd / 2, y - size - 6, wd, size + 40, 18)
     fillstroke(ctx, INK, 6, 0.92)
     text(ctx, s, W / 2, y + 4, col, align="center", face="Bebas Neue", size=size, bold=False)
@@ -502,8 +514,9 @@ def phone_screen(ctx, t, x, y, w, h, msgs, title=None, typing=None, hand_key=Non
     """A big phone held in a hand (the hand comes from the bottom edge), chat bubbles on it."""
     if hand_key:
         sk = SKIN[hand_key]
-        rrect(ctx, x + w * 0.2, y + h - 40, w * 0.6, 400, 60)
+        rrect(ctx, x + w * 0.25, y + h + 60, w * 0.5, 400, 60)              # sleeve from the bottom edge
         fillstroke(ctx, hx(P.CAST[hand_key]["shirt"]), 7)
+        ellipse(ctx, x + w / 2, y + h + 40, w * 0.36, 110, sk, INK, 7)       # palm behind the phone
     rrect(ctx, x - 20, y - 20, w + 40, h + 40, 50)
     fillstroke(ctx, INK, 8)
     rrect(ctx, x, y, w, h, 34)
@@ -533,6 +546,13 @@ def phone_screen(ctx, t, x, y, w, h, msgs, title=None, typing=None, hand_key=Non
             text(ctx, l, -bw / 2 + 25, -bh / 2 + 50 + j * 44, WHITE if mine else INK, face="Fredoka", size=36, bold=False)
         ctx.restore()
         yy += bh + 26
+    if hand_key:                                                            # fingers + thumb over the edges
+        sk = SKIN[hand_key]
+        for k in range(3):
+            rrect(ctx, x - 44, y + h * 0.55 + k * 70, 60, 58, 26)
+            fillstroke(ctx, sk, 6)
+        rrect(ctx, x + w - 14, y + h * 0.62, 58, 120, 28)
+        fillstroke(ctx, sk, 6)
     if typing is not None:
         s, at, kind = typing
         n = int(clamp((t - at) / 1.2) * len(s))
@@ -574,56 +594,62 @@ def a0_1(ctx, t, d):
 
 @shot("a1", 0)
 def a1_0(ctx, t, d):
-    # the floor in front of the sofa: pizza on the floor, cans
-    floor(ctx, hexc("A97C52"), 0)
-    for k in range(1, 20):
-        line(ctx, 0, k * 60, W, k * 60, hexc("8E6640"), 3)
-    pizza_box(ctx, 700, 620, 2.6)
-    can(ctx, 1180, 640, hexc("3DDC97"))
-    can(ctx, 1290, 650, hexc("FF5A5F"), down=True)
-    can(ctx, 520, 860, hexc("FFB23F"))
+    # low and close, in front of the sofa: the pizza on the floor, the cans, the closed curtains
+    ctx.save()
+    ctx.translate(-760, -560)
+    ctx.scale(1.8, 1.8)
+    game_room(ctx, t, "2026", sky="night", curtains=1.0, mess=2, posters=False)
+    sofa(ctx, 960, 760, 760)
+    ctx.restore()
+    pizza_box(ctx, 900, 980, 2.6)
+    can(ctx, 1320, 1010, hexc("3DDC97"))
+    can(ctx, 1460, 1030, hexc("FF5A5F"), down=True)
+    can(ctx, 560, 1020, hexc("FFB23F"))
+    tv_glow(ctx, t, 960, 700, 900, 0.18)
 
 
 @shot("a1", 1)
 def a1_1(ctx, t, d):
-    # curtains closed; the phone on the sofa arm, screen on: a crossed-out bell
+    # the side table by the sofa: his phone lies face up, a crossed-out bell on the screen
     game_room(ctx, t, "2026", sky="night", curtains=1.0, mess=0, posters=False)
-    sofa(ctx, 960, 760, 900)
-    ctx.save()
-    ctx.translate(1320, 610)
-    rrect(ctx, -70, -130, 140, 260, 24)
-    fillstroke(ctx, hexc("2B2F3A"), 7)
-    rrect(ctx, -56, -114, 112, 228, 14)
+    sofa(ctx, 820, 760, 900)
+    rrect(ctx, 1330, 640, 340, 34, 8)                 # side table top
+    fillstroke(ctx, WOOD, 7)
+    for xx in (1360, 1610):
+        rrect(ctx, xx, 674, 26, 230, 6)
+        fillstroke(ctx, WOOD2, 5)
+    ctx.save()                                         # the phone lying on it, seen a little from above
+    ctx.translate(1500, 590)
+    rrect(ctx, -110, -46, 220, 96, 18)
+    fillstroke(ctx, hexc("2B2F3A"), 6)
+    rrect(ctx, -96, -36, 192, 76, 10)
     rgba(ctx, hexc("1E2A44"))
     ctx.fill()
     ctx.new_path()
-    ctx.move_to(-30, 20)
-    ctx.curve_to(-30, -50, 30, -50, 30, 20)
-    ctx.line_to(40, 34)
-    ctx.line_to(-40, 34)
+    ctx.move_to(-20, 8); ctx.curve_to(-20, -26, 20, -26, 20, 8); ctx.line_to(26, 16); ctx.line_to(-26, 16)
     ctx.close_path()
-    fillstroke(ctx, WHITE, 4)
-    line(ctx, -44, -50, 44, 50, hexc("FF4D5E"), 9)
-    text(ctx, "SILENT", 0, 90, WHITE, align="center", face="Bebas Neue", size=36, bold=False)
+    fillstroke(ctx, WHITE, 3)
+    line(ctx, -30, -28, 30, 26, hexc("FF4D5E"), 6)
     ctx.restore()
-    tv_glow(ctx, t, 960, 500, 700, 0.18)
+    caption(ctx, "SILENT")
+    tv_glow(ctx, t, 820, 500, 700, 0.18)
 
 
 @shot("a1b", 0)
 def a1b_0(ctx, t, d):
-    # unboxing: the new pad and headset on the sofa, the box open on the floor
+    # the new pad's box, open on the floor; the headset round his neck
     game_room(ctx, t, "2026", sky="night", curtains=0.9, mess=1)
-    rrect(ctx, 360, 860, 340, 140, 10)
-    fillstroke(ctx, hexc("2E2A44"), 7)
-    rrect(ctx, 380, 840, 300, 40, 8)
-    fillstroke(ctx, hexc("4C3F7A"), 6)
     dan_on_sofa(ctx, t, "dan24", x=1060, mood="grin", look=(-0.3, 0.1))
-    # headset resting on the sofa cushion beside him
-    ctx.new_path()
-    ctx.arc(1360, 700, 70, math.pi, TAU)
-    outline(ctx, 18, 1.0, hexc("2B2F3A"))
-    for side in (-1, 1):
-        ellipse(ctx, 1360 + side * 70, 712, 30, 40, hexc("FF5FA8"), INK, 5)
+    rrect(ctx, 360, 900, 360, 130, 10)
+    fillstroke(ctx, hexc("2E2A44"), 7)
+    ctx.save()
+    ctx.translate(540, 900)
+    ctx.rotate(-0.5)
+    rrect(ctx, -180, -130, 360, 130, 10)
+    fillstroke(ctx, hexc("4C3F7A"), 7)
+    ctx.restore()
+    text(ctx, "NEW", 540, 990, WHITE, align="center", face="Bebas Neue", size=70, bold=False)
+
 
 
 @shot("a1b", 1)
@@ -635,7 +661,7 @@ def a1b_1(ctx, t, d):
 
 @shot("a2", 0)
 def a2_0(ctx, t, d):
-    game_room(ctx, t, "2026", sky="night", curtains=0.9)
+    game_room(ctx, t, "2026", sky="night", curtains=0.9, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "maya24", 420, 860, 0.6, mood="flat", look=(0.5, 0.1), t=t)
     dan_on_sofa(ctx, t, "dan24", x=1180, mood="grin", look=(0, 0.1))
@@ -646,7 +672,7 @@ def a3_0(ctx, t, d):
     # Maya in the doorway, closer, keys in her hand
     wall(ctx, hexc("5B4B8A"), hexc("67579A"), 1080)
     doorway(ctx, 960, 1080, 560, 1000)
-    person(ctx, "maya24", 960, 1100 + 0 * t, 0.86, pose="hand_up_small", mood="smile", look=(0, 0.1), t=t, talk=True)
+    person(ctx, "maya24", 960, 1100, 0.86, mood="smile", look=(0, 0.1), t=t, talk=True)
 
 
 @shot("a4", 0)
@@ -671,7 +697,7 @@ def a5_0(ctx, t, d):
 
 @shot("a6", 0)
 def a6_0(ctx, t, d):
-    game_room(ctx, t, "2026", sky="night", curtains=0.9)
+    game_room(ctx, t, "2026", sky="night", curtains=0.9, posters="door")
     doorway(ctx, 420, 860, 300, 700, lit=False)
     ctx.rectangle(270, 160, 300, 700)
     rgba(ctx, hexc("8C6A4A"))
@@ -716,16 +742,35 @@ def a7_1(ctx, t, d):
 
 
 # ------------------------------------------------------------------------------------------- shared props
-def bed(ctx, x, y, w=760, col=hexc("6C7BD6")):
-    """Bed seen from the foot end: headboard, pillow, duvet; y = mattress top."""
-    rrect(ctx, x - w / 2, y - 260, w, 200, 20)
+def bed(ctx, x, y, w=760, col=hexc("6C7BD6"), sleeper=None, sleeper_x=None, mood="sleep", t=0.0, talk=False, made=False):
+    """Bed seen from the foot end; y = mattress top. sleeper = cast key: the head rests on the pillow and the
+    duvet is pulled up to the chin, with the body as a bump under it (nobody floats above the bed)."""
+    rrect(ctx, x - w / 2, y - 300, w, 240, 20)                       # headboard
     fillstroke(ctx, WOOD2, 7)
-    rrect(ctx, x - w / 2 + 20, y - 40, w - 40, 150, 20)
+    rrect(ctx, x - w / 2 + 20, y - 60, w - 40, 170, 20)              # sheet
     fillstroke(ctx, WHITE, 6)
-    rrect(ctx, x - w / 2 + 60, y - 120, 220, 90, 30)
-    fillstroke(ctx, WHITE, 6)
-    rrect(ctx, x - w / 2, y + 20, w, 150, 24)
+    px = sleeper_x if sleeper_x is not None else x - w * 0.22
+    ellipse(ctx, px, y - 70, 150, 60, WHITE, INK, 6)                 # pillow
+    if sleeper:
+        hs = 0.42 if P.CAST[sleeper]["age"] >= 12 else 0.5
+        ctx.save()
+        ctx.translate(px, y - 92)
+        ctx.scale(hs, hs)
+        P.head(ctx, P.CAST[sleeper], mood=mood, look=(0, 0.3), t=t, talk=talk)
+        ctx.restore()
+    # duvet: up to the chin on the sleeper's side, a soft bump over the body
+    top = y - 30
+    ctx.new_path()
+    ctx.move_to(x - w / 2, top + 10)
+    if sleeper:
+        ctx.curve_to(px - 120, top - 10, px - 60, top - 30, px, top - 26)
+        ctx.curve_to(px + 120, top - 30, px + 200, top - 50, px + 330, top - 20)
+    ctx.curve_to(x + w / 2 - 60, top, x + w / 2, top, x + w / 2, top + 10)
+    ctx.line_to(x + w / 2, y + 170)
+    ctx.line_to(x - w / 2, y + 170)
+    ctx.close_path()
     fillstroke(ctx, col, 7)
+    line(ctx, x - w / 2 + 30, y + 60, x + w / 2 - 30, y + 60, mix(col, INK, 0.25), 4)
 
 
 def kitchen(ctx, t, fy=860, era="2028", window_sky="day", rain=False):
@@ -822,6 +867,24 @@ def bike_front(ctx, x, y, s=1.0):
     ctx.restore()
 
 
+def bike_side(ctx, hand_x, hand_y, ground_y, r=78):
+    """A child's bike seen from the side, its handlebar grip in a hand at (hand_x, hand_y)."""
+    fx, rx = hand_x + 20, hand_x + 300          # front and rear wheel centres
+    wy = ground_y - r
+    for x in (fx, rx):
+        circle(ctx, x, wy, r, hexc("2B2F3A"), INK, 6)
+        circle(ctx, x, wy, r - 14, hexc("D9DEE6"), INK, 3)
+        circle(ctx, x, wy, 8, INK)
+    seat = (rx - 40, wy - 140)
+    crank = ((fx + rx) / 2 + 20, wy)
+    head = (fx + 30, wy - 130)
+    for a, b in ((head, crank), (crank, (rx, wy)), (seat, crank), (seat, (rx, wy)), (head, seat), (head, (fx, wy))):
+        line(ctx, a[0], a[1], b[0], b[1], hexc("3A86FF"), 12)
+    rrect(ctx, seat[0] - 40, seat[1] - 16, 80, 20, 8)
+    fillstroke(ctx, INK, 3)
+    line(ctx, head[0], head[1], hand_x, hand_y, INK, 9)
+
+
 def gravestone(ctx, x, y, w=220, h=280):
     ctx.new_path()
     ctx.move_to(x - w / 2, y)
@@ -904,7 +967,7 @@ def b1_0(ctx, t, d):
     # "he has the flu": Dan on the phone to work, pad in his lap
     game_room(ctx, t, "2026", sky="day", curtains=1.0, mess=2)
     sofa(ctx, 960, 720, 620)
-    seated(ctx, "dan24", 960, 720, 0.62, pose="phone", mood="sad", look=(0.3, 0.1), t=t, talk=True)
+    seated(ctx, "dan24", 960, 720, 0.62, pose="call", mood="sad", look=(0.3, 0.1), t=t, talk=True)
     rrect(ctx, 1220, 230, 380, 140, 40)
     fillstroke(ctx, WHITE, 6)
     ctx.new_path()
@@ -936,9 +999,7 @@ def b1b_0(ctx, t, d):
     # five in the morning: the first light under the curtains
     game_room(ctx, t, "2026", sky="dawn", curtains=1.0, light=0.9, mess=2)
     dan_on_sofa(ctx, t, "dan24", mood="sad", look=(0.6, -0.3))
-    rrect(ctx, 80, 60, 260, 110, 18)
-    fillstroke(ctx, INK, 6)
-    text(ctx, "5:04 AM", 210, 140, hexc("FF6B6B"), align="center", face="Space Mono", size=58, bold=True)
+    date_card(ctx, t, "5:04 AM")
 
 
 @shot("b1b", 1)
@@ -951,10 +1012,11 @@ def b1b_1(ctx, t, d):
 def b2_0(ctx, t, d):
     # Sam, on a sunny street, voice message to Dan
     street(ctx, t, "day")
-    person(ctx, "sam24", 960, 1040, 0.78, pose="phone", mood="grin", look=(0, 0.1), t=t, talk=True)
-    rrect(ctx, 1260, 200, 420, 120, 24)
-    fillstroke(ctx, WHITE, 6)
-    text(ctx, "SAT · MY BIRTHDAY", 1470, 280, INK, align="center", face="Bebas Neue", size=60, bold=False)
+    person(ctx, "sam24", 960, 1040, 0.78, pose="call", mood="grin", look=(0, 0.1), t=t, talk=True)
+    for k in range(4):                                  # balloons tied to the fence behind him: his birthday
+        bx = 1400 + k * 90
+        line(ctx, bx, 860, bx + 10 * math.sin(t + k), 520 - k * 20, INK, 3)
+        ellipse(ctx, bx + 10 * math.sin(t + k), 470 - k * 20, 50, 62, [hexc("FF5A5F"), hexc("FFD166"), hexc("3A86FF"), hexc("6BCB77")][k], INK, 5)
 
 
 @shot("b3", 0)
@@ -978,9 +1040,15 @@ def b4_1(ctx, t, d):
     for i, (k, x) in enumerate((("maya24", 420), ("sam24", 800))):
         person(ctx, k, x, 1000, 0.6, mood="smile", look=(0.3, 0.1), t=t)
     chair_front(ctx, 1300, 760, hexc("8AB17D"))
-    rrect(ctx, 1120, 400, 360, 70, 14)
+    rrect(ctx, 1220, 560, 160, 60, 8)                   # the card taped to the chair back
     fillstroke(ctx, WHITE, 5)
-    text(ctx, "DAN", 1300, 452, INK, align="center", face="Bebas Neue", size=54, bold=False)
+    text(ctx, "DAN", 1300, 606, INK, align="center", face="Bebas Neue", size=50, bold=False)
+    kitchen_table(ctx, 1640, 800, 360)
+    rrect(ctx, 1560, 720, 160, 80, 12)                  # the cake on the table
+    fillstroke(ctx, hexc("FFB3C1"), 6)
+    for k in range(3):
+        line(ctx, 1600 + k * 40, 720, 1600 + k * 40, 680, hexc("3A86FF"), 7)
+        circle(ctx, 1600 + k * 40, 668 + 3 * math.sin(t * 9 + k), 9, hexc("FFE03A"))
 
 
 @shot("b5", 0)
@@ -1015,24 +1083,15 @@ def b6_0(ctx, t, d):
     # Maya sits on the sofa next to him, something small and white in her hands
     game_room(ctx, t, "2026", sky="night", curtains=1.0, mess=1)
     sofa(ctx, 960, 720, 900)
-    seated(ctx, "maya24", 760, 720, 0.6, pose="stand", mood="worried", look=(0.6, 0.1), t=t)
+    seated(ctx, "maya24", 760, 720, 0.6, pose="test", mood="worried", look=(0.6, 0.1), t=t)
     seated(ctx, "dan24", 1160, 720, 0.6, pose="pad", mood="flat", look=(0, 0.1), t=t)
-    rrect(ctx, 735, 640, 50, 18, 6)
-    fillstroke(ctx, WHITE, 4)
 
 
 @shot("b6", 1)
 def b6_1(ctx, t, d):
-    # close: her hands, the test
-    grad(ctx, hexc("5B4B8A"), hexc("3B2F6A"))
-    rrect(ctx, 560, 640, 800, 600, 200)
-    fillstroke(ctx, hx("F2A33A"), 8)
-    for side in (-1, 1):
-        ellipse(ctx, 960 + side * 170, 640, 110, 80, SKIN["maya24"], INK, 7)
-    rrect(ctx, 760, 560, 400, 90, 30)
-    fillstroke(ctx, WHITE, 7)
-    rrect(ctx, 1010, 585, 90, 40, 10)
-    fillstroke(ctx, hexc("DDE3F0"), 4)
+    # closer on Maya: the test held in both hands at her chest
+    game_room(ctx, t, "2026", sky="night", curtains=1.0, mess=0, posters=False)
+    person(ctx, "maya24", 960, 1640, 1.25, pose="test", mood="worried", look=(0, 0.2), t=t)
 
 
 @shot("b7", 0)
@@ -1092,13 +1151,13 @@ def b9_1(ctx, t, d):
 def b10_0(ctx, t, d):
     grad(ctx, hexc("FFD166"), hexc("FF8FA3"))
     confetti(ctx, t, 50, 4)
-    person(ctx, "dan24", 960, 1150, 0.86, pose="wave", mood="grin", look=(0, 0.1), t=t, talk=True)
+    person(ctx, "dan24", 960, 1150, 0.86, mood="grin", look=(0, 0.1), t=t, talk=True)
 
 
 @shot("b10", 1)
 def b10_1(ctx, t, d):
     game_room(ctx, t, "2026", sky="night", curtains=1.0, mess=1)
-    person(ctx, "dan24", 960, 1000, 0.66, pose="point", mood="grin", look=(0.3, 0), t=t, talk=True)
+    person(ctx, "dan24", 960, 1000, 0.66, mood="grin", look=(0.3, 0), t=t, talk=True)
     big(ctx, t, "BEST DAD EVER", 960, 220, 120, hexc("FFE03A"), at=0.3)
 
 
@@ -1111,18 +1170,14 @@ def b11_0(ctx, t, d):
 
 @shot("b12", 0)
 def b12_0(ctx, t, d):
-    # night: Maya asleep in bed, Dan's side empty
+    # night: Maya asleep, his side of the bed empty
     wall(ctx, hexc("2A2652"), hexc("302B5C"), 860)
     floor(ctx, hexc("5A4A3A"), 860)
-    window(ctx, t, 1400, 160, 320, 280, sky="night", curtains=0.4)
-    bed(ctx, 820, 700, 900, hexc("6C7BD6"))
-    ctx.save()
-    ctx.translate(640, 640)
-    ctx.scale(0.42, 0.42)
-    P.head(ctx, P.CAST["maya24"], mood="flat", look=(0, 0.3))
-    ctx.restore()
+    window(ctx, t, 1460, 160, 300, 260, sky="night", curtains=0.4)
+    bed(ctx, 820, 720, 1000, hexc("6C7BD6"), sleeper="maya24", sleeper_x=620)
+    ellipse(ctx, 1020, 650, 150, 60, WHITE, INK, 6)      # his pillow, untouched
     for k in range(3):
-        text(ctx, "z", 720 + k * 40, 460 - k * 40 - 10 * math.sin(t * 2 + k), WHITE, face="Fredoka", size=50 + k * 10)
+        text(ctx, "z", 700 + k * 40, 480 - k * 40 - 10 * math.sin(t * 2 + k), WHITE, face="Fredoka", size=50 + k * 10)
 
 
 @shot("b12", 1)
@@ -1140,12 +1195,9 @@ def c0_0(ctx, t, d):
     wall(ctx, hexc("CFE8E6"), hexc("D9EEEC"), 860)
     floor(ctx, hexc("BFC9CC"), 860)
     window(ctx, t, 1400, 180, 300, 260, sky="night")
-    rrect(ctx, 80, 60, 260, 110, 18)
-    fillstroke(ctx, INK, 6)
-    text(ctx, "4:00 AM", 210, 140, hexc("6BFFB0"), align="center", face="Space Mono", size=58, bold=True)
+    date_card(ctx, t, "JAN 2028 · 4 AM")
     person(ctx, "maya24", 820, 1000, 0.62, pose="hold_baby", mood="smile", look=(0.4, 0.2), t=t)
     person(ctx, "dan24", 1160, 1000, 0.62, mood="grin", look=(-0.6, 0.2), t=t)
-    date_card(ctx, t, "JAN 2028")
     chap(t, d, 2, "THE BABY", MINT)
 
 
@@ -1238,23 +1290,27 @@ def c2_0(ctx, t, d):
     ctx.save()
     ctx.translate(720, 620)
     ctx.scale(0.5, 0.5)
-    P.head(ctx, P.CAST["leo1"], mood="flat", look=(0, 0.3))
+    P.head(ctx, P.CAST["leo1"], mood="sleep", look=(0, 0.3))
     ctx.restore()
     tv_glow(ctx, t, 1500, 500, 500, 0.35)
-    rrect(ctx, 1300, 600, 400, 260, 10)
+    rrect(ctx, 1300, 600, 400, 260, 10)                 # the chest of drawers
     fillstroke(ctx, WOOD, 7)
-    rrect(ctx, 1320, 640, 360, 90, 8)
+    rrect(ctx, 1290, 620, 420, 110, 8)                  # the top drawer pulled open
     fillstroke(ctx, hexc("8E6640"), 6)
-    P.pad(ctx, 1500, 650, 0.6)
+    ctx.save()
+    ctx.rectangle(1290, 560, 420, 100)
+    ctx.clip()
+    P.pad(ctx, 1500, 650, 0.6)                          # the pad sits inside it, only its top shows
+    ctx.restore()
+    rrect(ctx, 1290, 650, 420, 80, 8)
+    fillstroke(ctx, hexc("8E6640"), 6)
 
 
 @shot("c2", 1)
 def c2_1(ctx, t, d):
     game_room(ctx, t, "2026", sky="night", curtains=1.0, mess=1)
     dan_on_sofa(ctx, t, "dan24", mood="flat", look=(0, 0.1))
-    rrect(ctx, 80, 60, 260, 110, 18)
-    fillstroke(ctx, INK, 6)
-    text(ctx, "3:12 AM", 210, 140, hexc("FF6B6B"), align="center", face="Space Mono", size=58, bold=True)
+    date_card(ctx, t, "3:12 AM")
 
 
 @shot("c3", 0)
@@ -1268,15 +1324,15 @@ def c3_0(ctx, t, d):
         fillstroke(ctx, hexc("F8FBFF"), 4)
         for j in range(3):
             line(ctx, 1060, 420 + j * 130, 1200, 420 + j * 130, INK, 4)
-    person(ctx, "maya24", 700, 1000, 0.62, pose="carrier_bags", mood="flat", look=(0.6, 0), t=t, carry="awake")
+    person(ctx, "maya24", 700, 1000, 0.62, pose="carrier", mood="flat", look=(0.6, 0), t=t, carry="awake")
     date_card(ctx, t, "MARCH 2028")
 
 
 @shot("c3", 1)
 def c3_1(ctx, t, d):
-    game_room(ctx, t, "2026", sky="day", curtains=1.0, mess=1)
+    game_room(ctx, t, "2026", sky="day", curtains=1.0, mess=1, posters="door")
     doorway(ctx, 420, 860, 300, 700)
-    person(ctx, "maya24", 420, 860, 0.6, pose="carrier_bags", mood="smile", look=(0.5, 0.1), t=t, talk=True)
+    person(ctx, "maya24", 420, 860, 0.6, pose="carrier", mood="smile", look=(0.5, 0.1), t=t, talk=True)
     dan_on_sofa(ctx, t, "dan24", x=1180, mood="flat", look=(0, 0.1))
 
 
@@ -1337,24 +1393,23 @@ def c6_0(ctx, t, d):
 
 @shot("c6", 1)
 def c6_1(ctx, t, d):
-    # Leo asleep in the carrier, warm against her
-    grad(ctx, hexc("A9B2C2"), hexc("D9DEE6"))
-    rrect(ctx, 460, 300, 1000, 900, 260)
-    fillstroke(ctx, hx("E86A4A"), 9)
-    rrect(ctx, 620, 380, 680, 760, 200)
-    fillstroke(ctx, hx("6E5E8E"), 8)
-    ctx.save()
-    ctx.translate(960, 470)
-    ctx.scale(1.1, 1.1)
-    P.head(ctx, P.CAST["leo1"], mood="flat", look=(0, 0.3))
-    ctx.restore()
-    for k in range(3):
-        text(ctx, "z", 1180 + k * 40, 330 - k * 40, WHITE, face="Fredoka", size=60 + k * 10)
+    # under the bus-stop roof she sits for a minute, Leo asleep against her, the bags at her feet
+    street(ctx, t, "grey", rain=True, houses=True)
+    rrect(ctx, 520, 300, 880, 40, 8)                    # shelter roof
+    fillstroke(ctx, hexc("4A4A58"), 7)
+    for xx in (540, 1360):
+        rrect(ctx, xx, 340, 24, 560, 6)
+        fillstroke(ctx, hexc("4A4A58"), 5)
+    rrect(ctx, 600, 760, 720, 36, 8)                    # bench
+    fillstroke(ctx, WOOD, 6)
+    seated(ctx, "maya24", 960, 760, 0.62, pose="carrier", mood="sad", look=(0, 0.3), t=t, carry="asleep")
+    P.bag(ctx, 760, 830, 0.62)
+    P.bag(ctx, 1170, 830, 0.62)
 
 
 @shot("c7", 0)
 def c7_0(ctx, t, d):
-    game_room(ctx, t, "2026", sky="grey", curtains=1.0, mess=2)
+    game_room(ctx, t, "2026", sky="grey", curtains=1.0, mess=2, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "maya24", 420, 860, 0.6, pose="carrier_bags", mood="sad", look=(0.5, 0.1), t=t, carry="asleep")
     dan_on_sofa(ctx, t, "dan24", x=1180, mood="flat", look=(0, 0.1))
@@ -1362,18 +1417,19 @@ def c7_0(ctx, t, d):
 
 @shot("c7", 1)
 def c7_1(ctx, t, d):
-    # the bags on the floor, an apple rolling away
-    floor(ctx, hexc("A97C52"), 0)
-    for k in range(1, 20):
-        line(ctx, 0, k * 60, W, k * 60, hexc("8E6640"), 3)
+    # by the front door: the bags on the floor, one tipped over, an apple rolling away
+    wall(ctx, hexc("5B4B8A"), hexc("67579A"), 760)
+    floor(ctx, hexc("A97C52"), 760)
+    rrect(ctx, 200, 60, 420, 700, 8)
+    fillstroke(ctx, hexc("8C6A4A"), 8)
+    P.bag(ctx, 760, 700, 1.4)
     ctx.save()
-    ctx.translate(700, 760)
-    ctx.rotate(-0.3)
-    P.bag(ctx, 0, 0, 2.0)
+    ctx.translate(1080, 860)
+    ctx.rotate(1.2)
+    P.bag(ctx, 0, -160, 1.4)
     ctx.restore()
-    P.bag(ctx, 1000, 780, 2.0)
-    x = 1200 + 300 * ease_out(clamp(t / 2))
-    circle(ctx, x, 860, 40, hexc("E63946"), INK, 6)
+    x = 1300 + 340 * ease_out(clamp(t / 2))
+    circle(ctx, x, 950, 40, hexc("E63946"), INK, 6)
 
 
 @shot("c8", 0)
@@ -1401,7 +1457,7 @@ def c8_1(ctx, t, d):
 def c9_0(ctx, t, d):
     wall(ctx, hexc("F6D7A7"), hexc("F9E0B8"), 860)
     floor(ctx, hexc("C49A6C"), 860)
-    person(ctx, "maya24", 960, 1150, 0.9, pose="point", mood="grin", look=(0.5, 0), t=t, talk=True)
+    person(ctx, "maya24", 960, 1150, 0.9, mood="grin", look=(0.6, 0), t=t, talk=True)
 
 
 @shot("c10", 0)
@@ -1462,12 +1518,28 @@ def c14_0(ctx, t, d):
 @shot("c14", 1)
 def c14_1(ctx, t, d):
     # the empty doorway after her
-    game_room(ctx, t, "2026", sky="day", curtains=0.9, mess=1)
+    game_room(ctx, t, "2026", sky="day", curtains=0.9, mess=1, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     dan_on_sofa(ctx, t, "dan24", x=1180, mood="flat", look=(-0.6, 0.1))
 
 
 # ------------------------------------------------------------------------------------------- more helpers
+def test_stick(ctx, x, y, s=1.0, lines=0):
+    """A pregnancy test held across the hands (drawn over the hands so it sits in them)."""
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.scale(s, s)
+    rrect(ctx, -150, -26, 300, 52, 26)
+    fillstroke(ctx, WHITE, 6)
+    rrect(ctx, 10, -16, 90, 32, 8)
+    fillstroke(ctx, hexc("EEF2F8"), 4)
+    for k in range(lines):
+        rrect(ctx, 36 + k * 30, -12, 10, 24, 4)
+        rgba(ctx, hexc("E2365B"))
+        ctx.fill()
+    ctx.restore()
+
+
 def star(ctx, x, y, r, col):
     ctx.new_path()
     for j in range(10):
@@ -1781,7 +1853,7 @@ def d1_0(ctx, t, d):
 @shot("d2", 0)
 def d2_0(ctx, t, d):
     street(ctx, t, "day")
-    person(ctx, "sam30", 960, 1060, 0.8, pose="phone", mood="smile", look=(0, 0.1), t=t, talk=True)
+    person(ctx, "sam30", 960, 1060, 0.8, pose="call", mood="smile", look=(0, 0.1), t=t, talk=True)
 
 
 @shot("d3", 0)
@@ -1812,13 +1884,14 @@ def d5_0(ctx, t, d):
     # working from the sofa in pyjamas: laptop on the cushion, pad on top of it
     game_room(ctx, t, "2032", sky="day", curtains=1.0, mess=2)
     sofa(ctx, 960, 720, 700)
-    seated(ctx, "dan30", 960, 720, 0.62, pose="pad", mood="flat", look=(0.4, 0.2), t=t)
+    seated(ctx, "dan30", 960, 720, 0.62, pose="pad", mood="flat", look=(0.4, 0.2), t=t,
+           P=dict(P.CAST["dan30"], shirt="8FB8DE", hood=None, pants="8FB8DE"))
     rrect(ctx, 1170, 620, 160, 100, 8)
     fillstroke(ctx, hexc("9AA0A6"), 5)
     rrect(ctx, 1180, 630, 140, 80, 6)
     rgba(ctx, hexc("BDE0FE"))
     ctx.fill()
-    caption(ctx, "WORK: PYJAMAS")
+    caption(ctx, "WORK, IN PYJAMAS")
 
 
 @shot("d5", 1)
@@ -1843,11 +1916,9 @@ def d5_1(ctx, t, d):
 @shot("d5", 2)
 def d5_2(ctx, t, d):
     # Maya leaves for work in the morning, Dan still on the sofa
-    game_room(ctx, t, "2032", sky="day", curtains=1.0, mess=2)
+    game_room(ctx, t, "2032", sky="day", curtains=1.0, mess=2, posters="door")
     doorway(ctx, 420, 860, 300, 700)
-    person(ctx, "maya24", 420, 860, 0.6, pose="phone", mood="flat", look=(0.6, 0.1), t=t)
-    rrect(ctx, 520, 640, 60, 90, 8)
-    fillstroke(ctx, hexc("5A3E2E"), 5)
+    person(ctx, "maya24", 420, 860, 0.6, mood="flat", look=(0.6, 0.1), t=t)
     dan_on_sofa(ctx, t, "dan30", x=1180, mood="flat", look=(0, 0.1))
 
 
@@ -1867,9 +1938,7 @@ def d7_0(ctx, t, d):
     game_room(ctx, t, "2032", sky="night", curtains=1.0, mess=2)
     dim(ctx, 0.3)
     dan_on_sofa(ctx, t, "dan30", mood="flat", look=(0, 0.1))
-    rrect(ctx, 80, 60, 260, 110, 18)
-    fillstroke(ctx, INK, 6)
-    text(ctx, "4:00 AM", 210, 140, hexc("FF6B6B"), align="center", face="Space Mono", size=58, bold=True)
+    date_card(ctx, t, "4:00 AM")
 
 
 @shot("d7", 1)
@@ -1877,7 +1946,7 @@ def d7_1(ctx, t, d):
     # the alarm ringing on the floor next to the sofa; Dan asleep on it, pad on his chest
     game_room(ctx, t, "2032", sky="day", curtains=1.0, mess=2, light=1.0)
     sofa(ctx, 960, 720, 700)
-    seated(ctx, "dan30", 960, 720, 0.62, pose="pad", mood="flat", look=(0, 0.6), t=t)
+    seated(ctx, "dan30", 960, 720, 0.62, pose="pad", mood="sleep", look=(0, 0.6), t=t)
     for k in range(3):
         text(ctx, "z", 1080 + k * 40, 300 - k * 40, WHITE, face="Fredoka", size=50 + k * 10)
     sh = 8 * math.sin(t * 40)
@@ -1911,18 +1980,13 @@ def d8_1(ctx, t, d):
 
 @shot("d8b", 0)
 def d8b_0(ctx, t, d):
-    # bedtime: Leo in bed asking, Maya on the edge of it
+    # bedtime: Leo in bed asks, Maya sits on the edge of the bed
     wall(ctx, hexc("2E3A6E"), hexc("34417A"), 860)
     floor(ctx, hexc("5A4A3A"), 860)
     for k in range(10):
         circle(ctx, 200 + k * 170, 160 + 40 * math.sin(k), 6, hexc("FFE08A"))
-    bed(ctx, 960, 700, 900, hexc("FF8FA3"))
-    ctx.save()
-    ctx.translate(780, 640)
-    ctx.scale(0.5, 0.5)
-    P.head(ctx, P.CAST["leo5"], mood="worried", look=(0.6, 0.0), t=t, talk=True)
-    ctx.restore()
-    seated(ctx, "maya24", 1240, 720, 0.55, mood="sad", look=(-0.6, 0.1), t=t)
+    bed(ctx, 860, 720, 900, hexc("FF8FA3"), sleeper="leo5", sleeper_x=660, mood="worried", t=t, talk=True)
+    seated(ctx, "maya24", 1150, 690, 0.55, mood="sad", look=(-0.6, 0.1), t=t)
 
 
 @shot("d8b", 1)
@@ -1935,7 +1999,7 @@ def d8b_1(ctx, t, d):
 @shot("d9", 0)
 def d9_0(ctx, t, d):
     # Leo, seven, in the doorway with a ball
-    game_room(ctx, t, "2032", sky="dusk" if False else "night", curtains=1.0, mess=1)
+    game_room(ctx, t, "2032", sky="dusk" if False else "night", curtains=1.0, mess=1, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "leo7", 420, 860, 0.6, pose="ball", mood="smile", look=(0.6, 0.1), t=t)
     dan_on_sofa(ctx, t, "dan30", x=1180, mood="flat", look=(0, 0.1))
@@ -2003,7 +2067,7 @@ def d12b_1(ctx, t, d):
 @shot("d13", 0)
 def d13_0(ctx, t, d):
     # the empty doorway one evening; the TV glow alone
-    game_room(ctx, t, "2032", sky="night", curtains=1.0, mess=2)
+    game_room(ctx, t, "2032", sky="night", curtains=1.0, mess=2, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     dan_on_sofa(ctx, t, "dan30", x=1180, mood="flat", look=(-0.7, 0.1))
 
@@ -2012,9 +2076,12 @@ def d13_0(ctx, t, d):
 def d13_1(ctx, t, d):
     # that summer: Maya teaches Leo to ride his bike
     street(ctx, t, "day")
-    person(ctx, "leo7", 860, 1020, 0.7, pose="hand_up_small", mood="grin", look=(0.4, 0.1), t=t)
-    bike_front(ctx, 1000, 1030, 0.7)
-    person(ctx, "maya24", 1260, 1020, 0.7, pose="clap", mood="grin", look=(-0.5, 0.1), t=t)
+    person(ctx, "leo7", 860, 1020, 0.7, mood="grin", look=(0.4, 0.1), t=t)
+    hx_ = 860 + (150 * 0.72 + 10) * 0.7                  # his right hand, by his side: it holds the handlebar
+    hy_ = 1020 + (-760 * 0.40 + 40) * 0.7
+    bike_side(ctx, hx_, hy_, 1020)
+    circle(ctx, hx_, hy_, 16, SKIN["leo7"], INK, 5)
+    person(ctx, "maya24", 1520, 1020, 0.7, mood="grin", look=(-0.6, 0.1), t=t)
 
 
 @shot("d14", 0)
@@ -2031,7 +2098,17 @@ def d14_1(ctx, t, d):
     floor(ctx, hexc("B89A72"), 860)
     rrect(ctx, 1160, 200, 420, 660, 30)
     fillstroke(ctx, hexc("DDF3FF"), 8)
-    person(ctx, "leo7", 760, 1000, 0.62, pose="hand_up_small", mood="smile", look=(0.6, 0.1), t=t, talk=True)
+    ctx.save()
+    rrect(ctx, 1160, 200, 420, 660, 30)
+    ctx.clip()
+    ctx.translate(2 * 1370, 0)
+    ctx.scale(-1, 1)
+    P.person(ctx, "leo7", 1370, 960, 0.5, mood="smile", look=(-0.6, 0.1), t=t, talk=True)
+    ctx.restore()
+    rrect(ctx, 1160, 200, 420, 660, 30)
+    rgba(ctx, WHITE, 0.15)
+    ctx.fill()
+    person(ctx, "leo7", 760, 1000, 0.62, mood="smile", look=(0.6, 0.1), t=t, talk=True)
     rrect(ctx, 120, 120, 320, 260, 10)
     fillstroke(ctx, WHITE, 6)
     for i in range(4):
@@ -2070,7 +2147,9 @@ def d15_1(ctx, t, d):
 def d16_0(ctx, t, d):
     # later: the play on Maya's phone, Dan's other hand still on the pad
     game_room(ctx, t, "2032", sky="night", curtains=1.0, mess=2)
-    dan_on_sofa(ctx, t, "dan30", mood="flat", look=(0.3, 0.3), pose="pad_one_up")
+    dan_on_sofa(ctx, t, "dan30", mood="flat", look=(0.3, 0.3), pose="phone")
+    P.pad(ctx, 960 - 150 * 0.62 - 10, 720 - 20, 0.42)     # the pad on his thigh, under his other hand
+    circle(ctx, 960 - 150 * 0.62 - 10, 715, 15, SKIN["dan30"], INK, 4)
 
 
 @shot("d16", 1)
@@ -2178,7 +2257,7 @@ def e1_1(ctx, t, d):
 @shot("e2", 0)
 def e2_0(ctx, t, d):
     kitchen(ctx, t, era="2050")
-    person(ctx, "dad", 760, 1000, 0.64, pose="hand_up_small", mood="smile", look=(0.5, 0.1), t=t, talk=True)
+    person(ctx, "dad", 760, 1000, 0.64, mood="smile", look=(0.5, 0.1), t=t, talk=True)
     person(ctx, "dan40", 1180, 1000, 0.64, mood="flat", look=(-0.5, 0.2), t=t)
 
 
@@ -2203,7 +2282,7 @@ def e2_1(ctx, t, d):
 @shot("e3", 0)
 def e3_0(ctx, t, d):
     kitchen(ctx, t, era="2050")
-    person(ctx, "dan40", 960, 1150, 0.86, pose="phone", mood="flat", look=(0.4, 0.4), t=t, talk=True)
+    person(ctx, "dan40", 960, 1150, 0.86, pose="call", mood="flat", look=(0.4, 0.4), t=t, talk=True)
 
 
 @shot("e4", 0)
@@ -2250,23 +2329,28 @@ def e5_0(ctx, t, d):
 
 @shot("e5", 1)
 def e5_1(ctx, t, d):
-    # the phone ringing face up on the sofa arm: MOM
+    # the phone ringing on the side table: MOM
     game_room(ctx, t, "2042", sky="day", curtains=1.0, mess=2)
-    sofa(ctx, 960, 760, 900)
-    sh = 6 * math.sin(t * 40)
+    sofa(ctx, 820, 760, 900)
+    rrect(ctx, 1330, 640, 340, 34, 8)
+    fillstroke(ctx, WOOD, 7)
+    for xx in (1360, 1610):
+        rrect(ctx, xx, 674, 26, 230, 6)
+        fillstroke(ctx, WOOD2, 5)
+    sh = 5 * math.sin(t * 40)
     ctx.save()
-    ctx.translate(1320 + sh, 620)
-    rrect(ctx, -70, -130, 140, 260, 24)
-    fillstroke(ctx, hexc("2B2F3A"), 7)
-    rrect(ctx, -56, -114, 112, 228, 14)
+    ctx.translate(1500 + sh, 590)
+    rrect(ctx, -110, -46, 220, 96, 18)
+    fillstroke(ctx, hexc("2B2F3A"), 6)
+    rrect(ctx, -96, -36, 192, 76, 10)
     rgba(ctx, hexc("4CAF50"))
     ctx.fill()
-    text(ctx, "MOM", 0, -30, WHITE, align="center", face="Bebas Neue", size=56, bold=False)
-    circle(ctx, 0, 60, 30, WHITE)
+    text(ctx, "MOM", -20, 16, WHITE, align="center", face="Bebas Neue", size=50, bold=False)
+    circle(ctx, 60, 0, 22, WHITE)
     ctx.restore()
     for k in range(3):
         ctx.new_path()
-        ctx.arc(1320, 620, 170 + k * 40, -0.6, 0.6)
+        ctx.arc(1500, 590, 150 + k * 40, -0.9, -0.2)
         outline(ctx, 5, 0.6, WHITE)
 
 
@@ -2275,7 +2359,7 @@ def e6_0(ctx, t, d):
     # three missed calls stacking up
     grad(ctx, hexc("33305E"), hexc("4A4680"))
     phone_screen(ctx, t, 640, 80, 640, 900, [("them", "Missed call: MOM", 0.1), ("them", "Missed call: MOM", 0.7),
-                                            ("them", "Missed call: MOM", 1.3), ("them", "Call me. It's Dad.", 1.9)],
+                                            ("them", "Missed call: MOM", 1.3), ("them", "Call me. It's about Dad.", 1.9)],
                  title="CALLS", hand_key="dan40")
 
 
@@ -2290,22 +2374,22 @@ def e6_1(ctx, t, d):
 @shot("e7", 0)
 def e7_0(ctx, t, d):
     cemetery(ctx, t)
-    for i, (k, x) in enumerate((("mom60", 700), ("maya40", 900), ("leo14", 1100))):
-        person(ctx, k, x, 920, 0.5, mood="sad", look=(0, 0.3), t=t)
-    person(ctx, "dan40", 1560, 940, 0.42, mood="sad", look=(-0.5, 0.3), t=t)
+    gravestone(ctx, 900, 820, 240, 300)
+    for k in range(5):
+        circle(ctx, 820 + k * 40, 830, 22, [hexc("FFFFFF"), hexc("FFB3C1"), hexc("FFE08A")][k % 3], INK, 4)
+    for i, (k, x) in enumerate((("mom60", 600), ("maya40", 1150), ("leo14", 1330))):
+        person(ctx, k, x, 960, 0.5, mood="sad", look=(0.2 if x < 900 else -0.2, 0.3), t=t)
+    person(ctx, "dan40", 1700, 960, 0.5, mood="sad", look=(-0.5, 0.3), t=t)
 
 
 @shot("e7", 1)
 def e7_1(ctx, t, d):
-    # his hand in his pocket, thumbs moving like on a pad
-    grad(ctx, hexc("3E4250"), hexc("23252E"))
-    rrect(ctx, 460, 200, 1000, 900, 60)
-    fillstroke(ctx, hexc("2F566F"), 9)
-    rrect(ctx, 760, 560, 400, 260, 30)
-    fillstroke(ctx, hexc("25485E"), 7)
-    for k in range(2):
-        y = 640 + 20 * math.sin(t * 9 + k)
-        ellipse(ctx, 900 + k * 120, y, 40, 26, SKIN["dan40"], INK, 5)
+    # Dan at the back, alone by a tree; his right hand in his pocket keeps moving
+    cemetery(ctx, t)
+    person(ctx, "dan40", 960, 1500, 1.15, mood="sad", look=(0, 0.3), t=t)
+    for k in range(3):                                    # small motion marks by the pocket
+        a = 0.6 * math.sin(t * 9 + k)
+        line(ctx, 1150 + k * 16, 1020 + 8 * a, 1170 + k * 16, 1010 + 8 * a, INK, 4, a=0.6)
 
 
 @shot("e8", 0)
@@ -2325,7 +2409,7 @@ def e8_1(ctx, t, d):
 
 @shot("e9", 0)
 def e9_0(ctx, t, d):
-    game_room(ctx, t, "2042", sky="night", curtains=1.0, mess=2)
+    game_room(ctx, t, "2042", sky="night", curtains=1.0, mess=2, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "leo14", 420, 860, 0.6, pose="pad_one_up", mood="smile", look=(0.6, 0.1), t=t)
     dan_on_sofa(ctx, t, "dan40", x=1180, mood="flat", look=(0, 0.1))
@@ -2412,7 +2496,7 @@ def f0_1(ctx, t, d):
 def f1_0(ctx, t, d):
     street(ctx, t, "day", houses=False)
     house_front(ctx, 960, 900, 900, 600, hexc("9DB4C0"), window_lit=None)
-    person(ctx, "maya40", 1500, 1060, 0.7, pose="point", mood="worried", look=(-0.6, -0.6), t=t, talk=True)
+    person(ctx, "maya40", 1500, 1060, 0.7, mood="worried", look=(-0.6, -0.8), t=t, talk=True)
 
 
 @shot("f2", 0)
@@ -2435,7 +2519,8 @@ def f2_1(ctx, t, d):
     ctx.save()
     ctx.rectangle(420, 120, 1080, 900)
     ctx.clip()
-    person(ctx, "dan50", 960, 1700, 1.05, pose="pad_one_up", mood="flat", look=(0, 0.5), t=t)
+    person(ctx, "dan50", 960, 1700, 1.05, pose="wave", mood="flat", look=(0, 0.5), t=t)
+    P.pad(ctx, 960 - (150 + 10) * 1.05, 1700 + (-1150 * 0.44 + 40) * 1.05 + 40, 0.65, rot=1.45)
     ctx.restore()
     line(ctx, 420, 570, 600, 570, WOOD, 10)
     line(ctx, 1320, 570, 1500, 570, WOOD, 10)
@@ -2496,7 +2581,7 @@ def f5_0(ctx, t, d):
 
 @shot("f5", 1)
 def f5_1(ctx, t, d):
-    game_room(ctx, t, "2042", sky="grey", curtains=1.0, mess=2)
+    game_room(ctx, t, "2042", sky="grey", curtains=1.0, mess=2, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "maya40", 420, 860, 0.6, mood="sad", look=(0.6, 0.1), t=t, talk=True)
     dan_on_sofa(ctx, t, "dan50", x=1180, mood="flat", look=(0, 0.1))
@@ -2588,9 +2673,8 @@ def f11_0(ctx, t, d):
     fillstroke(ctx, hexc("8C6A4A"), 8)
     glowc(ctx, 960, 870, 300, GLOW, 0.4)
     P.tray(ctx, 960, 930, 1.2)
-    for i, day in enumerate(("MON", "TUE", "WED", "THU")):
-        if t > 0.2 + 0.5 * i:
-            label(ctx, day, 300 + i * 120 if False else 260, 300 + i * 100, 60, WHITE)
+    days = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY")
+    date_card(ctx, 1.0, days[min(3, int(t / max(d, 0.1) * 4))])
 
 
 @shot("f12", 0)
@@ -2628,9 +2712,7 @@ def f13_1(ctx, t, d):
     wedding_hall(ctx, t)
     doorway(ctx, 1600, 860, 300, 700)
     walker(ctx, "dan50", t, d, 1200, 1600, 860, 0.6, pose="phone", mood="flat", look=(0.6, 0.3))
-    rrect(ctx, 200, 420, 520, 110, 20)
-    fillstroke(ctx, hexc("10131C"), 6)
-    text(ctx, "UPDATE TONIGHT", 460, 495, hexc("6BFFB0"), align="center", face="Bebas Neue", size=70, bold=False)
+    caption(ctx, "NEW UPDATE TONIGHT")
 
 
 @shot("f14", 0)
@@ -2664,8 +2746,9 @@ def f14_2(ctx, t, d):
     rrect(ctx, 460, 80, 1000, 900, 40)
     fillstroke(ctx, hexc("CFEFFF"), 10)
     person(ctx, "leo14", 960, 1600, 1.2, mood="flat", look=(0, 0.1), t=t)
-    for k in range(5):
-        circle(ctx, 900 + k * 30, 650 + 12 * (k % 2), 18, WHITE, INK, 3)
+    cy = 1600 + (-1080 + 135) * 1.2
+    for k in range(7):
+        circle(ctx, 890 + k * 23, cy + 95 * 1.2 + 10 * (k % 2) - 8 * abs(k - 3), 17, WHITE, INK, 3)
 
 
 @shot("f15", 0)
@@ -2766,8 +2849,9 @@ def f19_0(ctx, t, d):
 def f19_1(ctx, t, d):
     # the crew chat: nobody asks how he is
     grad(ctx, hexc("10131C"), hexc("1B2A3A"))
-    phone_screen(ctx, t, 560, 80, 800, 900, [("them", "ready?", 0.1), ("them", "go go go", 0.6),
-                                            ("them", "gg", 1.1), ("them", "same time tmrw", 1.6)], title="CREW")
+    phone_screen(ctx, t, 560, 80, 800, 860, [("them", "ready?", 0.1), ("them", "go go go", 0.6),
+                                            ("them", "gg", 1.1), ("them", "same time tmrw", 1.6)], title="CREW",
+                 hand_key="dan50")
 
 
 @shot("f20", 0)
@@ -2786,7 +2870,7 @@ def f21_0(ctx, t, d):
     wall(ctx, hexc("D8C7A8"), None, 860, stripes=False)
     floor(ctx, hexc("A9805A"), 860)
     stairs(ctx, 300, 860, 9)
-    person(ctx, "mom", 560, 650, 0.6, pose="tray", mood="worried", look=(0.2, 0.2), t=t)
+    person(ctx, "mom", 330, 860, 0.6, pose="tray", mood="worried", look=(0.6, -0.3), t=t)
 
 
 @shot("f21", 1)
@@ -2815,7 +2899,7 @@ def f23_0(ctx, t, d):
 @shot("f24", 0)
 def f24_0(ctx, t, d):
     # she stands in the doorway, small; he doesn't look up
-    game_room(ctx, t, "mom", sky="night", curtains=1.0, mess=1)
+    game_room(ctx, t, "mom", sky="night", curtains=1.0, mess=1, posters="door")
     doorway(ctx, 420, 860, 300, 700, lit=False)
     person(ctx, "mom", 420, 860, 0.54, mood="sad", look=(0.6, 0.1), t=t, P=dict(P.CAST["mom"], age=80, hair="EDEDED"))
     dan_on_sofa(ctx, t, "dan50", x=1180, mood="flat", look=(0, 0.1), sofa_col=hexc("6E8F5A"))
@@ -2945,7 +3029,7 @@ def g6_0(ctx, t, d):
 def g6_1(ctx, t, d):
     # Sam, sixty, on his porch
     street(ctx, t, "dusk")
-    person(ctx, "sam60", 960, 1140, 0.84, pose="phone", mood="smile", look=(0, 0.1), t=t, talk=True)
+    person(ctx, "sam60", 960, 1140, 0.84, pose="call", mood="smile", look=(0, 0.1), t=t, talk=True)
 
 
 @shot("g7", 0)
@@ -3054,16 +3138,14 @@ def h3_0(ctx, t, d):
     rooftop_game(ctx, t)
     for k, col in enumerate((hexc("3A86FF"), hexc("E63946"), hexc("8338EC"), hexc("FB5607"), hexc("6BCB77"))):
         avatar(ctx, 300 + k * 330, 1000, 0.85, col, ["xVIPERx", "old_dan", "NoSleep", "lil_ace", "VANTA"][k], t)
-    rrect(ctx, 80, 60, 260, 110, 18)
-    fillstroke(ctx, INK, 6)
-    text(ctx, "3:00 AM", 210, 140, hexc("FF6B6B"), align="center", face="Space Mono", size=58, bold=True)
+    date_card(ctx, t, "3:00 AM")
 
 
 @shot("h3", 1)
 def h3_1(ctx, t, d):
     rooftop_game(ctx, t)
     msgs = [("them", "gg everyone", 0.1), ("them", "best years of my life", 0.6), ("them", "bye", 1.1)]
-    phone_screen(ctx, t, 560, 80, 800, 760, msgs, title="ROOFTOP CHAT")
+    phone_screen(ctx, t, 560, 80, 800, 760, msgs, title="ROOFTOP CHAT", hand_key="dan80")
 
 
 @shot("h3", 2)
@@ -3141,8 +3223,8 @@ def h7_0(ctx, t, d):
 def h8_0(ctx, t, d):
     # memories, one after another: the boy on the sofa
     grad(ctx, hexc("F6D7A7"), hexc("F9E0B8"))
-    sofa(ctx, 700, 760, 600, hexc("E07A5F"))
-    person(ctx, "leo1", 1060, 1000, 0.8, pose="hand_up_small", mood="grin", look=(-0.3, 0.1), t=t)
+    sofa(ctx, 1110, 820, 600, hexc("E07A5F"))
+    person(ctx, "leo1", 600, 1000, 0.95, pose="hand_up_small", mood="grin", look=(0.3, 0.1), t=t)
     dim(ctx, 0.15, hexc("FFE3BF"))
 
 
@@ -3160,7 +3242,7 @@ def h8_2(ctx, t, d):
     wall(ctx, hexc("D8C7A8"), None, 860, stripes=False)
     floor(ctx, hexc("A9805A"), 860)
     stairs(ctx, 300, 860, 9)
-    ball_at(ctx, 700, 540, 60)
+    ball_at(ctx, 1000, 860 - 6 * 70 - 50, 50)
     tree_kid(ctx, 1500, 1000, 0.6, t=t, mood="smile")
 
 
@@ -3259,7 +3341,7 @@ def i0_0(ctx, t, d):
 def i1_0(ctx, t, d):
     wall(ctx, hexc("5B4B8A"), hexc("67579A"), 1080)
     doorway(ctx, 960, 1080, 560, 1000)
-    person(ctx, "maya24", 960, 1300, 1.0, pose="hand_up_small", mood="smile", look=(0, 0.1), t=t, talk=True)
+    person(ctx, "maya24", 960, 1300, 1.0, mood="smile", look=(0, 0.1), t=t, talk=True)
 
 
 @shot("i2", 0)
@@ -3286,7 +3368,7 @@ def i3_0(ctx, t, d):
 
 @shot("i4", 0)
 def i4_0(ctx, t, d):
-    game_room(ctx, t, "2026", sky="night", curtains=0.9)
+    game_room(ctx, t, "2026", sky="night", curtains=0.9, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "maya24", 420, 860, 0.6, mood="smile", look=(0.6, 0.1), t=t)
     look = (0, 0.1) if t < d * 0.45 else (-0.8, 0.1)
@@ -3309,7 +3391,7 @@ def i5_0(ctx, t, d):
 @shot("i6", 0)
 def i6_0(ctx, t, d):
     # he stands up and goes to her
-    game_room(ctx, t, "2026", sky="night", curtains=0.9)
+    game_room(ctx, t, "2026", sky="night", curtains=0.9, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "maya24", 420, 860, 0.6, mood="grin", look=(0.6, 0.1), t=t)
     sofa(ctx, 1180, 700, 620)
@@ -3327,7 +3409,7 @@ def i7_0(ctx, t, d):
 @shot("i7", 1)
 def i7_1(ctx, t, d):
     # the empty room: the game still there, waiting
-    game_room(ctx, t, "2026", sky="night", curtains=0.9)
+    game_room(ctx, t, "2026", sky="night", curtains=0.9, posters="door")
     doorway(ctx, 420, 860, 300, 700, lit=False)
     sofa(ctx, 960, 720, 620)
     P.pad(ctx, 960, 700, 0.5)
@@ -3379,7 +3461,7 @@ def e3_1(ctx, t, d):
 
 @shot("e11", 1)
 def e11_1(ctx, t, d):
-    game_room(ctx, t, "2042", sky="night", curtains=1.0, mess=2)
+    game_room(ctx, t, "2042", sky="night", curtains=1.0, mess=2, posters="door")
     doorway(ctx, 420, 860, 300, 700)
     person(ctx, "leo14", 420, 860, 0.6, pose="pad_one", mood="sad", look=(0.6, 0.1), t=t)
     dan_on_sofa(ctx, t, "dan40", x=1180, mood="flat", look=(0, 0.1), talk=True)
@@ -3441,4 +3523,4 @@ def i0_1(ctx, t, d):
     ctx.fill()
     doorway(ctx, 960, 1000, 420, 900)
     glowc(ctx, 960, 600, 700, hexc("FFE6B0"), 0.25)
-    person(ctx, "maya24", 960, 1000, 0.8, pose="hand_up_small", mood="smile", look=(0, 0.1), t=t)
+    person(ctx, "maya24", 960, 1000, 0.8, mood="smile", look=(0, 0.1), t=t)
