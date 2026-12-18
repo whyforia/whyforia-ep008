@@ -1,0 +1,35 @@
+[
+ {
+  "id": "d3x1",
+  "text": "Next weekend, for sure, man.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "d3x2",
+  "text": "Next weekend. For sure.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "d3x3",
+  "text": "Yeah, next weekend, for sure.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ }
+]
