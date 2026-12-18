@@ -1,0 +1,55 @@
+[
+ {
+  "id": "d3x1",
+  "text": "Next weekend, for sure, man.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.24,
+  "tail_cut": false,
+  "wps": 1.87,
+  "heard": {
+   "large-v3": "next weekend for sure man",
+   "medium.en": "next weekend for sure man"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3x2",
+  "text": "Next weekend. For sure.",
+  "dur": 2.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 1.67,
+  "heard": {
+   "large-v3": "next weekend for sure",
+   "medium.en": "next weekend for sure"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3x3",
+  "text": "Yeah, next weekend, for sure.",
+  "dur": 6.6,
+  "both_missed": [],
+  "extra_both": [
+   "like"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 2.44,
+  "tail_cut": true,
+  "wps": 0.76,
+  "heard": {
+   "large-v3": "yeah next weekend for sure like am i",
+   "medium.en": "yeah next weekend for sure like my"
+  },
+  "ok": false
+ }
+]
