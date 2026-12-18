@@ -12,6 +12,7 @@ from make_ep008_sketch import pizza, can, arrow
 
 WHITE = (1, 1, 1)
 SCREEN = hexc("9FE8FF")
+GTA_TEXT = os.environ.get("GTA_TEXT") == "1"
 
 
 def scene(c):
@@ -46,6 +47,8 @@ def scene(c):
         ink_text(c, str(age), x0 + 320, 150, 150, YEL if i == 2 else WHITE)
     for i in range(1, 3):
         block_arrow(c, i * w, 97, 1.0)
+    if GTA_TEXT:   # plain words in our own font: names the topic, no logo, no game lettering
+        ink_text(c, "GTA 6", 960, 1050, 230, YEL, ink=20)
 
 
 def block_arrow(c, x, y, s):
@@ -84,5 +87,6 @@ def big_pad(c, x, y, s):
 
 if __name__ == "__main__":
     s, c = canvas(); scene(c)
-    out = os.path.join(os.path.dirname(__file__), "sketch", "ep008_thumb_E2_ages_faces.png")
+    out = os.path.join(os.path.dirname(__file__), "sketch",
+                       "ep008_thumb_E2_ages_faces%s.png" % ("_gta" if GTA_TEXT else ""))
     s.write_to_png(out); print(out)
