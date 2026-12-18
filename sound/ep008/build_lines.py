@@ -13,28 +13,29 @@ def year(m):
 V = {   # character -> (base voice, controls)
     "MAYA": ("Savannah_en-American_F_1", {"room.clean": 4, "delivery.conversational": 1.0}),
     "MOM": ("Imogen_en-British_F_1", {"room.clean": 3, "identity.age": 2.0}),
-    "MOM_OLD": ("Imogen_en-British_F_1", {"room.clean": 3, "identity.age": 3.0, "delivery.tempo": -0.6}),
+    "LEO": ("Imogen_en-British_F_1", {"room.clean": 4, "identity.age": -3.0, "pitch.pitch": 1.5}),
+    "LEO_TEEN": ("Wyatt_en-American_M_1", {"room.clean": 4, "identity.age": -2.5, "pitch.pitch": 0.6}),
+    "LEO_ADULT": ("Thaddeus_en-announcervoice_M_1", {"room.clean": 4, "identity.age": -1.0,
+                                                    "delivery.conversational": 1.5}),
     "DAD": ("Thaddeus_en-announcervoice_M_1", {"room.clean": 3, "identity.age": 2.5, "delivery.tempo": -0.5,
                                                "delivery.conversational": 1.0}),
-    "SAM": ("Thaddeus_en-announcervoice_M_1", {"room.clean": 4, "identity.age": -1.0, "delivery.conversational": 1.5}),
-    "SAM_OLD": ("Thaddeus_en-announcervoice_M_1", {"room.clean": 4, "identity.age": 2.0, "delivery.conversational": 1.0}),
     "DAN": ("Wyatt_en-American_M_1", {"room.clean": 4, "identity.age": -0.5, "delivery.conversational": 1.0}),
     "DAN_MID": ("Wyatt_en-American_M_1", {"room.clean": 4, "identity.age": 1.0, "delivery.conversational": 1.0}),
     "DAN_OLD": ("Wyatt_en-American_M_1", {"room.clean": 4, "identity.age": 3.0, "emotions.sad": 1.0,
                                           "delivery.tempo": -0.6}),
 }
-OVERRIDE = {"d4": "DAN_MID", "e8": "DAN_MID", "e7": "MOM_OLD", "f7": "SAM_OLD", "g8": "DAN_OLD"}
+OVERRIDE = {"e3": "DAN_MID", "e10": "DAN_MID"}
 out = []
 for raw in open(SRC):
     m = re.match(r"^([a-h]\d+[a-z]?)\.\s+(.*)$", raw.strip())
     if not m: continue
     lid, t = m.groups()
     who = None
-    sm = re.match(r'^(MAYA|MOM|DAD|SAM|DAN)\b[^:]*:\s*"?(.*?)"?\s*$', t)
+    sm = re.match(r'^(MAYA|MOM|DAD|LEO_TEEN|LEO_ADULT|LEO|DAN_OLD|DAN)\b[^:]*:\s*"?(.*?)"?\s*$', t)
     if sm:
         who, t = sm.group(1), sm.group(2)
     who = OVERRIDE.get(lid, who)
-    t = t.replace("U.S.", "US").replace("Agent", "agent")
+    t = t.replace("U.S.", "US").replace("Agent", "agent").replace("GTA 6", "G T A six")
     t = re.sub(r"\b(19|20)\d\d\b", year, t)
     t = re.sub(r"\$(\d+)", r"\1 dollars", t)
     t = t.replace(" —", ",").replace("—", ",").replace("…", ",").replace("  ", " ").strip()
