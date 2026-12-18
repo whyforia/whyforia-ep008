@@ -1,0 +1,199 @@
+[
+  {
+    "id": "a3",
+    "text": "Are you coming? Everyone's already there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "Are you coming? Everyone's already there.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b1b",
+    "text": "Around five in the morning, he sees real light under the curtains and feels a little bit guilty. Then the feeling passes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 7.33,
+        "words_heard": 0.955,
+        "heard": "Around 5 in the morning he sees real light under the curtains and feels a little bit guilty.  Then the feeling passes.",
+        "gen_s": 6.6
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "Of course I do. Just let me finish this.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "Of course I do. Just let me finish this.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "Next weekend, for sure.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "next weekend for sure  with tour",
+        "gen_s": 5.5
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 3.6,
+        "words_heard": 1.0,
+        "heard": "Next weekend, for sure.  ListK 4th.",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 8.2,
+        "words_heard": 1.0,
+        "heard": "next weekend for sure  I f'd  monthing for",
+        "gen_s": 6.5
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "text": "Just tonight becomes every night. The plate becomes a tray outside the door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Just tonight becomes every night. The plate becomes a tray outside the door.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "d5b",
+    "text": "Sometimes Dan hears his dad in the garage, cleaning the old fishing rods. Dan always means to go down. He never does.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 8.0,
+        "words_heard": 1.0,
+        "heard": "Sometimes Dan hears his dad in the garage, cleaning the old fishing rods.  Dan always means to go down. He never does.",
+        "gen_s": 6.7
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "He finds Maya online one night. She has a daughter with her eyes. She looks happy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "He finds Maya online one night. She has a daughter with her eyes. She looks happy.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "Night, Mom.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 0.0,
+        "heard": "Nightmom, that AI is...  Witchin Nibe.",
+        "gen_s": 5.7
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.0,
+        "heard": "Nightmom",
+        "gen_s": 3.3
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 1.4,
+        "words_heard": 0.0,
+        "heard": "Nightmom",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "f5b",
+    "text": "Food arrives by drone and waits on the doorstep. Nobody knocks any more. There's nobody left to knock.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 0.889,
+        "heard": "Food arrives by drone and waits on the doorstep.  Nobody knocks anymore. There's nobody left to knock.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "g3b",
+    "text": "At three in the morning, the last few players gather on a rooftop in the game and say goodbye. Dan realises he never knew any of their real names.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 8.0,
+        "words_heard": 0.966,
+        "heard": "At three in the morning, the last few players gather on a rooftop in the game and say goodbye.  Dan realizes he never knew any of their real names.",
+        "gen_s": 6.6
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "And then a sound. Keys. A coat. A voice from the doorway.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 1.0,
+        "heard": "and then a sound, keys, a coat, a voice from the doorway.",
+        "gen_s": 4.7
+      }
+    ]
+  }
+]
