@@ -35,10 +35,28 @@ def scene(c):
         ink_text(c, str(age), x0 + 320, 150, 150, YEL if i == 2 else WHITE)
     for i in range(1, 3):
         c.set_source_rgb(*INK); c.rectangle(i * w - 8, 0, 16, 1080); c.fill()
-        arrow(c, i * w - 70, i * w + 70, 100)
+        block_arrow(c, i * w, 150, 1.0)
     # one big pad across all three lives
     glowc(c, 960, 1000, 640, (1, 1, 1), 0.35)
     big_pad(c, 960, 975, 2.7)
+
+
+def block_arrow(c, x, y, s):
+    """A fat block arrow centred on the divider: drop shadow, dark outline, yellow body, light top edge."""
+    pts = [(-110, -34), (30, -34), (30, -78), (120, 0), (30, 78), (30, 34), (-110, 34)]
+    def path(dx=0, dy=0):
+        c.new_path()
+        for k, (px, py) in enumerate(pts):
+            (c.move_to if k == 0 else c.line_to)(x + (px + dx) * s, y + (py + dy) * s)
+        c.close_path()
+    path(8, 10); c.set_source_rgba(0, 0, 0, 0.35); c.fill()
+    path(); c.set_line_join(1)
+    g = cairo.LinearGradient(0, y - 78 * s, 0, y + 78 * s)
+    g.add_color_stop_rgb(0, 1.0, 0.93, 0.35); g.add_color_stop_rgb(1, 1.0, 0.72, 0.1)
+    c.set_source(g); c.fill_preserve()
+    c.set_source_rgb(*F.INK); c.set_line_width(12 * s); c.stroke()
+    c.new_path(); c.move_to(x - 96 * s, y - 20 * s); c.line_to(x + 22 * s, y - 20 * s)
+    c.set_source_rgba(1, 1, 1, 0.6); c.set_line_width(7 * s); c.set_line_cap(1); c.stroke()
 
 
 def big_pad(c, x, y, s):
