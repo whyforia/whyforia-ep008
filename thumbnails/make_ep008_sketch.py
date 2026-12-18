@@ -10,13 +10,14 @@ os.environ.setdefault("WHY_SCALE", "1")
 import cairo
 from engine import text, rrect
 from kit02 import Char, INK, WHITE, hexc, mix, fillstroke, rgba, grad, glowc, circle
-from make_v2_research import canvas, quote, big, rays, DAN, YEL, T, ink_text
+from make_v2_research import canvas, quote, big, rays, YEL, T, ink_text
 
 OUT = os.path.join(os.path.dirname(__file__), "sketch")
 os.makedirs(OUT, exist_ok=True)
 RED = hexc("FF2E4D")
 SCREEN = hexc("9FE8FF")
-OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="old", wrinkles=True, glasses=True,
+DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("6B3E26"), hair_style="tousled")
+OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="tousled", wrinkles=True, glasses=True,
                body=hexc("6C7A89"), hood=False)
 
 
@@ -40,20 +41,26 @@ def palm(c, x, y, h):
     c.restore()
 
 
-def controller(c, x, y, s=1.0, rot=-0.25):
+def controller(c, x, y, s=1.0, rot=-0.25, skin=None):
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
     c.new_path(); c.move_to(-90, -30); c.curve_to(-40, -50, 40, -50, 90, -30)
     c.curve_to(130, -10, 150, 60, 120, 70); c.curve_to(90, 80, 70, 30, 40, 20); c.line_to(-40, 20)
     c.curve_to(-70, 30, -90, 80, -120, 70); c.curve_to(-150, 60, -130, -10, -90, -30); c.close_path()
-    fillstroke(c, hexc("2B2F3A"), 8)
-    for dx, col in ((-55, hexc("9AA4B8")), (50, RED)):
-        circle(c, dx, -8, 13); fillstroke(c, col, 4)
+    fillstroke(c, WHITE, 9)
+    rrect(c, -78, -22, 46, 16, 5); fillstroke(c, INK, 3)          # d-pad
+    rrect(c, -63, -37, 16, 46, 5); fillstroke(c, INK, 3)
+    for dx, dy, col in ((52, -30, RED), (78, -8, hexc("3A86FF")), (52, 14, hexc("3DDC97")), (26, -8, YEL)):
+        circle(c, dx, dy, 11); fillstroke(c, col, 4)
+    if skin is not None:                                         # thumbs on top: the pad is in his hands
+        for hx in (-112, 112):
+            circle(c, hx, 34, 30); fillstroke(c, skin, 8)
     c.restore()
 
 
 def holding(c, ch, x, y, s, **kw):
     big(c, ch, x, y, s, facing=1, action="hold", **kw)
-    controller(c, x + 182 * s, y - 448 * s, s * 0.62)
+    glowc(c, x + 150 * s, y - 440 * s, 160 * s, WHITE, 0.35)
+    controller(c, x + 150 * s, y - 440 * s, s * 0.7, rot=-0.12, skin=ch.skin)
 
 
 def pizza(c, x, y, s=1.0, rot=0.0):
@@ -117,7 +124,7 @@ SETS = [("A_one_more_mission", scene_one_more), ("B_2026_2074", scene_split), ("
 
 
 
-MID_DAN = Char("dan", seed=1, skin=hexc("EBC29E"), hair=hexc("8A8F98"), wrinkles=True, body=hexc("3E6E8E"))
+MID_DAN = Char("dan", seed=1, skin=hexc("EBC29E"), hair=hexc("8A8F98"), hair_style="tousled", wrinkles=True, body=hexc("3E6E8E"))
 
 
 def arrow(c, x0, x1, y, col=YEL):
@@ -131,8 +138,8 @@ def arrow(c, x0, x1, y, col=YEL):
 
 def scene_half_face(c):
     # one face, split down the middle: young on the left, old on the right, same controller
-    x, s = 900, 3.6
-    y = 860 + 448 * s
+    x, s = 900, 3.3
+    y = 900 + 440 * s
     c.save(); c.rectangle(0, 0, x + 6, 1080); c.clip()
     sunset(c, "4FC3FF", "8A5CFF")
     holding(c, DAN, x, y, s, look=(1, 0.2), mouth="grin", glow=SCREEN)
@@ -159,7 +166,7 @@ def scene_ages(c):
         kw = dict(look=(1, 0.2), mouth=m, glow=SCREEN)
         if br:
             kw["brow"] = br
-        holding(c, ch, x, 980 + 448 * s_, s_, **kw)
+        holding(c, ch, x, 900 + 440 * s_, s_, **kw)
         ink_text(c, age, x, 250, 170, YEL if i == 2 else WHITE)
     for i in range(2):
         arrow(c, 230 + i * 620 + 130, 230 + (i + 1) * 620 - 130, 190)
@@ -175,10 +182,10 @@ def scene_reflection(c):
     holding(c, OLD_DAN, 1400, 600 + 448 * 2.3, 2.3, look=(-1, 0.2), mouth="sad", brow="sad")
     c.pop_group_to_source(); c.paint_with_alpha(0.75); c.restore()
     c.restore()
-    holding(c, DAN, 420, 880 + 448 * 3.1, 3.1, look=(1, -0.2), mouth="grin", glow=SCREEN)
-    ink_text(c, "2026", 1110, 900, 150, WHITE)
-    arrow(c, 1250, 1500, 840)
-    ink_text(c, "2074", 1680, 900, 150, YEL)
+    holding(c, DAN, 360, 860 + 440 * 3.0, 3.0, look=(1, -0.2), mouth="grin", glow=SCREEN)
+    ink_text(c, "2026", 1180, 1010, 150, WHITE)
+    arrow(c, 1320, 1560, 950)
+    ink_text(c, "2074", 1720, 1010, 150, YEL)
 
 
 SETS += [("D_half_face", scene_half_face), ("E_ages", scene_ages), ("F_reflection", scene_reflection)]

@@ -509,6 +509,24 @@ class Char:
         elif st == "mullet":
             ctx.arc(hx, hy, 48, math.pi * 1.0, math.pi * 1.98)
             ctx.curve_to(hx + 24, hy - 34, hx - 20, hy - 30, hx - 46, hy - 4)
+        elif st == "tousled":
+            # ep008: a full head of messy hair that reads as hair, not a cap: fringe in points + tufts on top
+            ctx.arc(hx, hy, 50, math.pi * 0.97, math.pi * 2.03)
+            pts = [(44, -8), (30, -20), (22, -6), (8, -24), (-4, -8), (-18, -26), (-28, -10), (-40, -24), (-50, -2)]
+            for dx, dy in pts:
+                ctx.line_to(hx + dx, hy + dy)
+            ctx.close_path()
+            fillstroke(ctx, col, 6, alpha)
+            for dx, dy, r in ((-30, -46, 16), (-6, -54, 18), (20, -50, 16), (38, -36, 13)):
+                circle(ctx, hx + dx, hy + dy, r)
+                fillstroke(ctx, col, 6, alpha)
+            ctx.new_path()
+            ctx.arc(hx, hy, 49, math.pi * 1.05, math.pi * 1.95)
+            ctx.line_to(hx + 30, hy - 30)
+            ctx.close_path()
+            rgba(ctx, col, alpha)
+            ctx.fill()
+            return
         elif st == "bald":
             return
         elif st == "old":
