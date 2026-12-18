@@ -82,12 +82,12 @@ jobs:
           mkdir -p ~/.local/share/fonts && cp fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f > /dev/null
           if ! fc-list | grep -qi "Fredoka"; then echo "WHY_HEAD=Lato" >> $GITHUB_ENV; echo "WHY_MONO=Lato" >> $GITHUB_ENV; echo "WHY_SERIF=Lato" >> $GITHUB_ENV; fi
           fc-list | grep -i fredoka | head -2 || true
-      - name: Render 2 parts of 20 s
+      - name: Render 3 parts of 20 s
         run: |
           cd graphics/motion
           TOTAL=$(python3 -c "import json;print(json.load(open('${EP}_full.timeline.json'))['total'])")
-          for k in 0 1; do
-            N=$(( ${{ matrix.job }} * 2 + k )); A=$((N*20)); B=$((A+20))
+          for k in 0 1 2; do
+            N=$(( ${{ matrix.job }} * 3 + k )); A=$((N*20)); B=$((A+20))
             if python3 -c "import sys;sys.exit(0 if $A < $TOTAL else 1)"; then
               /usr/bin/python3 ${EP}.py ${EP}_full.timeline.json none ../../part_$(printf %02d $N).mp4 --from $A --to $B
             fi
