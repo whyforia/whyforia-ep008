@@ -45,6 +45,7 @@ for raw in open(SRC):
     t = re.sub(r"\$(\d+)", r"\1 dollars", t)
     t = t.replace(" —", ",").replace("—", ",").replace("…", ",").replace("  ", " ").strip()
     if not re.search(r"[.!?][\"”]?$", t): t += "."
+    t = t[0].upper() + t[1:]
     ln = {"id": lid, "text": t}
     if who:
         b, c = V[who]; ln.update(base=b, controls=c, who=who)
