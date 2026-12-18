@@ -16,8 +16,8 @@ OUT = os.path.join(os.path.dirname(__file__), "sketch")
 os.makedirs(OUT, exist_ok=True)
 RED = hexc("FF2E4D")
 SCREEN = hexc("9FE8FF")
-DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("6B3E26"), hair_style="tousled")
-OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="tousled", wrinkles=True, glasses=True,
+DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("6B3E26"), hair_style="quiff")
+OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="quiff", wrinkles=True, glasses=True,
                body=hexc("6C7A89"), hood=False)
 
 
@@ -57,10 +57,10 @@ def controller(c, x, y, s=1.0, rot=-0.25, skin=None):
     c.restore()
 
 
-def holding(c, ch, x, y, s, **kw):
+def holding(c, ch, x, y, s, pad=0.7, **kw):
     big(c, ch, x, y, s, facing=1, action="hold", **kw)
     glowc(c, x + 150 * s, y - 440 * s, 160 * s, WHITE, 0.35)
-    controller(c, x + 150 * s, y - 440 * s, s * 0.7, rot=-0.12, skin=ch.skin)
+    controller(c, x + 150 * s, y - 440 * s, s * pad, rot=-0.12, skin=ch.skin)
 
 
 def pizza(c, x, y, s=1.0, rot=0.0):
@@ -124,7 +124,7 @@ SETS = [("A_one_more_mission", scene_one_more), ("B_2026_2074", scene_split), ("
 
 
 
-MID_DAN = Char("dan", seed=1, skin=hexc("EBC29E"), hair=hexc("8A8F98"), hair_style="tousled", wrinkles=True, body=hexc("3E6E8E"))
+MID_DAN = Char("dan", seed=1, skin=hexc("EBC29E"), hair=hexc("8A8F98"), hair_style="quiff", wrinkles=True, body=hexc("3E6E8E"))
 
 
 def arrow(c, x0, x1, y, col=YEL):
@@ -156,20 +156,30 @@ def scene_half_face(c):
 
 
 def scene_ages(c):
-    # the same pose, three times, getting older left to right: 24, 50, 80
-    sunset(c, "FF4FA3", "FFB23F")
-    tv_glow(c)
-    cast = ((DAN, "24", "grin", None), (MID_DAN, "50", "flat", None), (OLD_DAN, "80", "sad", "sad"))
-    for i, (ch, age, m, br) in enumerate(cast):
-        x = 230 + i * 620
-        s_ = 2.3
+    # three panels, the same man in the same pose with the same pad: 24 (bright day), 50 (sunset), 80 (night)
+    panels = ((DAN, "24", "grin", None, ("4FC3FF", "8A5CFF"), 0),
+              (MID_DAN, "50", "flat", None, ("FF8A3D", "FF4FA3"), 2),
+              (OLD_DAN, "80", "sad", "sad", ("3A2E6E", "1B1530"), 5))
+    w = 640
+    for i, (ch, age, m, br, (top, bot), mess) in enumerate(panels):
+        x0 = i * w
+        c.save(); c.rectangle(x0, 0, w, 1080); c.clip()
+        grad(c, hexc(top), hexc(bot))
+        glowc(c, x0 + w, 620, 520, SCREEN, 0.45)
+        rnd = __import__("random").Random(i)
+        for k in range(mess):
+            pizza(c, x0 + rnd.uniform(60, w - 60), 1040 - 26 * (k % 3), 0.9, rnd.uniform(-0.3, 0.3))
+        for k in range(mess):
+            can(c, x0 + rnd.uniform(40, w - 40), 990 + rnd.uniform(-20, 30), 1.0, rnd.uniform(-1.4, 1.4))
         kw = dict(look=(1, 0.2), mouth=m, glow=SCREEN)
         if br:
             kw["brow"] = br
-        holding(c, ch, x, 900 + 440 * s_, s_, **kw)
-        ink_text(c, age, x, 250, 170, YEL if i == 2 else WHITE)
-    for i in range(2):
-        arrow(c, 230 + i * 620 + 130, 230 + (i + 1) * 620 - 130, 190)
+        holding(c, ch, x0 + 150, 880 + 440 * 2.2, 2.2, pad=0.5, **kw)
+        c.restore()
+        ink_text(c, age, x0 + 360, 190, 190, YEL if i == 2 else WHITE)
+    for i in range(1, 3):
+        c.set_source_rgb(*INK); c.rectangle(i * w - 8, 0, 16, 1080); c.fill()
+        arrow(c, i * w - 70, i * w + 70, 130)
 
 
 def scene_reflection(c):

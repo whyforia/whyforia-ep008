@@ -509,6 +509,26 @@ class Char:
         elif st == "mullet":
             ctx.arc(hx, hy, 48, math.pi * 1.0, math.pi * 1.98)
             ctx.curve_to(hx + 24, hy - 34, hx - 20, hy - 30, hx - 46, hy - 4)
+        elif st == "quiff":
+            # ep008: a proper head of hair with volume - swept-up quiff, side fringe, sideburns
+            ctx.move_to(hx - 50, hy + 6)                         # left sideburn
+            ctx.curve_to(hx - 58, hy - 36, hx - 40, hy - 64, hx - 4, hy - 64)
+            ctx.curve_to(hx + 26, hy - 80, hx + 62, hy - 70, hx + 58, hy - 40)   # the quiff, rising at the front
+            ctx.curve_to(hx + 56, hy - 22, hx + 52, hy - 8, hx + 50, hy + 4)     # right sideburn
+            ctx.line_to(hx + 44, hy + 4)
+            ctx.curve_to(hx + 42, hy - 14, hx + 34, hy - 22, hx + 22, hy - 24)
+            ctx.curve_to(hx + 4, hy - 30, hx - 18, hy - 30, hx - 34, hy - 18)   # fringe sweeping across
+            ctx.curve_to(hx - 40, hy - 12, hx - 42, hy - 2, hx - 42, hy + 6)
+            ctx.close_path()
+            fillstroke(ctx, col, 6, alpha)
+            ctx.new_path()                                       # a couple of strands for texture
+            for (a, b, c2, d) in ((-22, -48, 8, -58), (6, -46, 34, -56)):
+                ctx.move_to(hx + a, hy + b)
+                ctx.curve_to(hx + a + 10, hy + b - 8, hx + c2 - 6, hy + d, hx + c2, hy + d)
+            rgba(ctx, INK, 0.45 * alpha)
+            ctx.set_line_width(4)
+            ctx.stroke()
+            return
         elif st == "tousled":
             # ep008: a full head of messy hair that reads as hair, not a cap: fringe in points + tufts on top
             ctx.arc(hx, hy, 50, math.pi * 0.97, math.pi * 2.03)
