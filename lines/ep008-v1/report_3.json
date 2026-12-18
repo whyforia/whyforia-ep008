@@ -1,0 +1,182 @@
+[
+  {
+    "id": "a2",
+    "text": "Maya leans in the doorway with her coat on.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "Maya leans in the doorway with her coat on.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "He tells work he has the flu. He tells his friends he's busy. He tells himself it's only the beginning.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 6.0,
+        "words_heard": 1.0,
+        "heard": "He tells work he has the flu.  He tells his friends he's busy.  He tells himself it's only the beginning.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "Do you even want this? Us?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Do you even want this? Us? Us?",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "You should come see him. He's getting so big.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "You should come see him. He's getting so big.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "text": "I'll eat up here, Mom. Just tonight.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "I'll eat up here, Mom. Just tonight.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "It gets warmer. It gets cold again. They never go.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "It gets warmer, it gets cold again. They never go.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "The house is quiet now. Just Dan, his mom, and the glow under his door.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "The house is quiet now. Just Dan, his mom, and the glow under his door.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "Danny, I'm going to bed. Don't stay up too late.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Danny I'm going to bed. Don't stay up too late and three cool",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "Dan only knows because once a year he opens the curtains to let a man read the meter.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Dan only knows because once a year he opens the curtains to let a man read the meter.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "Dan plays all night. One last heist. One last drive along the coast.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "Dan plays all night. One last heist, one last drive along the coast.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "But there's nothing left to play. And nobody left to play it for.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 1.0,
+        "heard": "But there's nothing left to play.  And nobody left to play it for.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "The game will still be there tomorrow. The people you love might not be. If this story felt a little too familiar, watch this one next.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 7.73,
+        "words_heard": 1.0,
+        "heard": "The game will still be there tomorrow, the people you love might not be.  If this story felt a little too familiar, watch this one next.",
+        "gen_s": 5.9
+      }
+    ]
+  }
+]
