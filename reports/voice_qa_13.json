@@ -1,0 +1,57 @@
+[
+ {
+  "id": "b3x1",
+  "text": "Hundred percent. Wouldn't miss it.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [
+   "one"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.98,
+  "heard": {
+   "large-v3": "one hundred percent wouldn't miss it",
+   "medium.en": "one hundred percent wouldn't miss it"
+  },
+  "ok": false
+ },
+ {
+  "id": "b3x2",
+  "text": "Hundred percent, bro. Wouldn't miss it.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [
+   "one"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 2.05,
+  "heard": {
+   "large-v3": "one hundred percent bro wouldn't miss it",
+   "medium.en": "one hundred percent bro wouldn't miss it"
+  },
+  "ok": false
+ },
+ {
+  "id": "b3x3",
+  "text": "Course I'm coming. Hundred percent.",
+  "dur": 3.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.5,
+  "heard": {
+   "large-v3": "course i'm coming one hundred percent",
+   "medium.en": "of course i'm coming hundred percent"
+  },
+  "ok": true
+ }
+]
