@@ -1,0 +1,64 @@
+[
+ {
+  "id": "b3x1",
+  "text": "A hundred percent.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "a"
+  ],
+  "closed": true,
+  "pause_max": 2.48,
+  "tail_cut": false,
+  "wps": 0.46,
+  "heard": {
+   "large-v3": "a hundred percent a hundred percent",
+   "medium.en": "a hundred percent"
+  },
+  "ok": false
+ },
+ {
+  "id": "b3x2",
+  "text": "One hundred percent.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [
+   "hundred",
+   "one",
+   "percent"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 0.58,
+  "heard": {
+   "large-v3": "one hundred percent one hundred percent",
+   "medium.en": "one hundred percent one hundred percent"
+  },
+  "ok": false
+ },
+ {
+  "id": "b3x3",
+  "text": "Hundred percent, man.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [
+   "hasn't",
+   "i",
+   "man",
+   "percent"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 0.62,
+  "heard": {
+   "large-v3": "one hundred percent man i hasn't percent man",
+   "medium.en": "hundred percent man i hasn't percent man"
+  },
+  "ok": false
+ }
+]
