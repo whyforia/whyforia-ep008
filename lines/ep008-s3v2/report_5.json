@@ -1,0 +1,274 @@
+[
+  {
+    "id": "a4",
+    "text": "Five minutes. One more mission.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Five minutes. One more mission.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "Bro, it's my birthday Saturday. You're coming, right?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "Bro, it's my birthday Saturday.  You're coming, right?",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "He drops the controller. He laughs. He hugs her so hard she laughs too.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "He drops the controller. He laughs. He hugs her so hard she laughs too.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "A Saturday in March. The fridge is empty. Maya asks Dan to come to the shop with them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "A Saturday in March. The fridge is empty. Maya asks Dan to come to the shop with them.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "text": "When he looks up, Leo is sitting on the carpet, clapping. The first steps are already over.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "When he looks up, Leo is sitting on the carpet clapping.  The first steps are already over.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "The game gets an update. Then another one. Every update is a new reason to stay.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.0,
+        "words_heard": 1.0,
+        "heard": "The game gets an update.  Then another one.  Every update is a new reason to stay.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "text": "After this mission, buddy. Promise.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "After this mission, buddy. Promise.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "Twenty forty-two. Dan is forty. His hair is getting thin at the front.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.714,
+        "heard": "2042. Dan is 40. His hair is getting thin at the front.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 0.714,
+        "heard": "2042. Dan is 40. His hair is getting thin at the front.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.714,
+        "heard": "2042. Dan is 40. His hair is getting thin at the front.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "At the funeral, Dan stands at the back. His hand keeps moving in his pocket, like it's holding something.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 1.0,
+        "heard": "At the funeral, Dan stands at the back.  His hand keeps moving in his pocket, like it's holding something.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "He's leaving, Dan! Come down and say goodbye!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "He's leaving, Dan. Come down and say goodbye.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "Dinner's ready, love. Come and sit with me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Dinner's ready, love. Come and sit with me.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "f17",
+    "text": "He writes, \"Hey, it's been a while.\" He deletes it. He writes it again. He deletes it again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "He writes, hey it's been a while.  He deletes it.  He writes it again.  He deletes it again.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "g0",
+    "text": "Twenty sixty-two. Dan is sixty. The tray doesn't come anymore.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.545,
+        "heard": "2062. Dan is 60. The trade doesn't come anymore.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 4.47,
+        "words_heard": 0.636,
+        "heard": "2062. Dan is 60. The tray doesn't come anymore.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 4.33,
+        "words_heard": 0.545,
+        "heard": "2062 too. Dan is 60. The trade doesn't come anymore.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "She has your eyes, Dad. Come and meet her. Whenever you want.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.27,
+        "words_heard": 1.0,
+        "heard": "She has your eyes, dad. Come and meet her. Whenever you want.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "An old man. White hair. Tired eyes. Alone in a room full of empty boxes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "An old man, white hair, tired eyes, alone in a room full of empty boxes.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "i1",
+    "text": "Are you coming? Everyone's already there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Are you coming? Everyone's already there.",
+        "gen_s": 3.8
+      }
+    ]
+  }
+]
