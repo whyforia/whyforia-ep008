@@ -1,0 +1,230 @@
+[
+  {
+    "id": "a1b",
+    "text": "He has a new controller, a new headset and a whole weekend. He has never been this happy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "He has a new controller, a new headset, and a whole weekend.  He has never been this happy.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "b0",
+    "text": "December twenty twenty-six. Dan has played every night for a month.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 0.75,
+        "heard": "December 2026. Dan has played every night for a month.",
+        "gen_s": 4.6
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 4.07,
+        "words_heard": 0.75,
+        "heard": "December 2026. Dan has played every night for a month.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.75,
+        "heard": "December 2026. Dan has played every night for a month.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "Maya stops asking if he's coming. She starts asking something else.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.93,
+        "words_heard": 1.0,
+        "heard": "Maya stops asking if he's coming. She starts asking something else.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "Sam has a little boy now. He sends Dan a picture.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.4,
+        "words_heard": 0.909,
+        "heard": "Sam has a little boy now. He sends down a picture",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "text": "Dinner's ready, love. Come and sit with us.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "Dinner's ready, love. Come and sit with us.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "Yeah, Dad. We'll go. When it's warmer.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Yeah, dad, we'll go when it's warmer",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "twenty fifty-two. Dan is fifty.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 3.13,
+        "words_heard": 0.333,
+        "heard": "2052. Dan is 50.",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.333,
+        "heard": "2052. Dan is 50.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 2.67,
+        "words_heard": 0.333,
+        "heard": "2052. Dan is 50.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "His mom gets slower on the stairs. She still brings the tray. Now it takes her a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 0.947,
+        "heard": "His mum gets slower on the stairs. She still brings the tray. Now it takes her a long time.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "Outside, the world has changed completely. Cars drive themselves. The trees on his street are taller than the house.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "Outside, the world has changed completely.  Cars drive themselves.  The trees on his street are taller than the house.",
+        "gen_s": 6.4
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "One night, a message appears on the screen. The servers are shutting down. The city that isn't real is closing forever.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "One night, a message appears on the screen.  The servers are shutting down.  The city that isn't real is closing forever.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "Just one more mission.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 7.87,
+        "words_heard": 1.0,
+        "heard": "with just one more mission a just one more mission",
+        "gen_s": 7.2
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "Just one more mission.",
+        "gen_s": 5.6
+      },
+      {
+        "seed": 237,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "Just one more mission.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "Yeah. I'm coming.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "Yeah, I'm coming.",
+        "gen_s": 3.8
+      }
+    ]
+  }
+]
