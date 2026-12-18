@@ -8,6 +8,7 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Subiect (proprietarul, 18 dec 2026, 12:08) | direct pe GTA 6 și cum îți ruinează viața, **fix pe modelul TikTok-ului trimis** (o viață întreagă, 2026 → 2074, „one more mission”) |
 | Research | `research/ep008-topic.md` (citirea 1: 18 dec, 12:10; citirea 2 a vitezei: de făcut) |
 | Drepturi | fără imagini din joc, fără logo-ul GTA VI, fără Jason/Lucia/Vice City desenate; jocul = ecran generic; „GTA 6” doar ca nume în titlu/text |
+| Thumbnail (proprietarul, 18 dec 2026, 12:46) | **„GTA 6 CHANGES YOU”** — trei panouri 24 → 50 → 80 (fețe `face08`), un controller mare în spatele lor, săgeți bloc aliniate cu vârstele (`thumbnails/make_ep008_ages.py`, `GTA_TEXT=2`; `thumbnails/final/ep008_thumb_final_gta6_changes_you.png`) |
 | Acord | 18 dec 2026, 12:16: proprietarul a creat repo-ul, „ai toate drepturile din partea mea” |
 
 ## Jurnal
@@ -16,3 +17,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-18 | Repo pornit din uneltele ep. 007 (motor, kit02/kit27, voce, mix, workflow-uri); research de cerere copiat din `whyforia-core/research/gta6-topic-2026-12-18.md` |
 | 2026-12-18 | Research de thumbnail (ce se apasă acum pe „gta 6 ruin/addiction”): un om cu controller în camera plină de gunoaie (Dez2fly 235k), lipit de canapea cu controller-ul (444k), un cuvânt uriaș („ADDICTED” 252k) sau un citat scurt (2,6M); paletă apus/neon. 3 schițe `thumbnails/make_ep008_sketch.py`: A „“ONE MORE MISSION.”” (Dan bătrân), B „2026 / 2074”, C „ADDICTED SINCE 2026.”; titluri propuse, de ales de proprietar |
 | 2026-12-18 | Proprietarul (12:22–12:25): îi place varianta 24 → 50 → 80, dar părul și fețele „arată urât”: fețele trebuie lucrate atent, să arate cu adevărat tânăr / vârstă mijlocie / bătrân. Personaj nou, desenat din față: `graphics/motion/face08.py` (bust cu urechi, nas, ochi cu iris și pleoape, sprâncene, gură cu buze; 24: păr des, obraji plini; 50: tâmple grizonate și retrase, barbă nerasă, cute nazo-labiale, pungi sub ochi; 80: chelie cu păr alb pe laterale, ochelari, riduri, fălci lăsate, pete de vârstă). Thumbnail `thumbnails/make_ep008_ages.py` |
+| 2026-12-18 | Thumbnail final ales (12:46) după iterații: controller unic în spatele personajelor, sus; săgețile pe linia vârstelor; textul „GTA 6” doar ca nume, cu fontul nostru |
