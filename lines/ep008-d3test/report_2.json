@@ -1,0 +1,33 @@
+[
+  {
+    "id": "d3x3",
+    "text": "Yeah, next weekend, for sure.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 71,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 1.0,
+        "heard": "Yeah, next weekend for sure.  Like my",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 171,
+        "ok": false,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "Yeah, next weekend for sure.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 271,
+        "ok": false,
+        "dur_s": 7.33,
+        "words_heard": 1.0,
+        "heard": "Yeah, next weekend for sure.",
+        "gen_s": 5.2
+      }
+    ]
+  }
+]
