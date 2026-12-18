@@ -45,7 +45,7 @@ def scene(c):
         c.restore()
         ink_text(c, str(age), x0 + 320, 150, 150, YEL if i == 2 else WHITE)
     for i in range(1, 3):
-        block_arrow(c, i * w, 500, 0.85)
+        block_arrow(c, i * w, 150, 1.0)
 
 
 def block_arrow(c, x, y, s):
