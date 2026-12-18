@@ -1,0 +1,305 @@
+[
+  {
+    "id": "a1b",
+    "text": "He has a new controller, a new headset and a whole weekend. He has never been this happy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "He has a new controller a new headset and a whole weekend. He has never been this happy",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "b0",
+    "text": "December twenty twenty-six. Dan has played every night for a month.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.75,
+        "heard": "December 2026 Dan has played every night for a month",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.75,
+        "heard": "December 2026. Dan has played every night for a month.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 4.13,
+        "words_heard": 0.75,
+        "heard": "December 2026. Dan has played every night for a month.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "One evening, Maya sits on the edge of the bed, holding something small and white.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "One evening, Maya sits on the edge of the bed, holding something small and white.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "For one whole week, the controller stays in a drawer.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.87,
+        "words_heard": 1.0,
+        "heard": "For one whole week the controller stays in a drawer.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "Summer twenty twenty-nine. Leo is learning to walk, holding on to the sofa, one step, then two.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 6.8,
+        "words_heard": 0.778,
+        "heard": "Summer 2029, Leo is learning to walk, holding onto the sofa, one step, then two.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 6.4,
+        "words_heard": 0.833,
+        "heard": "Summer 2029, Leo is learning to walk holding on to the sofa one step then two",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 6.27,
+        "words_heard": 0.778,
+        "heard": "Summer, 2029. Leo is learning to walk, holding onto the sofa, one step, then two.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "Sam has a little boy now too. He sends Dan a picture.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 0.917,
+        "heard": "Sam has a little boy now, too. He sends down a picture.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "d8b",
+    "text": "That evening, Leo asks where Daddy was. Maya says Daddy was very tired. It's the kindest lie she knows.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "That evening Leo asks where daddy was.  Maya says daddy was very tired.  It's the kindest lie she knows.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "d15",
+    "text": "There's a seat in the front row with Dan's name on it. It stays empty the whole night.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "There's a seat in the front row with Dan's name on it. It stays empty the whole night.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "e4b",
+    "text": "The fishing rods stay in the garage, wrapped in a plastic bag, waiting for a warmer day that never comes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.73,
+        "words_heard": 1.0,
+        "heard": "The fishing rods stay in the garage, wrapped in a plastic bag, waiting for a warmer day that never comes.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "e12",
+    "text": "Leo nods, like he expected it. He never knocks again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Leo nods, like he expected it. He never knocks again.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "That winter, she leaves too. Very quietly, just like on launch night.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "That winter she leaves too. Very quietly, just like on launch night.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "f14",
+    "text": "On the way home, he realises he doesn't know what Leo does for a living. Or what his favourite food is. Or when he started shaving.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 7.0,
+        "words_heard": 1.0,
+        "heard": "On the way home, he realises he doesn't know what Leo does for a living,  or what his favourite food is, or when he started shaving.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "f22",
+    "text": "Danny, I'm going to bed. Don't stay up too late.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "Danny I'm going to bed. Don't stay up too late entrad",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "On his sixtieth birthday, two messages arrive. The first one is from Sam.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 0.923,
+        "heard": "On his 60th birthday, two messages arrive. The first one is from Sam.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "Dan plays all night. One last heist. One last drive along the coast.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Dan plays all night. One last heist, one last drive along the coast.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "h10",
+    "text": "But there's nothing left to play. And nobody left to play it for.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "But there's nothing left to play, and nobody left to play it for.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "i6",
+    "text": "Yeah. I'm coming.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Yeah, I'm coming.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 1.0,
+        "heard": "Yeah, I'm coming.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 6.0,
+        "words_heard": 0.0,
+        "heard": "You",
+        "gen_s": 4.4
+      }
+    ]
+  }
+]
