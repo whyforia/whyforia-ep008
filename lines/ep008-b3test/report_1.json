@@ -1,0 +1,33 @@
+[
+  {
+    "id": "b3x2",
+    "text": "One hundred percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 71,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.0,
+        "heard": "100%  100%",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 171,
+        "ok": false,
+        "dur_s": 2.27,
+        "words_heard": 0.0,
+        "heard": "100%",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 271,
+        "ok": false,
+        "dur_s": 5.87,
+        "words_heard": 0.0,
+        "heard": "100%",
+        "gen_s": 4.4
+      }
+    ]
+  }
+]
