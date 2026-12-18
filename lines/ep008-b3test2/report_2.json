@@ -1,0 +1,17 @@
+[
+  {
+    "id": "b3x3",
+    "text": "Course I'm coming. Hundred percent.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 91,
+        "ok": true,
+        "dur_s": 3.33,
+        "words_heard": 1.0,
+        "heard": "Of course, I'm coming, hundred percent.",
+        "gen_s": 4.3
+      }
+    ]
+  }
+]
