@@ -1,0 +1,276 @@
+[
+ {
+  "id": "a6",
+  "text": "Dan doesn't hear it. On the screen, the sun is coming up over a city that isn't real.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "dan doesn't hear it on the screen the sun is coming up over a city that isn't real",
+   "medium.en": "dan doesn't hear it on the screen the sun is coming up over a city that isn't real"
+  },
+  "ok": true
+ },
+ {
+  "id": "b11",
+  "text": "He means it. He always means it.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.77,
+  "heard": {
+   "large-v3": "he means it he always means it",
+   "medium.en": "he means it he always means it"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "Saturday comes. There's a new heist. Sam's birthday goes by in a group chat Dan never opens.",
+  "dur": 6.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.69,
+  "heard": {
+   "large-v3": "saturday comes there's a new heist sam's birthday goes by in a group chat dan never opens",
+   "medium.en": "saturday comes there's a new heist sam's birthday goes by in a group chat dan never opens"
+  },
+  "ok": true
+ },
+ {
+  "id": "c13",
+  "text": "Leo just laughs. Some things only happen once.",
+  "dur": 3.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "leo just laughs some things only happen once",
+   "medium.en": "leo just laughs some things only happen once"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "He doesn't catch up. Maya walks home in the rain with Leo in the baby carrier on her chest and four heavy bags in her hands.",
+  "dur": 6.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.78,
+  "heard": {
+   "large-v3": "he doesn't catch up maya walks home in the rain with leo in the baby carrier on her chest and four heavy bags in her hands",
+   "medium.en": "he doesn't catch up maya walks home in the rain with leo in the baby carrier on her chest and four heavy bags in her hands"
+  },
+  "ok": true
+ },
+ {
+  "id": "d12b",
+  "text": "Sometimes Leo asks if the mission is very hard. Maya says yes. It's the only answer that doesn't hurt him.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "maya"
+  ],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "sometimes leo asks if the mission is very hard maya says yes it's the only answer that doesn't hurt him",
+   "medium.en": "sometimes leo asks if the mission is very hard maya says yes it's the only answer that doesn't hurt him"
+  },
+  "ok": false
+ },
+ {
+  "id": "d6",
+  "text": "September twenty thirty-three. Leo is five. It's his first day of school.",
+  "dur": 4.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "september twenty thirty three leo is five it's his first day of school",
+   "medium.en": "september twenty thirty three leo is five it's his first day of school"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "You used to love fishing with me. Remember the lake? Bring the boy. Let's go, the three of us.",
+  "dur": 8.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.35,
+  "heard": {
+   "large-v3": "you used to love fishing with me remember the lake bring the boy let's go the three of us",
+   "medium.en": "you used to love fishing with me remember the lake bring the boy let's go the three of us"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "That evening, Leo knocks on Dan's door for the first time in years. He's holding his own controller.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.55,
+  "heard": {
+   "large-v3": "that evening leo knocks on dan's door for the first time in years he's holding his own controller",
+   "medium.en": "that evening leo knocks on dan's door for the first time in years he's holding his own controller"
+  },
+  "ok": true
+ },
+ {
+  "id": "f11",
+  "text": "Just tonight becomes every night. The plate becomes a tray outside the door.",
+  "dur": 4.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "just tonight becomes every night the plate becomes a tray outside the door",
+   "medium.en": "just tonight becomes every night the plate becomes a tray outside the door"
+  },
+  "ok": true
+ },
+ {
+  "id": "f19",
+  "text": "The crew changes every few years. New names, new voices. Nobody ever asks him where he lives, or how he is.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.03,
+  "heard": {
+   "large-v3": "the crew changes every few years new names new voices nobody ever asks him where he lives or how he is",
+   "medium.en": "the crew changes every few years new names new voices nobody ever asks him where he lives or how he is"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "In the back window of the car, a hand goes up. Then it slowly goes down.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "in the back window of the car a hand goes up then it slowly goes down",
+   "medium.en": "in the back window of the car a hand goes up then it slowly goes down"
+  },
+  "ok": true
+ },
+ {
+  "id": "g10",
+  "text": "He keeps meaning to go. Next week. Next month. Next update.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.7,
+  "heard": {
+   "large-v3": "he keeps meaning to go next week next month next update",
+   "medium.en": "he keeps meaning to go next week next month next update"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "The house is too big for one man and a controller.",
+  "dur": 3.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "the house is too big for one man and a controller",
+   "medium.en": "the house is too big for one man and a controller"
+  },
+  "ok": true
+ },
+ {
+  "id": "h7",
+  "text": "He tries to remember the last time someone hugged him. He can't.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "he tries to remember the last time someone hugged him he can't",
+   "medium.en": "he tries to remember the last time someone hugged him he can't"
+  },
+  "ok": true
+ },
+ {
+  "id": "i3",
+  "text": "On the screen, the sun is coming up over the city that isn't real.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "on the screen the sun is coming up over the city that isn't real",
+   "medium.en": "on the screen the sun is coming up over the city that isn't real"
+  },
+  "ok": true
+ }
+]
