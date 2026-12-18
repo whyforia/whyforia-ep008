@@ -1,0 +1,247 @@
+[
+  {
+    "id": "a5",
+    "text": "She waits. Then the door closes, very quietly.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "She waits. Then the door closes very quietly.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "Hundred percent.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 6.67,
+        "words_heard": 1.0,
+        "heard": "100%. I have Dersend.  I hundred percent.",
+        "gen_s": 6.0
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 10.13,
+        "words_heard": 0.0,
+        "heard": "100%.  My left.",
+        "gen_s": 6.8
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 0.4,
+        "words_heard": 0.0,
+        "heard": "",
+        "gen_s": 1.7
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "text": "Summer twenty twenty-eight. Maya's things go into boxes. Dan helps carry them to the car between two missions.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 6.87,
+        "words_heard": 0.789,
+        "heard": "Summer, 2028.  Meyers things go into boxes.  Dan helps carry them to the car between two missions.",
+        "gen_s": 5.2
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 6.47,
+        "words_heard": 0.789,
+        "heard": "Summer, 2028.  Meyers things go into boxes.  Dan helps carry them to the car between two missions.",
+        "gen_s": 5.1
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 7.27,
+        "words_heard": 0.789,
+        "heard": "Summer, 2028. My As Things Go Into Boxes. Dan helps carry them to the car between two  missions.",
+        "gen_s": 5.5
+      }
+    ]
+  },
+  {
+    "id": "c5b",
+    "text": "A new part of the map opens. A new car he has to have. A new crew that needs him tonight, not tomorrow.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.27,
+        "words_heard": 1.0,
+        "heard": "A new part of the map opens. A new car he has to have. A new crew that needs him tonight, not tomorrow.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "d0",
+    "text": "twenty forty-two. Dan is forty. His hair is getting thin at the front.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 4.6,
+        "words_heard": 0.714,
+        "heard": "2042. Dan is 40. His hair is getting thin at the front.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 4.8,
+        "words_heard": 0.714,
+        "heard": "2042. Dan is 40. His hair is getting thin at the front.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 0.714,
+        "heard": "2042. Dan is 40, his hair is getting thin at the front.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "It rings again. And again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "It rings again, and again.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "He goes back into the city that isn't real. There, everyone still knows his name.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.0,
+        "words_heard": 1.0,
+        "heard": "He goes back into the city that isn't real. There, everyone still knows his name.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "twenty sixty-two. Dan is sixty.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 2.8,
+        "words_heard": 0.333,
+        "heard": "2062. Dan is 60.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.333,
+        "heard": "2062. Dan is 60.",
+        "gen_s": 3.0
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 2.87,
+        "words_heard": 0.167,
+        "heard": "2062. Down is 60.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "Happy birthday, old friend. I think about the old days a lot. I hope you're well.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 7.0,
+        "words_heard": 1.0,
+        "heard": "Happy birthday old friend. I think about the old days a lot. I hope you're well.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "An old man. White hair. Tired eyes. Alone in a room full of empty boxes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 1.0,
+        "heard": "An old man, white hair, tired eyes, alone in a room full of empty boxes.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "November twenty twenty-six. Dan is twenty-four. The pizza is on the floor. The controller is warm in his hands.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 6.8,
+        "words_heard": 0.762,
+        "heard": "November 2026. Dan is 24. The pizza is on the floor. The controller is warm in his hands.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 7.33,
+        "words_heard": 0.762,
+        "heard": "November 2026. Dan is 24. The pizza is on the floor. The controller is warm in his hands.",
+        "gen_s": 5.4
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 0.714,
+        "heard": "November 2026. Down is 24. The pizza is on the floor. The controller is warm in his hands.",
+        "gen_s": 5.1
+      }
+    ]
+  }
+]
