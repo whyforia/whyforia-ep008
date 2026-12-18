@@ -18,27 +18,34 @@ def scene(c):
     panels = ((24, "grin", ("4FC3FF", "8A5CFF"), 0), (50, "flat", ("FF8A3D", "FF4FA3"), 3),
               (80, "sad", ("3A2E6E", "1B1530"), 7))
     w = 640
+    # 1) the three backgrounds and the dividers
     for i, (age, mood, (top, bot), mess) in enumerate(panels):
         x0 = i * w
         c.save(); c.rectangle(x0, 0, w, 1080); c.clip()
         grad(c, hexc(top), hexc(bot))
         glowc(c, x0 + w, 560, 520, SCREEN, 0.4)
-        F.bust(c, x0 + 320, 500, 1.5, age, mood, look=(0.3, 0.6), glow=F.hx("9FE8FF"), pad=False)
-        r = random.Random(i)
-        for k in range(mess):     # the mess piles up in the bottom corners, never over the pad
-            side = 1 if k % 2 else -1
-            pizza(c, x0 + 320 + side * r.uniform(220, 300), 1060 - 24 * (k // 2), 0.8, r.uniform(-0.25, 0.25))
-        for k in range(mess // 2):
-            side = -1 if k % 2 else 1
-            can(c, x0 + 320 + side * r.uniform(250, 290), 940 - 30 * k, 0.9, r.uniform(-0.4, 0.4))
         c.restore()
-        ink_text(c, str(age), x0 + 320, 150, 150, YEL if i == 2 else WHITE)
     for i in range(1, 3):
         c.set_source_rgb(*INK); c.rectangle(i * w - 8, 0, 16, 1080); c.fill()
-        block_arrow(c, i * w, 150, 1.0)
-    # one big pad across all three lives
-    glowc(c, 960, 1000, 640, (1, 1, 1), 0.35)
-    big_pad(c, 960, 975, 2.7)
+    # 2) one big pad across all three lives, whole, BEHIND the three men
+    glowc(c, 960, 320, 700, (1, 1, 1), 0.3)
+    big_pad(c, 960, 300, 2.35)
+    # 3) the men in front of it, then the mess, the ages and the arrows
+    for i, (age, mood, (top, bot), mess) in enumerate(panels):
+        x0 = i * w
+        c.save(); c.rectangle(x0, 0, w, 1080); c.clip()
+        F.bust(c, x0 + 320, 700, 1.3, age, mood, look=(0.1, -0.9), glow=F.hx("9FE8FF"), pad=False)
+        r = random.Random(i)
+        for k in range(mess):
+            side = 1 if k % 2 else -1
+            pizza(c, x0 + 320 + side * r.uniform(230, 290), 1060 - 24 * (k // 2), 0.7, r.uniform(-0.25, 0.25))
+        for k in range(mess // 2):
+            side = -1 if k % 2 else 1
+            can(c, x0 + 320 + side * r.uniform(250, 290), 960 - 30 * k, 0.9, r.uniform(-0.4, 0.4))
+        c.restore()
+        ink_text(c, str(age), x0 + 320, 1040, 150, YEL if i == 2 else WHITE)
+    for i in range(1, 3):
+        block_arrow(c, i * w, 985, 1.0)
 
 
 def block_arrow(c, x, y, s):
