@@ -685,13 +685,14 @@ def a4_0(ctx, t, d):
 def a5_0(ctx, t, d):
     game_room(ctx, t, "2026", sky="night", curtains=0.9)
     k = clamp((t - 1.0) / 1.4)
-    doorway(ctx, 420, 860, 300, 700, lit=k < 0.98)
+    doorway(ctx, 420, 860, 300, 700, lit=True)
     if k < 1:
         person(ctx, "maya24", 420, 860, 0.6, mood="sad", look=(0.5, 0.2), t=t)
-        # the door swings shut from the left
-        ctx.rectangle(420 - 150, 160, 300 * ease_in_out(k), 700)
-        rgba(ctx, hexc("8C6A4A"))
-        ctx.fill()
+    # the door swings shut from the left and stays shut
+    ctx.new_path()
+    ctx.rectangle(420 - 150, 160, 300 * ease_in_out(k), 700)
+    rgba(ctx, hexc("8C6A4A"))
+    ctx.fill()
     dan_on_sofa(ctx, t, "dan24", x=1180, mood="grin", look=(0, 0.1))
 
 
@@ -790,12 +791,15 @@ def kitchen(ctx, t, fy=860, era="2028", window_sky="day", rain=False):
     floor(ctx, hexc("B89A72"), fy)
 
 
-def kitchen_table(ctx, x, y, w=560):
+def kitchen_table(ctx, x, y, w=560, cloth=0):
+    for side in (-1, 1):
+        rrect(ctx, x + side * (w / 2 - 40) - 12, y + 30, 24, 160 + cloth, 6)
+        fillstroke(ctx, WOOD2, 5)
+    if cloth:                                       # a tablecloth hanging down in front of the legs
+        rrect(ctx, x - w / 2 + 6, y + 10, w - 12, cloth, 10)
+        fillstroke(ctx, hexc("E9DCC6"), 6)
     rrect(ctx, x - w / 2, y, w, 30, 8)
     fillstroke(ctx, WOOD, 7)
-    for side in (-1, 1):
-        rrect(ctx, x + side * (w / 2 - 40) - 12, y + 30, 24, 160, 6)
-        fillstroke(ctx, WOOD2, 5)
 
 
 def chair_front(ctx, x, seat_y, col=WOOD2):
@@ -883,6 +887,48 @@ def bike_side(ctx, hand_x, hand_y, ground_y, r=78):
     rrect(ctx, seat[0] - 40, seat[1] - 16, 80, 20, 8)
     fillstroke(ctx, INK, 3)
     line(ctx, head[0], head[1], hand_x, hand_y, INK, 9)
+
+
+def baby_face(ctx, x, y, r, t=0.0, mood="happy", bow=False):
+    """A baby's face, front on: big round head, tiny nose and mouth, a curl of hair."""
+    skin = hexc("F3C9A5")
+    circle(ctx, x - r * 0.95, y + r * 0.05, r * 0.2, skin, INK, max(3, r * 0.04))     # ears
+    circle(ctx, x + r * 0.95, y + r * 0.05, r * 0.2, skin, INK, max(3, r * 0.04))
+    circle(ctx, x, y, r, skin, INK, max(4, r * 0.05))
+    ctx.new_path()                                                          # one curl of hair
+    ctx.arc(x, y - r * 0.92, r * 0.16, math.pi * 0.9, math.pi * 2.3)
+    outline(ctx, max(3, r * 0.04), col=hexc("7A4A2A"))
+    if bow:                                                                 # a little pink bow
+        for sx in (-1, 1):
+            ctx.new_path()
+            ctx.move_to(x + r * 0.35, y - r * 0.78)
+            ctx.line_to(x + r * 0.35 + sx * r * 0.22, y - r * 0.92)
+            ctx.line_to(x + r * 0.35 + sx * r * 0.22, y - r * 0.64)
+            ctx.close_path()
+            fillstroke(ctx, hexc("FF7AA2"), max(3, r * 0.03))
+        circle(ctx, x + r * 0.35, y - r * 0.78, r * 0.06, hexc("FF7AA2"), INK, max(2, r * 0.03))
+    for sx in (-1, 1):
+        circle(ctx, x + sx * r * 0.55, y + r * 0.35, r * 0.16, hexc("F7A8A0"))        # cheeks
+        ex, ey = x + sx * r * 0.36, y - r * 0.02
+        if mood == "sleep":
+            ctx.new_path()
+            ctx.arc(ex, ey - r * 0.04, r * 0.13, 0.2, math.pi - 0.2)
+            outline(ctx, max(3, r * 0.05))
+        elif mood == "cry":
+            line(ctx, ex - r * 0.14, ey + r * 0.02, ex + r * 0.14, ey - r * 0.04 * sx * -1, INK, max(3, r * 0.05))
+        else:
+            circle(ctx, ex, ey, r * 0.12, INK)
+            circle(ctx, ex - r * 0.04, ey - r * 0.04, r * 0.04, WHITE)
+    circle(ctx, x, y + r * 0.2, r * 0.06, hexc("E5A988"))                   # nose
+    if mood == "cry":
+        o = 0.7 + 0.3 * abs(math.sin(t * 9))
+        ellipse(ctx, x, y + r * 0.52, r * 0.2, r * 0.17 * o, hexc("8A2E3A"), INK, max(3, r * 0.04))
+    elif mood == "sleep":
+        circle(ctx, x, y + r * 0.48, r * 0.05, hexc("C46A6A"))
+    else:
+        ctx.new_path()
+        ctx.arc(x, y + r * 0.38, r * 0.16, 0.3, math.pi - 0.3)
+        outline(ctx, max(3, r * 0.05))
 
 
 def gravestone(ctx, x, y, w=220, h=280):
@@ -1205,12 +1251,8 @@ def c0_0(ctx, t, d):
 def c0_1(ctx, t, d):
     # Leo, close: a lot of hair, a very loud voice
     grad(ctx, hexc("BFE6FF"), hexc("FFF1D6"))
-    ellipse(ctx, 960, 760, 360, 260, hexc("BFE6FF"), INK, 8)
-    ctx.save()
-    ctx.translate(960, 560)
-    ctx.scale(1.4, 1.4)
-    P.head(ctx, P.CAST["leo1"], mood="oh", look=(0, 0.1), t=t, talk=True)
-    ctx.restore()
+    ellipse(ctx, 960, 790, 380, 250, hexc("BFE6FF"), INK, 8)     # the swaddle
+    baby_face(ctx, 960, 560, 190, t, mood="cry")
     for k in range(3):
         ctx.new_path()
         ctx.arc(960, 560, 260 + k * 50 + 20 * math.sin(t * 6), -0.5, 0.5)
@@ -1285,13 +1327,11 @@ def c2_0(ctx, t, d):
     floor(ctx, hexc("5A4A3A"), 860)
     rrect(ctx, 460, 560, 520, 300, 10)
     fillstroke(ctx, hexc("F4F1FF"), 7)
+    baby_face(ctx, 650, 690, 56, t, mood="sleep")                   # head on the little pillow
+    rrect(ctx, 480, 700, 480, 120, 18)                              # the blanket up to his chin
+    fillstroke(ctx, hexc("9FD3F7"), 6)
     for k in range(9):
         line(ctx, 480 + k * 60, 560, 480 + k * 60, 860, WOOD2, 8)
-    ctx.save()
-    ctx.translate(720, 620)
-    ctx.scale(0.5, 0.5)
-    P.head(ctx, P.CAST["leo1"], mood="sleep", look=(0, 0.3))
-    ctx.restore()
     tv_glow(ctx, t, 1500, 500, 500, 0.35)
     rrect(ctx, 1300, 600, 400, 260, 10)                 # the chest of drawers
     fillstroke(ctx, WOOD, 7)
@@ -1400,7 +1440,12 @@ def c6_1(ctx, t, d):
     for xx in (540, 1360):
         rrect(ctx, xx, 340, 24, 560, 6)
         fillstroke(ctx, hexc("4A4A58"), 5)
-    rrect(ctx, 600, 760, 720, 36, 8)                    # bench
+    rrect(ctx, 600, 600, 720, 34, 8)                    # bench backrest, behind her
+    fillstroke(ctx, WOOD, 6)
+    for xx in (640, 1260):
+        rrect(ctx, xx, 600, 20, 300, 4)                 # bench legs
+        fillstroke(ctx, hexc("4A4A58"), 4)
+    rrect(ctx, 600, 760, 720, 36, 8)                    # bench seat
     fillstroke(ctx, WOOD, 6)
     seated(ctx, "maya24", 960, 760, 0.62, pose="carrier", mood="sad", look=(0, 0.3), t=t, carry="asleep")
     P.bag(ctx, 760, 830, 0.62)
@@ -1500,11 +1545,8 @@ def c12_0(ctx, t, d):
 @shot("c13", 0)
 def c13_0(ctx, t, d):
     grad(ctx, hexc("FFE3BF"), hexc("FFC7A8"))
-    ctx.save()
-    ctx.translate(960, 600)
-    ctx.scale(1.5, 1.5)
-    P.head(ctx, P.CAST["leo1"], mood="grin", look=(0, 0.1), t=t)
-    ctx.restore()
+    ellipse(ctx, 960, 1000, 330, 200, hexc("9FD3F7"), INK, 8)       # his little shoulders, in the babygrow
+    baby_face(ctx, 960, 560, 230, t, mood="happy")
 
 
 @shot("c14", 0)
@@ -1676,6 +1718,8 @@ def wedding_hall(ctx, t):
     for k in range(10):
         ctx.line_to(120 + k * 210, 120 + 30 * math.sin(k * 0.9))
     outline(ctx, 3)
+    for xx in (800, 1120):                              # the sign hangs from the string of lights
+        line(ctx, xx, 200, xx, 128 + 8 * math.sin(xx / 210), INK, 3)
     rrect(ctx, 760, 200, 400, 120, 16)
     fillstroke(ctx, WHITE, 6)
     heart(ctx, 960, 262, 0.8, hexc("FF7AA2"))
@@ -1904,13 +1948,15 @@ def d5_1(ctx, t, d):
     fillstroke(ctx, hexc("F4F6FB"), 0)
     rrect(ctx, 280, 880, 1360, 60, 20)
     fillstroke(ctx, hexc("9AA0A6"), 7)
+    rrect(ctx, 390, 150, 1140, 40, 10)                               # mail app title bar
+    fillstroke(ctx, hexc("4C8DFF"), 0)
     subj = ["Where are you?", "Call me back", "Missed deadline", "Final warning", "Your contract"]
     for i, s_ in enumerate(subj):
-        if t > 0.3 + i * 0.5:
-            rrect(ctx, 420, 180 + i * 120, 1080, 100, 12)
+        if i == 0 or t > 0.3 + i * 0.5:
+            rrect(ctx, 420, 210 + i * 120, 1080, 100, 12)
             fillstroke(ctx, hexc("FFE3E3") if i == 4 else WHITE, 4)
-            circle(ctx, 470, 230 + i * 120, 16, hexc("4C8DFF"))
-            text(ctx, s_, 510, 246 + i * 120, INK, face="Fredoka", size=44, bold=True)
+            circle(ctx, 470, 260 + i * 120, 16, hexc("4C8DFF"))
+            text(ctx, s_, 510, 276 + i * 120, INK, face="Fredoka", size=44, bold=True)
 
 
 @shot("d5", 2)
@@ -2226,7 +2272,7 @@ def e1_0(ctx, t, d):
     kitchen(ctx, t, era="2050")
     chair_front(ctx, 960, 760, WOOD2)
     seated(ctx, "dad", 960, 760, 0.6, mood="worried", look=(0.3, 0.1), t=t)
-    kitchen_table(ctx, 960, 790, 700)
+    kitchen_table(ctx, 960, 690, 700, cloth=170)
     for i, (x, y, s_) in enumerate(((300, 300, "CAR: GARAGE"), (1460, 520, "DAN = SON"), (300, 470, "IT IS 2042"))):
         ctx.save()
         ctx.translate(x, y)
@@ -2308,7 +2354,8 @@ def e4b_0(ctx, t, d):
 @shot("e4b", 1)
 def e4b_1(ctx, t, d):
     # dust on the bag, a spider web in the corner
-    wall(ctx, hexc("8A9096"), None, 1080, stripes=False)
+    wall(ctx, hexc("8A9096"), None, 1000, stripes=False)
+    floor(ctx, hexc("6E7378"), 1000)
     fishing_rods(ctx, 700, 1000)
     for k in range(40):
         rnd = random.Random(k)
@@ -2514,16 +2561,19 @@ def f2_0(ctx, t, d):
 def f2_1(ctx, t, d):
     # closer at the window: one hand waving, the other holding the pad
     wall(ctx, hexc("9DB4C0"), None, 1080, stripes=False)
-    rrect(ctx, 420, 120, 1080, 900, 10)
+    rrect(ctx, 420, 120, 1080, 780, 10)
     fillstroke(ctx, hexc("FFE9A8"), 9)
     ctx.save()
-    ctx.rectangle(420, 120, 1080, 900)
+    ctx.rectangle(420, 120, 1080, 780)
     ctx.clip()
     person(ctx, "dan50", 960, 1700, 1.05, pose="wave", mood="flat", look=(0, 0.5), t=t)
-    P.pad(ctx, 960 - (150 + 10) * 1.05, 1700 + (-1150 * 0.44 + 40) * 1.05 + 40, 0.65, rot=1.45)
+    for cx in (420, 1340):                                          # curtains pulled to the sides
+        rrect(ctx, cx, 120, 160, 800, 6)
+        fillstroke(ctx, hexc("B5546E"), 6)
     ctx.restore()
-    line(ctx, 420, 570, 600, 570, WOOD, 10)
-    line(ctx, 1320, 570, 1500, 570, WOOD, 10)
+    rrect(ctx, 380, 880, 1160, 70, 10)                              # the window sill, in front of him
+    fillstroke(ctx, hexc("F4F1EA"), 8)
+    P.pad(ctx, 760, 860, 0.55)                                      # the pad, put down on the sill
 
 
 @shot("f2", 2)
@@ -2557,7 +2607,7 @@ def f4_0(ctx, t, d):
     kitchen(ctx, t, era="2046")
     chair_front(ctx, 960, 760, WOOD2)
     seated(ctx, "maya40", 960, 760, 0.62, mood="sad", look=(0, 0.3), t=t)
-    kitchen_table(ctx, 960, 800, 760)
+    kitchen_table(ctx, 960, 690, 760, cloth=170)
 
 
 @shot("f4", 1)
@@ -2566,7 +2616,7 @@ def f4_1(ctx, t, d):
     kitchen(ctx, t, era="2046", window_sky="dawn" if False else "grey")
     chair_front(ctx, 1200, 760, WOOD2)
     seated(ctx, "maya40", 1200, 760, 0.62, mood="flat", look=(-0.3, 0.3), t=t)
-    kitchen_table(ctx, 1200, 800, 600)
+    kitchen_table(ctx, 1200, 690, 600, cloth=170)
     circle(ctx, 500, 260, 110, WHITE, INK, 8)
     a = -math.pi / 2 + t * 2.2
     line(ctx, 500, 260, 500 + 80 * math.cos(a), 260 + 80 * math.sin(a), INK, 7)
@@ -3042,8 +3092,8 @@ def g7_0(ctx, t, d):
         c.save()
         c.translate(w / 2, h * 0.55)
         c.scale(h / 420, h / 420)
-        ellipse(c, 0, 90, 170, 110, hexc("FFC8DD"), INK, 6)
-        P.head(c, dict(P.CAST["leo1"], hair="5A3220", iris="3E7BC1"), mood="smile", look=(0, 0.1))
+        ellipse(c, 0, 110, 170, 100, hexc("FFC8DD"), INK, 6)
+        baby_face(c, 0, -10, 120, 0.0, mood="happy", bow=True)
         c.restore()
     photo(ctx, 960, 470, 620, 520, 0.0, baby)
 
@@ -3289,7 +3339,13 @@ def h10_0(ctx, t, d):
     ctx.fill()
     tv(ctx, t, 120, 70, W - 240, 760, black=True,
        reflection=lambda: person(ctx, "dan80", 960, 1400, 0.9, mood="sad", look=(0, 0.3), t=t))
-    P.pad(ctx, 960, 960, 0.9)
+    ctx.new_path()                                      # the floor in front of the TV, in the dark
+    ctx.rectangle(0, 900, W, H - 900)
+    rgba(ctx, hexc("2A2433"))
+    ctx.fill()
+    line(ctx, 0, 900, W, 900, hexc("0C0B12"), 6)
+    ellipse(ctx, 960, 1040, 200, 22, hexc("0C0B12"), a=0.6)          # its shadow
+    P.pad(ctx, 960, 980, 0.9)
 
 
 @shot("h10", 1)
@@ -3488,7 +3544,7 @@ def g0_1(ctx, t, d):
     # the kitchen: her chair pushed in, nobody cooks anymore
     kitchen(ctx, t, era="2062", window_sky="grey")
     chair_front(ctx, 960, 760, WOOD2)
-    kitchen_table(ctx, 960, 800, 700)
+    kitchen_table(ctx, 960, 690, 700, cloth=170)
     caption(ctx, "THE TRAY DOESN'T COME")
 
 
@@ -3507,12 +3563,8 @@ def g5_1(ctx, t, d):
 def g8_1(ctx, t, d):
     # the baby girl, close: his eyes
     grad(ctx, hexc("FFE3EC"), hexc("FFF6E5"))
-    ellipse(ctx, 960, 900, 420, 260, hexc("FFC8DD"), INK, 8)
-    ctx.save()
-    ctx.translate(960, 560)
-    ctx.scale(1.6, 1.6)
-    P.head(ctx, dict(P.CAST["leo1"], hair="5A3220", iris="6B4A2E"), mood="grin", look=(0, 0.1), t=t)
-    ctx.restore()
+    ellipse(ctx, 960, 960, 400, 230, hexc("FFC8DD"), INK, 8)
+    baby_face(ctx, 960, 560, 240, t, mood="happy", bow=True)
 
 
 @shot("i0", 1)
