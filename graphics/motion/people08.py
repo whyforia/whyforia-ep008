@@ -395,10 +395,10 @@ def torso(c, P, top, hip, sh, hipw, female=False):
 
 
 # ----------------------------------------------------------------------------------------------- props
-def pad(c, x, y, s=1.0, skin=None, mirror=True, rot=0.0, hands=True):
+def pad(c, x, y, s=1.0, skin=None, mirror=True, rot=0.0, hands=True, flip=False):
     """Game pad. Seen from the front (the viewer faces the player), so it is mirrored: the D-pad sits on the
     player's LEFT hand, which is on the viewer's right (owner, 18 Dec 2026: it was the wrong way round)."""
-    c.save(); c.translate(x, y); c.rotate(rot); c.scale(-s if mirror else s, s)
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(-s if mirror else s, -s if flip else s)
     c.new_path()
     c.move_to(-130, -40); c.curve_to(-60, -66, 60, -66, 130, -40)
     c.curve_to(190, -16, 214, 84, 170, 98); c.curve_to(130, 110, 104, 46, 64, 34); c.line_to(-64, 34)
@@ -507,7 +507,9 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
     hands = {"stand": ((-sh - 10, rest_y), (sh + 10, rest_y))}
     base = pose.replace("sit_", "")
     if base in ("pad",):
-        hands[pose] = ((-150, top + 270), (150, top + 270))
+        # held in front of the belly, seen from the TV: the grips point back towards him (up in the picture),
+        # the buttons face up at him (owner, 18 Dec 2026, 13:19)
+        hands[pose] = ((-128, top + 214), (128, top + 214))
     elif base == "pad_one":
         hands[pose] = ((-sh - 10, rest_y), (sh + 14, rest_y - 10))
     elif base == "pad_one_up":
@@ -565,7 +567,7 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
             bag(c, hxx, hyy - 20, 1.0)
             c.new_path(); c.arc(hxx, hyy, lw * 0.52, 0, TAU); fs(c, skin, 6)
     if base == "pad":
-        pad(c, 0, top + 262, 0.78, skin=skin)
+        pad(c, 0, top + 290, 0.78, skin=skin, flip=True)
     if base in ("pad_one", "pad_one_up"):
         # one hand closes round ONE grip of the pad; the pad hangs (or is held up) from that grip
         sc = 0.62
