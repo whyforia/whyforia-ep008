@@ -326,22 +326,82 @@ CAST = {
 
 
 # ----------------------------------------------------------------------------------------------- body
-def arm(c, sx, sy, hx_, hy_, col, lw, side, skin, hand=True, elbow_out=1.0):
-    """Two-segment arm from shoulder to hand; the elbow bends outward (never backwards)."""
+def _tube(c, x0, y0, x1, y1, w0, w1):
+    """A tapered limb piece from (x0, y0) width w0 to (x1, y1) width w1, as a closed path."""
+    dx, dy = x1 - x0, y1 - y0
+    L = math.hypot(dx, dy) or 1.0
+    nx, ny = -dy / L, dx / L
+    c.new_path()
+    c.move_to(x0 + nx * w0 / 2, y0 + ny * w0 / 2)
+    c.line_to(x1 + nx * w1 / 2, y1 + ny * w1 / 2)
+    c.line_to(x1 - nx * w1 / 2, y1 - ny * w1 / 2)
+    c.line_to(x0 - nx * w0 / 2, y0 - ny * w0 / 2)
+    c.close_path()
+
+
+def arm(c, sx, sy, hx_, hy_, col, lw, side, skin, hand=True, elbow_out=1.0, elbow=None, ol=6.0):
+    """A real arm: upper arm and forearm as two tapered pieces with a visible elbow (it bends outward,
+    never backwards), a cuff at the wrist and a hand with a thumb and fingers. elbow= forces the joint."""
     dx, dy = hx_ - sx, hy_ - sy
-    L = math.hypot(dx, dy)
-    seg = max(L / 2 + 1, 230)
-    off = math.sqrt(max(seg * seg - (L / 2) ** 2, 0)) * 0.55 * elbow_out
-    mx, my = sx + dx / 2, sy + dy / 2
-    nx, ny = (-dy / L, dx / L) if L else (0, 0)
-    if nx * side < 0:
-        nx, ny = -nx, -ny
-    ex, ey = mx + nx * off, my + ny * off
-    c.new_path(); c.move_to(sx, sy); c.curve_to(ex, ey, ex, ey, hx_, hy_)
-    c.set_line_cap(1); c.set_line_join(1)
-    stroke(c, lw + 12); stroke_path_again(c, sx, sy, ex, ey, hx_, hy_, lw, col)
+    L = math.hypot(dx, dy) or 1.0
+    if elbow is None:
+        seg = max(L / 2 / 0.985, 225)                                     # always a slight bend
+        off = math.sqrt(max(seg * seg - (L / 2) ** 2, 0)) * 0.75 * max(elbow_out, 0.35)
+        off = max(off, 34)
+        nx, ny = -dy / L, dx / L
+        if nx * side < 0:
+            nx, ny = -nx, -ny
+        ex, ey = sx + dx * 0.48 + nx * off, sy + dy * 0.48 + ny * off
+    else:
+        ex, ey = elbow
+    w_sh, w_el, w_wr = lw * 1.02, lw * 0.86, lw * 0.74
+    fdx, fdy = hx_ - ex, hy_ - ey
+    fl = math.hypot(fdx, fdy) or 1.0
+    ux, uy = fdx / fl, fdy / fl                                              # forearm direction
+    wx, wy = hx_ - ux * lw * 0.42, hy_ - uy * lw * 0.42                     # the wrist
+    # ink pass (outline of the whole sleeve, no seams), then the colour pass
+    for extra, colr in ((ol * 2, INK), (0, col)):
+        c.set_source_rgb(*colr)
+        _tube(c, sx, sy, ex, ey, w_sh + extra, w_el + extra); c.fill()
+        _tube(c, ex, ey, wx, wy, w_el + extra, w_wr + extra); c.fill()
+        c.new_path(); c.arc(sx, sy, (w_sh + extra) / 2, 0, TAU); c.fill()
+        c.new_path(); c.arc(ex, ey, (w_el + extra) / 2, 0, TAU); c.fill()
+    # the elbow: a short fold line on the inside of the bend
+    bx, by = (sx + wx) / 2 - ex, (sy + wy) / 2 - ey
+    bl = math.hypot(bx, by) or 1.0
+    bx, by = bx / bl, by / bl
+    c.new_path()
+    c.move_to(ex + bx * w_el * 0.12 - by * w_el * 0.16, ey + by * w_el * 0.12 + bx * w_el * 0.16)
+    c.line_to(ex + bx * w_el * 0.12 + by * w_el * 0.16, ey + by * w_el * 0.12 - bx * w_el * 0.16)
+    stroke(c, 3, INK, 0.45)
+    # cuff
+    nx2, ny2 = -uy, ux
+    c.new_path()
+    c.move_to(wx - ux * 10 + nx2 * w_wr / 2, wy - uy * 10 + ny2 * w_wr / 2)
+    c.line_to(wx - ux * 10 - nx2 * w_wr / 2, wy - uy * 10 - ny2 * w_wr / 2)
+    stroke(c, 3.5, INK, 0.7)
     if hand:
-        c.new_path(); c.arc(hx_, hy_, lw * 0.52, 0, TAU); fs(c, skin, 6)
+        hand_shape(c, hx_, hy_, ux, uy, lw, skin, side)
+
+
+def hand_shape(c, x, y, ux, uy, lw, skin, side):
+    """A hand along the forearm direction (ux, uy): the thumb tucked against the side facing the body
+    (drawn first, the palm overlaps its root), a palm with closed fingers and finger lines."""
+    nx, ny = -uy, ux
+    if nx * (-side) < 0:
+        nx, ny = -nx, -ny
+    ang = math.atan2(uy, ux)
+    tx, ty = x + ux * lw * 0.05 + nx * lw * 0.30, y + uy * lw * 0.05 + ny * lw * 0.30
+    c.save(); c.translate(tx, ty); c.rotate(ang)
+    c.new_path(); c.scale(1.0, 0.62); c.arc(0, 0, lw * 0.27, 0, TAU); c.restore()
+    fs(c, skin, 5)                                                     # thumb
+    c.save(); c.translate(x, y); c.rotate(ang)
+    c.new_path(); c.scale(1.0, 0.84); c.arc(lw * 0.02, 0, lw * 0.48, 0, TAU); c.restore()
+    fs(c, skin, 6)                                                     # palm + closed fingers
+    for k in (-1, 0, 1):
+        fx, fy = x + ux * lw * 0.28 - nx * lw * (0.06 + k * 0.14), y + uy * lw * 0.28 - ny * lw * (0.06 + k * 0.14)
+        c.new_path(); c.move_to(fx, fy); c.line_to(fx + ux * lw * 0.2, fy + uy * lw * 0.2)
+        stroke(c, 3, INK, 0.5)
 
 
 def stroke_path_again(c, sx, sy, ex, ey, hx_, hy_, lw, col):

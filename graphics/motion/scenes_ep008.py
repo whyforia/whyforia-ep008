@@ -9,6 +9,8 @@ the top; every cut a new drawing; no shot over 5 s; everyone at the same scale i
 """
 import math
 import random
+import cairo
+TAU = 2 * math.pi
 
 import people08 as P
 from engine import W, H, rgba, text, rrect, clamp, ease_in_out, ease_out
@@ -186,27 +188,37 @@ def sofa(ctx, x, y, w=620, col=hexc("4E5A9E")):
 
 
 def hug(ctx, ka, kb, xa, xb, y, s, t=0.0, mood_a="grin", mood_b="grin"):
-    """a (left) and b (right) side by side: a's right arm goes behind b's back (hidden), b's left arm lies
-    across a's shoulders with the hand on her far shoulder. Nobody has a third arm."""
+    """a (left) and b (right) side by side: a's right arm goes behind b's back (hidden); b's left arm rests on
+    a's shoulders, passing BEHIND her neck and head, the hand on her far shoulder. Nobody has a third arm."""
     person(ctx, ka, xa, y, s, mood=mood_a, look=(0.5, 0.0), t=t, arms=(True, False))
     person(ctx, kb, xb, y, s, mood=mood_b, look=(-0.5, 0.0), t=t, arms=(False, True))
     Pa, Pb = P.CAST[ka], P.CAST[kb]
-    top_a = y + (-Pa["h"] + 285) * s
-    top_b = y + (-Pb["h"] + 285) * s
-    sx, sy = xb - 125 * s, top_b + 40 * s
-    tx, ty = xa - 95 * s, top_a + 20 * s
+    head_r = 135
+    top_a = -Pa["h"] + head_r + 150                     # her shoulder line (local units)
+    top_b = -Pb["h"] + head_r + 150
+    head_a = -Pa["h"] + head_r
+    ctx.save()
+    ctx.translate(xa, y)
+    ctx.scale(s, s)
+    dx = (xb - xa) / s
+    ctx.push_group()
     col = hx(Pb.get("coat") or Pb["shirt"])
-    ctx.new_path()
-    ctx.move_to(sx, sy)
-    ctx.curve_to(sx - 40 * s, sy - 50 * s, tx + 60 * s, ty - 50 * s, tx, ty)
-    ctx.set_line_cap(1)
-    ctx.set_line_width(58 * s)
-    rgba(ctx, INK)
-    ctx.stroke_preserve()
-    ctx.set_line_width(46 * s)
-    rgba(ctx, col)
-    ctx.stroke()
-    circle(ctx, tx, ty, 24 * s, SKIN[kb], INK, 5)
+    P.arm(ctx, dx - 128, top_b + 12, -88, top_a + 4, col, 46, -1, SKIN[kb], hand=False,
+          elbow=(118, top_a - 16))
+    # erase what lies behind her head, neck and collar: the arm passes behind them
+    ctx.set_operator(cairo.OPERATOR_CLEAR)
+    ctx.new_path(); ctx.arc(0, head_a, head_r * 1.04, 0, TAU); ctx.fill()
+    ctx.new_path(); ctx.rectangle(-104, head_a + head_r * 0.7, 208, top_a - head_a - head_r * 0.7 + 60); ctx.fill()
+    ctx.set_operator(cairo.OPERATOR_OVER)
+    ctx.pop_group_to_source()
+    ctx.paint()
+    ctx.restore()
+    # the hand rests on her far shoulder, fingers curling over it (drawn unclipped, in front)
+    ctx.save()
+    ctx.translate(xa, y)
+    ctx.scale(s, s)
+    P.hand_shape(ctx, -92, top_a + 6, -0.55, 0.83, 46, SKIN[kb], 1)
+    ctx.restore()
 
 
 def seated(ctx, key, x, seat_y, s, **kw):
