@@ -1,0 +1,274 @@
+[
+  {
+    "id": "a3",
+    "text": "Are you coming? Everyone's already there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "Are you coming? Everyone's already there.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b1b",
+    "text": "Around five in the morning, he sees real light under the curtains and feels a little bit guilty. Then the feeling passes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 6.4,
+        "words_heard": 1.0,
+        "heard": "Around five in the morning he sees real light under the curtains and feels a little bit guilty.  Then the feeling passes.",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "He pauses it. She turns the little test around. Two lines.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "He pauses it. She turns the little test around. Two lines.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "Then Leo starts sleeping through the night. And Dan doesn't.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.6,
+        "words_heard": 1.0,
+        "heard": "Then Leo starts sleeping through the night, and Dan doesn't.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "text": "Two seconds, I'm in the middle of a chase!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Two seconds, I'm in the middle of a chase.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "Next weekend, for sure.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 4.87,
+        "words_heard": 1.0,
+        "heard": "Next weekend for sure  You",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "Next weekend, for sure.  What stare I won ha!",
+        "gen_s": 5.6
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Next weekend, for sure.  So...",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "text": "Dad, can we play? Just a little bit?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 0.875,
+        "heard": "Dads, can we play just a little bit?",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "d17",
+    "text": "Leo's one line was: \"The sun always comes back.\" Dan skips that part of the video.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "Leo's one line was, the sun always comes back.  Dan skips that part of the video.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "It rings again. And again. By the time he picks up, his mom has stopped crying, and his dad is gone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 7.07,
+        "words_heard": 1.0,
+        "heard": "It rings again and again by the time he picks up his mom has stopped crying and his dad is gone",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "August twenty forty-six. Leo is eighteen. The car is packed for college.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.692,
+        "heard": "August 2046. Leo is 18. The car is packed for college.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.692,
+        "heard": "August 2046. Leo is 18. The car is packed for college.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 5.4,
+        "words_heard": 0.692,
+        "heard": "August 2046. Leo is 18. The car is packed for college.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "His mom knocks every evening with a plate.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 0.875,
+        "heard": "His mum knocks every evening with a plate.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "f16",
+    "text": "He finds Maya online one night. She lives by the sea now. She looks happy.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "He finds Maya online one night. She lives by the sea now. She looks happy.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "f24",
+    "text": "He doesn't look up. He doesn't see how small she has become.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 1.0,
+        "heard": "He doesn't look up. He doesn't see how small she has become.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "The second one is from Leo. A photo of a baby girl.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "The second one is from Leo, a photo of a baby girl.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "At dawn the screen goes black. In the dark glass, he sees a face he doesn't recognise.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "At dawn the screen goes black. In the dark glass he sees a face he doesn't recognise.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "i0",
+    "text": "And then a sound. Keys. A coat. A voice from the doorway.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": true,
+        "dur_s": 4.27,
+        "words_heard": 1.0,
+        "heard": "and then a sound, keys, a coat, a voice from the doorway.",
+        "gen_s": 4.4
+      }
+    ]
+  }
+]
