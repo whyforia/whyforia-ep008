@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d3x1",
+    "text": "Next weekend, for sure, man.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 71,
+        "ok": true,
+        "dur_s": 2.67,
+        "words_heard": 1.0,
+        "heard": "Next weekend for sure, man.",
+        "gen_s": 3.7
+      }
+    ]
+  }
+]
