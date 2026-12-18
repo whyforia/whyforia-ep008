@@ -114,6 +114,76 @@ def scene_addicted(c):
 
 SETS = [("A_one_more_mission", scene_one_more), ("B_2026_2074", scene_split), ("C_addicted_since", scene_addicted)]
 
+
+
+
+MID_DAN = Char("dan", seed=1, skin=hexc("EBC29E"), hair=hexc("8A8F98"), wrinkles=True, body=hexc("3E6E8E"))
+
+
+def arrow(c, x0, x1, y, col=YEL):
+    c.save()
+    c.set_line_width(26); c.set_source_rgb(*INK); c.move_to(x0, y); c.line_to(x1 - 40, y); c.stroke()
+    c.set_line_width(14); c.set_source_rgb(*col); c.move_to(x0, y); c.line_to(x1 - 40, y); c.stroke()
+    c.move_to(x1, y); c.line_to(x1 - 70, y - 50); c.line_to(x1 - 70, y + 50); c.close_path()
+    c.set_source_rgb(*col); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(9); c.stroke()
+    c.restore()
+
+
+def scene_half_face(c):
+    # one face, split down the middle: young on the left, old on the right, same controller
+    x, s = 900, 3.6
+    y = 860 + 448 * s
+    c.save(); c.rectangle(0, 0, x + 6, 1080); c.clip()
+    sunset(c, "4FC3FF", "8A5CFF")
+    holding(c, DAN, x, y, s, look=(1, 0.2), mouth="grin", glow=SCREEN)
+    c.restore()
+    c.save(); c.rectangle(x + 6, 0, 1920, 1080); c.clip()
+    sunset(c, "3A3F5C", "7A2E5A")
+    for (px, py, r) in ((1500, 1030, 0.2), (1800, 1050, -0.1)):
+        pizza(c, px, py, 1.1, r)
+    holding(c, OLD_DAN, x, y, s, look=(1, 0.2), mouth="sad", brow="sad", glow=SCREEN)
+    c.restore()
+    c.set_source_rgb(*INK); c.rectangle(x - 4, 0, 20, 1080); c.fill()
+    ink_text(c, "24", 420, 230, 220, WHITE)
+    ink_text(c, "80", 1640, 230, 220, YEL)
+
+
+def scene_ages(c):
+    # the same pose, three times, getting older left to right: 24, 50, 80
+    sunset(c, "FF4FA3", "FFB23F")
+    tv_glow(c)
+    cast = ((DAN, "24", "grin", None), (MID_DAN, "50", "flat", None), (OLD_DAN, "80", "sad", "sad"))
+    for i, (ch, age, m, br) in enumerate(cast):
+        x = 230 + i * 620
+        s_ = 2.3
+        kw = dict(look=(1, 0.2), mouth=m, glow=SCREEN)
+        if br:
+            kw["brow"] = br
+        holding(c, ch, x, 980 + 448 * s_, s_, **kw)
+        ink_text(c, age, x, 250, 170, YEL if i == 2 else WHITE)
+    for i in range(2):
+        arrow(c, 230 + i * 620 + 130, 230 + (i + 1) * 620 - 130, 190)
+
+
+def scene_reflection(c):
+    # young Dan in front of a dark TV: in the glass, the old man he becomes
+    grad(c, hexc("8A2BE2"), hexc("FF4FA3"))
+    rrect(c, 980, 120, 860, 560, 30); fillstroke(c, hexc("10131C"), 16)
+    c.save(); rrect(c, 1000, 140, 820, 520, 22); c.clip()
+    grad(c, hexc("1B2130"), hexc("2A3550"))
+    c.save(); c.push_group()
+    holding(c, OLD_DAN, 1400, 600 + 448 * 2.3, 2.3, look=(-1, 0.2), mouth="sad", brow="sad")
+    c.pop_group_to_source(); c.paint_with_alpha(0.75); c.restore()
+    c.restore()
+    holding(c, DAN, 420, 880 + 448 * 3.1, 3.1, look=(1, -0.2), mouth="grin", glow=SCREEN)
+    ink_text(c, "2026", 1110, 900, 150, WHITE)
+    arrow(c, 1250, 1500, 840)
+    ink_text(c, "2074", 1680, 900, 150, YEL)
+
+
+SETS += [("D_half_face", scene_half_face), ("E_ages", scene_ages), ("F_reflection", scene_reflection)]
+
+
 if __name__ == "__main__":
     for name, fn in SETS:
         s, c = canvas(); fn(c)
