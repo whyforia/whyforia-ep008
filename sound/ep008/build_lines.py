@@ -40,7 +40,7 @@ for raw in open(SRC):
     if sm:
         who, t = sm.group(1), sm.group(2)
     who = OVERRIDE.get(lid, who)
-    t = t.replace("U.S.", "US").replace("Agent", "agent").replace("GTA 6", "G T A six")
+    t = t.replace("U.S.", "US").replace("Agent", "agent").replace("GTA 6", "GTA Six")
     t = re.sub(r"\b(19|20)\d\d\b", year, t)
     t = re.sub(r"\$(\d+)", r"\1 dollars", t)
     t = t.replace(" —", ",").replace("—", ",").replace("…", ",").replace("  ", " ").strip()
