@@ -1,0 +1,33 @@
+[
+  {
+    "id": "a0g3",
+    "text": "November twenty twenty-six. Dan is twenty-four. GTA Six, the game he waited half his life for, comes out tonight.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 21,
+        "ok": false,
+        "dur_s": 7.8,
+        "words_heard": 0.714,
+        "heard": "November 2026. Dan is 24. GTA 6, the game he waited half his life for, comes out tonight.",
+        "gen_s": 7.0
+      },
+      {
+        "seed": 121,
+        "ok": false,
+        "dur_s": 7.53,
+        "words_heard": 0.714,
+        "heard": "November 2026. Dan is 24. GTA 6, the game he waited half his life for, comes out tonight.",
+        "gen_s": 6.2
+      },
+      {
+        "seed": 221,
+        "ok": false,
+        "dur_s": 7.73,
+        "words_heard": 0.714,
+        "heard": "November 2026, Dan is 24, GTA 6, the game he waited half his life for, comes out tonight.",
+        "gen_s": 6.3
+      }
+    ]
+  }
+]
