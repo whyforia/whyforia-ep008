@@ -3356,3 +3356,88 @@ def end_0(ctx, t, d):
     ctx.move_to(920, y); ctx.line_to(1000, y); ctx.line_to(1000, y + 80); ctx.line_to(1060, y + 80)
     ctx.line_to(960, y + 170); ctx.line_to(860, y + 80); ctx.line_to(920, y + 80); ctx.close_path()
     fillstroke(ctx, hexc("FFE03A"), 8)
+
+
+# ------------------------------------------------------------------------------------------- second designs
+@shot("d6", 1)
+def d6_1(ctx, t, d):
+    # Leo at the gate, looking up the street for his dad
+    school_gate(ctx, t)
+    person(ctx, "leo5", 700, 1040, 0.56, mood="worried", look=(-0.8, -0.1), t=t)
+    other = [dict(P.CAST["sam30"], shirt="6C8EBF", hood="4E6E9E"), dict(P.CAST["anna"], shirt="E9C46A", coat="E9C46A", pants="3A3F4C")]
+    for k, x in enumerate((1180, 1460)):
+        person(ctx, "sam30" if k == 0 else "anna", x, 1040, 0.56, mood="smile", look=(-0.3, 0.1), t=t, P=other[k])
+
+
+@shot("e3", 1)
+def e3_1(ctx, t, d):
+    # his dad nods, hopeful, already thinking about the lake
+    kitchen(ctx, t, era="2050")
+    person(ctx, "dad", 960, 1400, 1.0, mood="grin", look=(0.3, 0.1), t=t)
+
+
+@shot("e11", 1)
+def e11_1(ctx, t, d):
+    game_room(ctx, t, "2042", sky="night", curtains=1.0, mess=2)
+    doorway(ctx, 420, 860, 300, 700)
+    person(ctx, "leo14", 420, 860, 0.6, pose="pad_one", mood="sad", look=(0.6, 0.1), t=t)
+    dan_on_sofa(ctx, t, "dan40", x=1180, mood="flat", look=(0, 0.1), talk=True)
+
+
+@shot("f20", 1)
+def f20_1(ctx, t, d):
+    # Sam puts his phone away, not angry, just tired
+    street(ctx, t, "dusk")
+    person(ctx, "sam30", 960, 1140, 0.84, mood="sad", look=(0, 0.3), t=t, P=dict(P.CAST["sam30"], age=48, hair="5A5A5A"))
+
+
+@shot("f22", 1)
+def f22_1(ctx, t, d):
+    # she goes down the dark hallway, one hand on the wall
+    wall(ctx, hexc("5E6A48"), hexc("66724F"), 860)
+    floor(ctx, hexc("7A5A3A"), 860)
+    glowc(ctx, 1600, 500, 400, hexc("FFE6B0"), 0.35)
+    walker(ctx, "mom", t, d, 900, 1350, 900, 0.56, mood="flat", look=(0.6, 0.1), P=dict(P.CAST["mom"], age=80, hair="EDEDED"))
+
+
+@shot("g0", 1)
+def g0_1(ctx, t, d):
+    # the kitchen: her chair pushed in, nobody cooks anymore
+    kitchen(ctx, t, era="2062", window_sky="grey")
+    chair_front(ctx, 960, 760, WOOD2)
+    kitchen_table(ctx, 960, 800, 700)
+    caption(ctx, "THE TRAY DOESN'T COME")
+
+
+@shot("g5", 1)
+def g5_1(ctx, t, d):
+    # the first notification lights up the dark room
+    grad(ctx, hexc("1E1A3A"), hexc("2A2652"))
+    rrect(ctx, 460, 380, 1000, 220, 40)
+    fillstroke(ctx, WHITE, 8, 0.95)
+    circle(ctx, 580, 490, 60, hx("8D5A3B"), INK, 6)
+    text(ctx, "SAM", 680, 470, INK, face="Bebas Neue", size=70, bold=False)
+    text(ctx, "Happy birthday, old friend...", 680, 540, INK, face="Fredoka", size=44, bold=False)
+
+
+@shot("g8", 1)
+def g8_1(ctx, t, d):
+    # the baby girl, close: his eyes
+    grad(ctx, hexc("FFE3EC"), hexc("FFF6E5"))
+    ellipse(ctx, 960, 900, 420, 260, hexc("FFC8DD"), INK, 8)
+    ctx.save()
+    ctx.translate(960, 560)
+    ctx.scale(1.6, 1.6)
+    P.head(ctx, dict(P.CAST["leo1"], hair="5A3220", iris="6B4A2E"), mood="grin", look=(0, 0.1), t=t)
+    ctx.restore()
+
+
+@shot("i0", 1)
+def i0_1(ctx, t, d):
+    # the room is dark; the door opens on the hall light and Maya is there, keys in her hand, coat on
+    ctx.rectangle(0, 0, W, H)
+    rgba(ctx, hexc("14121E"))
+    ctx.fill()
+    doorway(ctx, 960, 1000, 420, 900)
+    glowc(ctx, 960, 600, 700, hexc("FFE6B0"), 0.25)
+    person(ctx, "maya24", 960, 1000, 0.8, pose="hand_up_small", mood="smile", look=(0, 0.1), t=t)

@@ -78,7 +78,7 @@
  },
  {
   "id": "b3",
-  "text": "Hundred percent.",
+  "text": "Hundred percent. Wouldn't miss it.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
    "room.clean": 4,
@@ -253,7 +253,7 @@
  },
  {
   "id": "d3",
-  "text": "Next weekend, for sure.",
+  "text": "Next weekend. For sure.",
   "base": "Wyatt_en-American_M_1",
   "controls": {
    "room.clean": 4,
