@@ -693,6 +693,8 @@ def person(c, key, x, y, s, pose="stand", mood="flat", look=(0.0, 0.1), glow=Non
         hands[pose] = ((-140, top + 248), (10, top + 262))
     elif base == "point":
         hands[pose] = ((-sh - 24, rest_y), (sh + 210, top + 40))
+    elif base == "point_down":                                   # pointing at something low (a toddler, the floor)
+        hands[pose] = ((-sh - 24, rest_y), (sh + 190, top + 260))
     elif base == "hand_up_small":
         hands[pose] = ((-sh - 24, rest_y), (sh + 60, top - 40))
     (lx, ly), (rx, ry) = hands.get(pose, hands["stand"])
